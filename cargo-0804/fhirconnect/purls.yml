@@ -43,6 +43,9 @@
 - pkg:cargo/fhirconnect@0.14.0
 - pkg:cargo/fhirconnect@0.14.3
 - pkg:cargo/fhirconnect@0.15.0
+- pkg:cargo/fhirconnect@0.15.1
+- pkg:cargo/fhirconnect@0.15.2
+- pkg:cargo/fhirconnect@0.16.0
 - pkg:cargo/fhirconnect@0.2.1
 - pkg:cargo/fhirconnect@0.2.3
 - pkg:cargo/fhirconnect@0.2.4
