@@ -1,6 +1,8 @@
 - pkg:cargo/dougong-dylib@0.1.0
 - pkg:cargo/dougong-dylib@0.10.0
 - pkg:cargo/dougong-dylib@0.10.1
+- pkg:cargo/dougong-dylib@0.11.0
+- pkg:cargo/dougong-dylib@0.12.0
 - pkg:cargo/dougong-dylib@0.2.0
 - pkg:cargo/dougong-dylib@0.3.0
 - pkg:cargo/dougong-dylib@0.4.0
