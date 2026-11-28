@@ -43,3 +43,4 @@
 - pkg:cargo/citadeldb-sql@2.6.0
 - pkg:cargo/citadeldb-sql@2.6.1
 - pkg:cargo/citadeldb-sql@2.7.0
+- pkg:cargo/citadeldb-sql@3.0.0
