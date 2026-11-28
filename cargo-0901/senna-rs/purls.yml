@@ -39,6 +39,7 @@
 - pkg:cargo/senna-rs@0.25.100
 - pkg:cargo/senna-rs@0.25.104
 - pkg:cargo/senna-rs@0.25.105
+- pkg:cargo/senna-rs@0.25.107
 - pkg:cargo/senna-rs@0.25.13
 - pkg:cargo/senna-rs@0.25.14
 - pkg:cargo/senna-rs@0.25.15
