@@ -17,6 +17,7 @@
 - pkg:cargo/valo-codec-software@0.25.0
 - pkg:cargo/valo-codec-software@0.25.1
 - pkg:cargo/valo-codec-software@0.26.0
+- pkg:cargo/valo-codec-software@0.26.1
 - pkg:cargo/valo-codec-software@0.4.2
 - pkg:cargo/valo-codec-software@0.4.3
 - pkg:cargo/valo-codec-software@0.4.4
