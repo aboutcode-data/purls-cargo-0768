@@ -27,3 +27,4 @@
 - pkg:cargo/amivuln-cache@1.2.4
 - pkg:cargo/amivuln-cache@1.2.5
 - pkg:cargo/amivuln-cache@1.3.0
+- pkg:cargo/amivuln-cache@1.3.1
