@@ -8,4 +8,7 @@
 - pkg:cargo/memory_wallet@0.1.23
 - pkg:cargo/memory_wallet@0.1.24
 - pkg:cargo/memory_wallet@0.11.2
+- pkg:cargo/memory_wallet@0.12.0
+- pkg:cargo/memory_wallet@0.13.0
+- pkg:cargo/memory_wallet@0.14.0
 - pkg:cargo/memory_wallet@0.2.0
