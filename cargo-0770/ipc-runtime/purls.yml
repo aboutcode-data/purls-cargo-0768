@@ -26,3 +26,4 @@
 - pkg:cargo/ipc-runtime@7.0.0-nightly.20261126.1
 - pkg:cargo/ipc-runtime@7.0.0-nightly.20261127
 - pkg:cargo/ipc-runtime@7.0.0-nightly.20261128
+- pkg:cargo/ipc-runtime@7.0.0-nightly.20261129
