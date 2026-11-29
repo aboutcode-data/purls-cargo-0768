@@ -42,3 +42,6 @@
 - pkg:cargo/meta-language@0.58.2
 - pkg:cargo/meta-language@1.0.0
 - pkg:cargo/meta-language@1.1.0
+- pkg:cargo/meta-language@1.1.1
+- pkg:cargo/meta-language@2.0.0
+- pkg:cargo/meta-language@2.1.0
