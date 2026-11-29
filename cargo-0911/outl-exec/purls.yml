@@ -116,6 +116,7 @@
 - pkg:cargo/outl-exec@0.13.0-beta.321
 - pkg:cargo/outl-exec@0.13.0-beta.323
 - pkg:cargo/outl-exec@0.13.0-beta.325
+- pkg:cargo/outl-exec@0.13.0-beta.326
 - pkg:cargo/outl-exec@0.13.1
 - pkg:cargo/outl-exec@0.13.2
 - pkg:cargo/outl-exec@0.13.3
