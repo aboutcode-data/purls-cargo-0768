@@ -16,3 +16,5 @@
 - pkg:cargo/svipall-quic@2.1.0
 - pkg:cargo/svipall-quic@2.2.0
 - pkg:cargo/svipall-quic@2.4.0
+- pkg:cargo/svipall-quic@2.5.0
+- pkg:cargo/svipall-quic@2.6.0
