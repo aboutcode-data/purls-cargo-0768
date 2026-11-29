@@ -8,6 +8,8 @@
 - pkg:cargo/lighty-launcher@0.8.5
 - pkg:cargo/lighty-launcher@0.8.6
 - pkg:cargo/lighty-launcher@26.11.0
+- pkg:cargo/lighty-launcher@26.11.1
+- pkg:cargo/lighty-launcher@26.11.2
 - pkg:cargo/lighty-launcher@26.5.10
 - pkg:cargo/lighty-launcher@26.5.11
 - pkg:cargo/lighty-launcher@26.5.12
