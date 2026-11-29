@@ -113,6 +113,7 @@
 - pkg:cargo/liwe@0.34.0
 - pkg:cargo/liwe@0.35.0
 - pkg:cargo/liwe@0.35.1
+- pkg:cargo/liwe@0.36.0
 - pkg:cargo/liwe@0.4.0
 - pkg:cargo/liwe@0.5.0
 - pkg:cargo/liwe@0.6.0
