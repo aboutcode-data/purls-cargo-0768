@@ -3,3 +3,4 @@
 - pkg:cargo/taxus-domain@1.4.6
 - pkg:cargo/taxus-domain@1.4.7
 - pkg:cargo/taxus-domain@2.0.1
+- pkg:cargo/taxus-domain@2.0.3
