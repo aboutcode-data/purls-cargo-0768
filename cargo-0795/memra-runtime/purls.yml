@@ -43,6 +43,10 @@
 - pkg:cargo/memra-runtime@0.136.0
 - pkg:cargo/memra-runtime@0.137.0
 - pkg:cargo/memra-runtime@0.138.0
+- pkg:cargo/memra-runtime@0.139.0
+- pkg:cargo/memra-runtime@0.140.0
+- pkg:cargo/memra-runtime@0.141.0
+- pkg:cargo/memra-runtime@0.141.1
 - pkg:cargo/memra-runtime@0.69.0
 - pkg:cargo/memra-runtime@0.70.0
 - pkg:cargo/memra-runtime@0.71.0

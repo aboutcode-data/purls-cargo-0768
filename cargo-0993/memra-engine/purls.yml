@@ -42,6 +42,10 @@
 - pkg:cargo/memra-engine@0.136.0
 - pkg:cargo/memra-engine@0.137.0
 - pkg:cargo/memra-engine@0.138.0
+- pkg:cargo/memra-engine@0.139.0
+- pkg:cargo/memra-engine@0.140.0
+- pkg:cargo/memra-engine@0.141.0
+- pkg:cargo/memra-engine@0.141.1
 - pkg:cargo/memra-engine@0.69.0
 - pkg:cargo/memra-engine@0.70.0
 - pkg:cargo/memra-engine@0.71.0
