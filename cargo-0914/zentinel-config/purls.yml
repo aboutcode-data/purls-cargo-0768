@@ -64,6 +64,7 @@
 - pkg:cargo/zentinel-config@0.6.63
 - pkg:cargo/zentinel-config@0.6.64
 - pkg:cargo/zentinel-config@0.6.65
+- pkg:cargo/zentinel-config@0.6.66
 - pkg:cargo/zentinel-config@0.6.7
 - pkg:cargo/zentinel-config@0.6.8
 - pkg:cargo/zentinel-config@0.6.9
