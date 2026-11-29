@@ -1,3 +1,14 @@
 - pkg:cargo/mercury-opentelemetry-forwarder@4.12.14
 - pkg:cargo/mercury-opentelemetry-forwarder@4.12.15
 - pkg:cargo/mercury-opentelemetry-forwarder@4.12.16
+- pkg:cargo/mercury-opentelemetry-forwarder@4.12.17
+- pkg:cargo/mercury-opentelemetry-forwarder@4.12.18
+- pkg:cargo/mercury-opentelemetry-forwarder@4.12.19
+- pkg:cargo/mercury-opentelemetry-forwarder@4.12.20
+- pkg:cargo/mercury-opentelemetry-forwarder@4.12.21
+- pkg:cargo/mercury-opentelemetry-forwarder@4.12.22
+- pkg:cargo/mercury-opentelemetry-forwarder@4.12.23
+- pkg:cargo/mercury-opentelemetry-forwarder@4.12.24
+- pkg:cargo/mercury-opentelemetry-forwarder@4.12.26
+- pkg:cargo/mercury-opentelemetry-forwarder@4.12.27
+- pkg:cargo/mercury-opentelemetry-forwarder@4.12.30
