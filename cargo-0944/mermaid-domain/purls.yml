@@ -4,3 +4,6 @@
 - pkg:cargo/mermaid-domain@0.25.0
 - pkg:cargo/mermaid-domain@0.26.0
 - pkg:cargo/mermaid-domain@0.27.0
+- pkg:cargo/mermaid-domain@0.28.0
+- pkg:cargo/mermaid-domain@0.29.0
+- pkg:cargo/mermaid-domain@0.30.0

@@ -1,4 +1,17 @@
 - pkg:cargo/mermd@0.1.10
+- pkg:cargo/mermd@0.1.11
+- pkg:cargo/mermd@0.1.12
+- pkg:cargo/mermd@0.1.13
+- pkg:cargo/mermd@0.1.14
+- pkg:cargo/mermd@0.1.15
+- pkg:cargo/mermd@0.1.16
+- pkg:cargo/mermd@0.1.17
+- pkg:cargo/mermd@0.1.18
+- pkg:cargo/mermd@0.1.19
+- pkg:cargo/mermd@0.1.20
+- pkg:cargo/mermd@0.1.21
+- pkg:cargo/mermd@0.1.22
+- pkg:cargo/mermd@0.1.23
 - pkg:cargo/mermd@0.1.4
 - pkg:cargo/mermd@0.1.5
 - pkg:cargo/mermd@0.1.6
