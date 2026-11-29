@@ -71,6 +71,11 @@
 - pkg:cargo/qsv-stats@0.54.1
 - pkg:cargo/qsv-stats@0.54.2
 - pkg:cargo/qsv-stats@0.54.3
+- pkg:cargo/qsv-stats@0.55.0
+- pkg:cargo/qsv-stats@0.56.0
+- pkg:cargo/qsv-stats@0.56.1
+- pkg:cargo/qsv-stats@0.57.0
+- pkg:cargo/qsv-stats@0.57.1
 - pkg:cargo/qsv-stats@0.6.0
 - pkg:cargo/qsv-stats@0.7.0
 - pkg:cargo/qsv-stats@0.8.0
