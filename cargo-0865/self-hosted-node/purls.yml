@@ -148,6 +148,7 @@
 - pkg:cargo/self-hosted-node@0.54.0
 - pkg:cargo/self-hosted-node@0.54.1
 - pkg:cargo/self-hosted-node@0.55.0
+- pkg:cargo/self-hosted-node@0.55.1
 - pkg:cargo/self-hosted-node@0.6.0
 - pkg:cargo/self-hosted-node@0.6.1
 - pkg:cargo/self-hosted-node@0.7.0
