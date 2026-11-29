@@ -44,3 +44,4 @@
 - pkg:cargo/meerschaum-connector-sql@5.1.4
 - pkg:cargo/meerschaum-connector-sql@5.1.5
 - pkg:cargo/meerschaum-connector-sql@5.1.6
+- pkg:cargo/meerschaum-connector-sql@5.1.7
