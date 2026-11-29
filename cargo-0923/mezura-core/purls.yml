@@ -2,3 +2,6 @@
 - pkg:cargo/mezura-core@1.1.0
 - pkg:cargo/mezura-core@1.1.1
 - pkg:cargo/mezura-core@1.1.2
+- pkg:cargo/mezura-core@2.0.0
+- pkg:cargo/mezura-core@2.1.0
+- pkg:cargo/mezura-core@3.0.0
