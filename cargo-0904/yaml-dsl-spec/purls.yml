@@ -38,3 +38,5 @@
 - pkg:cargo/yaml-dsl-spec@0.4.2-snapshot.20261127024617
 - pkg:cargo/yaml-dsl-spec@0.4.2-snapshot.20261127034710
 - pkg:cargo/yaml-dsl-spec@0.5.0
+- pkg:cargo/yaml-dsl-spec@0.5.1-snapshot.20261128221547
+- pkg:cargo/yaml-dsl-spec@0.5.1-snapshot.20261129040343
