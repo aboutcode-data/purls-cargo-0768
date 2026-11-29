@@ -2,3 +2,6 @@
 - pkg:cargo/rhue-cli@2.0.0
 - pkg:cargo/rhue-cli@2.1.0
 - pkg:cargo/rhue-cli@2.2.0
+- pkg:cargo/rhue-cli@3.0.0
+- pkg:cargo/rhue-cli@3.1.0
+- pkg:cargo/rhue-cli@3.2.0
