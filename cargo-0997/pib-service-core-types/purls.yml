@@ -61,3 +61,4 @@
 - pkg:cargo/pib-service-core-types@0.50.2
 - pkg:cargo/pib-service-core-types@0.50.3
 - pkg:cargo/pib-service-core-types@0.51.0
+- pkg:cargo/pib-service-core-types@0.52.0
