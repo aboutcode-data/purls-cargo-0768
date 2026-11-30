@@ -16,6 +16,7 @@
 - pkg:cargo/precious@0.10.0
 - pkg:cargo/precious@0.10.1
 - pkg:cargo/precious@0.10.2
+- pkg:cargo/precious@0.12.0
 - pkg:cargo/precious@0.2.0
 - pkg:cargo/precious@0.2.1
 - pkg:cargo/precious@0.2.2
@@ -35,3 +36,4 @@
 - pkg:cargo/precious@0.7.2
 - pkg:cargo/precious@0.7.3
 - pkg:cargo/precious@0.8.0
+- pkg:cargo/precious@1.0.0
