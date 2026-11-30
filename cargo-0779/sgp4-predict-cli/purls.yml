@@ -3,3 +3,9 @@
 - pkg:cargo/sgp4-predict-cli@0.2.0
 - pkg:cargo/sgp4-predict-cli@0.3.0
 - pkg:cargo/sgp4-predict-cli@0.3.0-rc.1
+- pkg:cargo/sgp4-predict-cli@0.3.1
+- pkg:cargo/sgp4-predict-cli@0.3.2
+- pkg:cargo/sgp4-predict-cli@0.4.0
+- pkg:cargo/sgp4-predict-cli@0.5.0
+- pkg:cargo/sgp4-predict-cli@0.6.0
+- pkg:cargo/sgp4-predict-cli@0.7.0
