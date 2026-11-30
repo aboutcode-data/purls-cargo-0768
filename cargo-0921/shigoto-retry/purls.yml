@@ -7,6 +7,9 @@
 - pkg:cargo/shigoto-retry@0.1.14
 - pkg:cargo/shigoto-retry@0.1.15
 - pkg:cargo/shigoto-retry@0.1.16
+- pkg:cargo/shigoto-retry@0.1.17
+- pkg:cargo/shigoto-retry@0.1.18
+- pkg:cargo/shigoto-retry@0.1.19
 - pkg:cargo/shigoto-retry@0.1.2
 - pkg:cargo/shigoto-retry@0.1.4
 - pkg:cargo/shigoto-retry@0.1.5
