@@ -31,3 +31,4 @@
 - pkg:cargo/dbranch@0.28.1
 - pkg:cargo/dbranch@0.28.2
 - pkg:cargo/dbranch@0.29.0
+- pkg:cargo/dbranch@0.29.1
