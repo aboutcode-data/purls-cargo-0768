@@ -9,6 +9,11 @@
 - pkg:cargo/zpdf-display-list@0.16.0
 - pkg:cargo/zpdf-display-list@0.17.0
 - pkg:cargo/zpdf-display-list@0.18.0
+- pkg:cargo/zpdf-display-list@0.19.0
+- pkg:cargo/zpdf-display-list@0.20.0
+- pkg:cargo/zpdf-display-list@0.21.0
+- pkg:cargo/zpdf-display-list@0.22.0
+- pkg:cargo/zpdf-display-list@0.23.0
 - pkg:cargo/zpdf-display-list@0.4.0
 - pkg:cargo/zpdf-display-list@0.5.0
 - pkg:cargo/zpdf-display-list@0.6.0
