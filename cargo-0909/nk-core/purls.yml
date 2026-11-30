@@ -8,4 +8,5 @@
 - pkg:cargo/nk-core@0.15.4
 - pkg:cargo/nk-core@0.16.0
 - pkg:cargo/nk-core@0.17.0
+- pkg:cargo/nk-core@0.18.0
 - pkg:cargo/nk-core@0.3.0
