@@ -1,1 +1,2 @@
 - pkg:cargo/mzizi-lang-compiler@0.18.0
+- pkg:cargo/mzizi-lang-compiler@0.22.0
