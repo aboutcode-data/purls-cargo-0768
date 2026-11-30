@@ -1,3 +1,6 @@
 - pkg:cargo/hyperscan-src@5.4.2
 - pkg:cargo/hyperscan-src@5.4.2-1
 - pkg:cargo/hyperscan-src@5.4.2-2
+- pkg:cargo/hyperscan-src@5.4.2-3
+- pkg:cargo/hyperscan-src@5.4.2-4
+- pkg:cargo/hyperscan-src@5.4.2-5
