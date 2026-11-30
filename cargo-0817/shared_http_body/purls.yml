@@ -6,3 +6,5 @@
 - pkg:cargo/shared_http_body@0.1.5
 - pkg:cargo/shared_http_body@0.1.6
 - pkg:cargo/shared_http_body@0.1.7
+- pkg:cargo/shared_http_body@0.1.8
+- pkg:cargo/shared_http_body@0.1.9
