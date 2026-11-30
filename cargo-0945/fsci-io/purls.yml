@@ -1,3 +1,5 @@
 - pkg:cargo/fsci-io@0.2.0
 - pkg:cargo/fsci-io@0.3.0
 - pkg:cargo/fsci-io@0.4.0
+- pkg:cargo/fsci-io@0.5.1
+- pkg:cargo/fsci-io@0.5.2
