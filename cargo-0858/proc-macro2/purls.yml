@@ -63,6 +63,7 @@
 - pkg:cargo/proc-macro2@1.0.104
 - pkg:cargo/proc-macro2@1.0.105
 - pkg:cargo/proc-macro2@1.0.106
+- pkg:cargo/proc-macro2@1.0.107
 - pkg:cargo/proc-macro2@1.0.11
 - pkg:cargo/proc-macro2@1.0.12
 - pkg:cargo/proc-macro2@1.0.13
