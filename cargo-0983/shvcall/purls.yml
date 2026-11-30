@@ -40,7 +40,16 @@
 - pkg:cargo/shvcall@3.11.42
 - pkg:cargo/shvcall@3.11.43
 - pkg:cargo/shvcall@3.11.44
+- pkg:cargo/shvcall@3.11.45
+- pkg:cargo/shvcall@3.11.46
+- pkg:cargo/shvcall@3.11.47
+- pkg:cargo/shvcall@3.11.48
+- pkg:cargo/shvcall@3.11.49
 - pkg:cargo/shvcall@3.11.5
+- pkg:cargo/shvcall@3.11.50
+- pkg:cargo/shvcall@3.11.51
+- pkg:cargo/shvcall@3.11.52
+- pkg:cargo/shvcall@3.11.53
 - pkg:cargo/shvcall@3.11.6
 - pkg:cargo/shvcall@3.11.7
 - pkg:cargo/shvcall@3.11.8

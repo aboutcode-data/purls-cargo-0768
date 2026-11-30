@@ -30,3 +30,8 @@
 - pkg:cargo/shvproto@8.0.1
 - pkg:cargo/shvproto@8.0.2
 - pkg:cargo/shvproto@8.0.3
+- pkg:cargo/shvproto@8.0.4
+- pkg:cargo/shvproto@8.0.5
+- pkg:cargo/shvproto@8.0.6
+- pkg:cargo/shvproto@8.0.7
+- pkg:cargo/shvproto@8.1.0
