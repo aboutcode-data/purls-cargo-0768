@@ -5,6 +5,7 @@
 - pkg:cargo/h5v-macros@0.13.0
 - pkg:cargo/h5v-macros@0.13.1
 - pkg:cargo/h5v-macros@0.13.2
+- pkg:cargo/h5v-macros@0.15.0
 - pkg:cargo/h5v-macros@0.8.0
 - pkg:cargo/h5v-macros@0.8.2
 - pkg:cargo/h5v-macros@0.9.0

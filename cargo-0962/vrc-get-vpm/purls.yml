@@ -14,6 +14,7 @@
 - pkg:cargo/vrc-get-vpm@0.0.16-rc.0
 - pkg:cargo/vrc-get-vpm@0.0.17
 - pkg:cargo/vrc-get-vpm@0.0.17-beta.1
+- pkg:cargo/vrc-get-vpm@0.0.18-beta.1
 - pkg:cargo/vrc-get-vpm@0.0.2
 - pkg:cargo/vrc-get-vpm@0.0.2-beta.1
 - pkg:cargo/vrc-get-vpm@0.0.2-beta.2
