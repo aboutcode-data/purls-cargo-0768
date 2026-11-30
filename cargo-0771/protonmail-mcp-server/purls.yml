@@ -2,3 +2,5 @@
 - pkg:cargo/protonmail-mcp-server@2026.1.24
 - pkg:cargo/protonmail-mcp-server@2026.1.25
 - pkg:cargo/protonmail-mcp-server@2026.2.2
+- pkg:cargo/protonmail-mcp-server@2026.8.13
+- pkg:cargo/protonmail-mcp-server@2026.8.3

@@ -1,2 +1,4 @@
 - pkg:cargo/priv_osom_lib_try_clone_proc_macros@0.1.21
+- pkg:cargo/priv_osom_lib_try_clone_proc_macros@0.1.30
+- pkg:cargo/priv_osom_lib_try_clone_proc_macros@0.1.33
 - pkg:cargo/priv_osom_lib_try_clone_proc_macros@0.1.6

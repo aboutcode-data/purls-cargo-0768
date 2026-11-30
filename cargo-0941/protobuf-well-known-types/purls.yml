@@ -1,3 +1,5 @@
+- pkg:cargo/protobuf-well-known-types@0.36.1-release
+- pkg:cargo/protobuf-well-known-types@0.36.2-release
 - pkg:cargo/protobuf-well-known-types@4.31.0-beta1
 - pkg:cargo/protobuf-well-known-types@4.31.0-rc.1
 - pkg:cargo/protobuf-well-known-types@4.31.0-rc.2
@@ -24,3 +26,6 @@
 - pkg:cargo/protobuf-well-known-types@4.35.0-rc.1
 - pkg:cargo/protobuf-well-known-types@4.35.0-rc.2
 - pkg:cargo/protobuf-well-known-types@4.35.0-release
+- pkg:cargo/protobuf-well-known-types@4.35.1-release
+- pkg:cargo/protobuf-well-known-types@4.36.0-rc.1
+- pkg:cargo/protobuf-well-known-types@4.36.0-rc.2
