@@ -14,3 +14,4 @@
 - pkg:cargo/googleads-rs@23.2.0
 - pkg:cargo/googleads-rs@24.2.0
 - pkg:cargo/googleads-rs@25.1.0
+- pkg:cargo/googleads-rs@26.0.0
