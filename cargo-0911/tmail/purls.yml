@@ -1,3 +1,6 @@
-- pkg:cargo/tmail@0.1.0
-- pkg:cargo/tmail@0.1.1
-- pkg:cargo/tmail@0.1.2
+- pkg:cargo/tmail@1.0.0
+- pkg:cargo/tmail@1.0.1
+- pkg:cargo/tmail@1.0.2
+- pkg:cargo/tmail@1.0.3
+- pkg:cargo/tmail@1.0.4
+- pkg:cargo/tmail@1.0.5
