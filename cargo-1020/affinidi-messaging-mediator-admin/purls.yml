@@ -27,6 +27,7 @@
 - pkg:cargo/affinidi-messaging-mediator-admin@0.54.0
 - pkg:cargo/affinidi-messaging-mediator-admin@0.55.0
 - pkg:cargo/affinidi-messaging-mediator-admin@0.56.0
+- pkg:cargo/affinidi-messaging-mediator-admin@0.57.0
 - pkg:cargo/affinidi-messaging-mediator-admin@0.6.0
 - pkg:cargo/affinidi-messaging-mediator-admin@0.7.0
 - pkg:cargo/affinidi-messaging-mediator-admin@0.8.0

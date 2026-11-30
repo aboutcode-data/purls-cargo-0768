@@ -110,4 +110,5 @@
 - pkg:cargo/affinidi-messaging-mediator-common@0.54.0
 - pkg:cargo/affinidi-messaging-mediator-common@0.55.0
 - pkg:cargo/affinidi-messaging-mediator-common@0.56.0
+- pkg:cargo/affinidi-messaging-mediator-common@0.57.0
 - pkg:cargo/affinidi-messaging-mediator-common@0.9.7
