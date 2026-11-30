@@ -1,6 +1,10 @@
+- pkg:cargo/vt100-psmux@0.16.10
+- pkg:cargo/vt100-psmux@0.16.13
 - pkg:cargo/vt100-psmux@0.16.2
 - pkg:cargo/vt100-psmux@0.16.3
 - pkg:cargo/vt100-psmux@0.16.4
 - pkg:cargo/vt100-psmux@0.16.5
 - pkg:cargo/vt100-psmux@0.16.6
 - pkg:cargo/vt100-psmux@0.16.7
+- pkg:cargo/vt100-psmux@0.16.8
+- pkg:cargo/vt100-psmux@0.16.9

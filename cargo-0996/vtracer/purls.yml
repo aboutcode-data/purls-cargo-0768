@@ -10,3 +10,8 @@
 - pkg:cargo/vtracer@0.6.3
 - pkg:cargo/vtracer@0.6.4
 - pkg:cargo/vtracer@0.6.5
+- pkg:cargo/vtracer@1.0.0
+- pkg:cargo/vtracer@1.0.0-alpha.1
+- pkg:cargo/vtracer@1.0.0-alpha.2
+- pkg:cargo/vtracer@1.0.0-alpha.3
+- pkg:cargo/vtracer@1.0.0-alpha.4

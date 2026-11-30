@@ -1,4 +1,17 @@
+- pkg:cargo/vtcode-ghostty-core@0.123.10
 - pkg:cargo/vtcode-ghostty-core@0.123.2
 - pkg:cargo/vtcode-ghostty-core@0.123.3
 - pkg:cargo/vtcode-ghostty-core@0.123.4
 - pkg:cargo/vtcode-ghostty-core@0.123.5
+- pkg:cargo/vtcode-ghostty-core@0.123.6
+- pkg:cargo/vtcode-ghostty-core@0.123.7
+- pkg:cargo/vtcode-ghostty-core@0.124.0
+- pkg:cargo/vtcode-ghostty-core@0.125.0
+- pkg:cargo/vtcode-ghostty-core@0.125.1
+- pkg:cargo/vtcode-ghostty-core@0.125.3
+- pkg:cargo/vtcode-ghostty-core@0.126.0
+- pkg:cargo/vtcode-ghostty-core@0.127.0
+- pkg:cargo/vtcode-ghostty-core@0.128.0
+- pkg:cargo/vtcode-ghostty-core@0.128.2
+- pkg:cargo/vtcode-ghostty-core@0.128.3
+- pkg:cargo/vtcode-ghostty-core@0.128.4
