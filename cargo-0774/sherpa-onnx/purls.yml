@@ -29,3 +29,7 @@
 - pkg:cargo/sherpa-onnx@1.13.6
 - pkg:cargo/sherpa-onnx@1.13.7
 - pkg:cargo/sherpa-onnx@1.13.8
+- pkg:cargo/sherpa-onnx@2.0.0
+- pkg:cargo/sherpa-onnx@2.0.1
+- pkg:cargo/sherpa-onnx@2.0.2
+- pkg:cargo/sherpa-onnx@2.0.3
