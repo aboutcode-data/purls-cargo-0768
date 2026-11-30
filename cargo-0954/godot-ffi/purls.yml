@@ -25,3 +25,4 @@
 - pkg:cargo/godot-ffi@0.5.3
 - pkg:cargo/godot-ffi@0.5.4
 - pkg:cargo/godot-ffi@0.5.5
+- pkg:cargo/godot-ffi@0.5.6
