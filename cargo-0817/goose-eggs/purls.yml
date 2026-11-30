@@ -19,3 +19,5 @@
 - pkg:cargo/goose-eggs@0.5.1
 - pkg:cargo/goose-eggs@0.5.2
 - pkg:cargo/goose-eggs@0.6.0
+- pkg:cargo/goose-eggs@0.7.0
+- pkg:cargo/goose-eggs@0.7.1
