@@ -1,1 +1,6 @@
+- pkg:cargo/prolog8@26.10.11
 - pkg:cargo/prolog8@26.5.21
+- pkg:cargo/prolog8@26.6.10
+- pkg:cargo/prolog8@26.6.25
+- pkg:cargo/prolog8@26.7.1
+- pkg:cargo/prolog8@26.9.30
