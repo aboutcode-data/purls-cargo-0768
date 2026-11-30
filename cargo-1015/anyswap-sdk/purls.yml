@@ -4,6 +4,7 @@
 - pkg:cargo/anyswap-sdk@1.12.0
 - pkg:cargo/anyswap-sdk@1.12.1
 - pkg:cargo/anyswap-sdk@1.13.0
+- pkg:cargo/anyswap-sdk@1.14.0
 - pkg:cargo/anyswap-sdk@1.2.0
 - pkg:cargo/anyswap-sdk@1.2.0-rc.2
 - pkg:cargo/anyswap-sdk@1.3.0
