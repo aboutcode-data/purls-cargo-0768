@@ -18,3 +18,4 @@
 - pkg:cargo/jxl_simd@0.7.2
 - pkg:cargo/jxl_simd@0.7.3
 - pkg:cargo/jxl_simd@0.7.4
+- pkg:cargo/jxl_simd@0.8.0
