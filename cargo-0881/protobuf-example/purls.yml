@@ -25,3 +25,8 @@
 - pkg:cargo/protobuf-example@4.35.0-rc.1
 - pkg:cargo/protobuf-example@4.35.0-rc.2
 - pkg:cargo/protobuf-example@4.35.0-release
+- pkg:cargo/protobuf-example@4.35.1-release
+- pkg:cargo/protobuf-example@4.36.0-rc.1
+- pkg:cargo/protobuf-example@4.36.0-rc.2
+- pkg:cargo/protobuf-example@4.36.1-release
+- pkg:cargo/protobuf-example@4.36.2-release
