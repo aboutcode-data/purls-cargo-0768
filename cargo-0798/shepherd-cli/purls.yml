@@ -23,3 +23,4 @@
 - pkg:cargo/shepherd-cli@6.8.0
 - pkg:cargo/shepherd-cli@6.8.2
 - pkg:cargo/shepherd-cli@6.8.3
+- pkg:cargo/shepherd-cli@6.8.4
