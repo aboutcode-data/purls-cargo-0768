@@ -6,6 +6,9 @@
 - pkg:cargo/shardline-cache@1.11.1
 - pkg:cargo/shardline-cache@1.11.2
 - pkg:cargo/shardline-cache@1.11.3
+- pkg:cargo/shardline-cache@1.12.0
+- pkg:cargo/shardline-cache@1.12.1
+- pkg:cargo/shardline-cache@1.13.0
 - pkg:cargo/shardline-cache@1.2.0
 - pkg:cargo/shardline-cache@1.2.1
 - pkg:cargo/shardline-cache@1.2.2
