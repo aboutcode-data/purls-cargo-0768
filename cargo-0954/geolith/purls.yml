@@ -6,3 +6,5 @@
 - pkg:cargo/geolith@0.1.4
 - pkg:cargo/geolith@0.1.5
 - pkg:cargo/geolith@0.1.6
+- pkg:cargo/geolith@0.2.0
+- pkg:cargo/geolith@0.2.1
