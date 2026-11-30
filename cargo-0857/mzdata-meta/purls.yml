@@ -12,3 +12,4 @@
 - pkg:cargo/mzdata-meta@0.67.3
 - pkg:cargo/mzdata-meta@0.67.4
 - pkg:cargo/mzdata-meta@0.68.0
+- pkg:cargo/mzdata-meta@0.69.0
