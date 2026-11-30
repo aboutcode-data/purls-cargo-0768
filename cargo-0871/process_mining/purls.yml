@@ -56,3 +56,9 @@
 - pkg:cargo/process_mining@0.5.3
 - pkg:cargo/process_mining@0.5.4
 - pkg:cargo/process_mining@0.5.5
+- pkg:cargo/process_mining@0.5.6
+- pkg:cargo/process_mining@0.6.0
+- pkg:cargo/process_mining@0.6.1
+- pkg:cargo/process_mining@0.6.2
+- pkg:cargo/process_mining@0.7.0
+- pkg:cargo/process_mining@0.7.1
