@@ -1,1 +1,2 @@
 - pkg:cargo/probing-memtable@0.2.4
+- pkg:cargo/probing-memtable@0.2.5
