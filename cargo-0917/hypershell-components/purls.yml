@@ -1,2 +1,4 @@
 - pkg:cargo/hypershell-components@0.1.0
 - pkg:cargo/hypershell-components@0.1.0-alpha
+- pkg:cargo/hypershell-components@0.2.0
+- pkg:cargo/hypershell-components@0.2.0-prerelease
