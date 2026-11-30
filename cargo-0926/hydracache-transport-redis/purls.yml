@@ -19,3 +19,4 @@
 - pkg:cargo/hydracache-transport-redis@0.71.0
 - pkg:cargo/hydracache-transport-redis@0.72.0
 - pkg:cargo/hydracache-transport-redis@0.73.0
+- pkg:cargo/hydracache-transport-redis@0.74.1
