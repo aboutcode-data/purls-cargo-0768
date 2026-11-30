@@ -44,3 +44,4 @@
 - pkg:cargo/fltk-webview@0.4.5
 - pkg:cargo/fltk-webview@0.4.6
 - pkg:cargo/fltk-webview@0.4.7
+- pkg:cargo/fltk-webview@0.5.0
