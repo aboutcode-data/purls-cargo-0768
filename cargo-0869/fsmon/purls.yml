@@ -40,3 +40,4 @@
 - pkg:cargo/fsmon@0.5.3
 - pkg:cargo/fsmon@0.5.4
 - pkg:cargo/fsmon@0.5.6
+- pkg:cargo/fsmon@0.5.7
