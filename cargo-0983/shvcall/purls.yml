@@ -50,6 +50,7 @@
 - pkg:cargo/shvcall@3.11.51
 - pkg:cargo/shvcall@3.11.52
 - pkg:cargo/shvcall@3.11.53
+- pkg:cargo/shvcall@3.11.54
 - pkg:cargo/shvcall@3.11.6
 - pkg:cargo/shvcall@3.11.7
 - pkg:cargo/shvcall@3.11.8
