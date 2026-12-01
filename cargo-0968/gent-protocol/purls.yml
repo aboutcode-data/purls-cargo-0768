@@ -15,7 +15,15 @@
 - pkg:cargo/gent-protocol@0.2.14
 - pkg:cargo/gent-protocol@0.2.15
 - pkg:cargo/gent-protocol@0.2.16
+- pkg:cargo/gent-protocol@0.2.17
+- pkg:cargo/gent-protocol@0.2.18
+- pkg:cargo/gent-protocol@0.2.19
 - pkg:cargo/gent-protocol@0.2.2
+- pkg:cargo/gent-protocol@0.2.20
+- pkg:cargo/gent-protocol@0.2.21
+- pkg:cargo/gent-protocol@0.2.22
+- pkg:cargo/gent-protocol@0.2.23
+- pkg:cargo/gent-protocol@0.2.24
 - pkg:cargo/gent-protocol@0.2.3
 - pkg:cargo/gent-protocol@0.2.4
 - pkg:cargo/gent-protocol@0.2.5
