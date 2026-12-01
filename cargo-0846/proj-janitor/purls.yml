@@ -40,6 +40,7 @@
 - pkg:cargo/proj-janitor@0.7.120
 - pkg:cargo/proj-janitor@0.7.121
 - pkg:cargo/proj-janitor@0.7.122
+- pkg:cargo/proj-janitor@0.7.123
 - pkg:cargo/proj-janitor@0.7.13
 - pkg:cargo/proj-janitor@0.7.14
 - pkg:cargo/proj-janitor@0.7.15
