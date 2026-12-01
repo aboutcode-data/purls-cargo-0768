@@ -9,3 +9,4 @@
 - pkg:cargo/otel-arrow-dfe-scraper@0.65.0
 - pkg:cargo/otel-arrow-dfe-scraper@0.66.0
 - pkg:cargo/otel-arrow-dfe-scraper@0.67.0
+- pkg:cargo/otel-arrow-dfe-scraper@0.68.0
