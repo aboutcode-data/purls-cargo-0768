@@ -105,3 +105,4 @@
 - pkg:cargo/vtcode-webmcp@0.185.3
 - pkg:cargo/vtcode-webmcp@0.185.4
 - pkg:cargo/vtcode-webmcp@0.185.5
+- pkg:cargo/vtcode-webmcp@0.186.0

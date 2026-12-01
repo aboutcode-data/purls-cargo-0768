@@ -81,9 +81,11 @@
 - pkg:cargo/vti-secrets@0.42.0
 - pkg:cargo/vti-secrets@0.43.0
 - pkg:cargo/vti-secrets@0.43.1
+- pkg:cargo/vti-secrets@0.43.2
 - pkg:cargo/vti-secrets@0.44.0
 - pkg:cargo/vti-secrets@0.45.0
 - pkg:cargo/vti-secrets@0.46.0
+- pkg:cargo/vti-secrets@0.47.0
 - pkg:cargo/vti-secrets@0.5.0
 - pkg:cargo/vti-secrets@0.6.0
 - pkg:cargo/vti-secrets@0.7.0
