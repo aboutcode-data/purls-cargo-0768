@@ -22,6 +22,7 @@
 - pkg:cargo/anvil-sys@1.25.0
 - pkg:cargo/anvil-sys@1.26.0
 - pkg:cargo/anvil-sys@1.27.0
+- pkg:cargo/anvil-sys@1.28.0
 - pkg:cargo/anvil-sys@1.3.0
 - pkg:cargo/anvil-sys@1.4.0
 - pkg:cargo/anvil-sys@1.5.0
