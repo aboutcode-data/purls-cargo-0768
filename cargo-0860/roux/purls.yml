@@ -47,3 +47,4 @@
 - pkg:cargo/roux@2.2.7
 - pkg:cargo/roux@2.2.8
 - pkg:cargo/roux@2.2.9
+- pkg:cargo/roux@2.3.0
