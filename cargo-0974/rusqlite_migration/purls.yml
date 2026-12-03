@@ -30,3 +30,7 @@
 - pkg:cargo/rusqlite_migration@2.4.0
 - pkg:cargo/rusqlite_migration@2.4.1
 - pkg:cargo/rusqlite_migration@2.5.0
+- pkg:cargo/rusqlite_migration@2.6.0
+- pkg:cargo/rusqlite_migration@2.7.0
+- pkg:cargo/rusqlite_migration@2.8.0
+- pkg:cargo/rusqlite_migration@2.9.0
