@@ -1,2 +1,6 @@
 - pkg:cargo/xgrammar-structural-tag@0.1.0%2Bxgrammar.0.2.2.4d145cc
 - pkg:cargo/xgrammar-structural-tag@0.2.0%2Bxgrammar.0.2.4.dd729e7
+- pkg:cargo/xgrammar-structural-tag@0.3.0%2Bxgrammar.0.2.7.82505d0
+- pkg:cargo/xgrammar-structural-tag@0.4.0%2Bxgrammar.0.2.8.9778737
+- pkg:cargo/xgrammar-structural-tag@0.4.1%2Bxgrammar.0.2.8.9778737
+- pkg:cargo/xgrammar-structural-tag@0.5.0%2Bxgrammar.0.2.9.8f9a127
