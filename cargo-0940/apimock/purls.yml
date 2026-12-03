@@ -133,3 +133,8 @@
 - pkg:cargo/apimock@5.8.0
 - pkg:cargo/apimock@5.9.0
 - pkg:cargo/apimock@6.0.0
+- pkg:cargo/apimock@6.1.0
+- pkg:cargo/apimock@6.2.0
+- pkg:cargo/apimock@6.2.1
+- pkg:cargo/apimock@6.3.0
+- pkg:cargo/apimock@6.4.0
