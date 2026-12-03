@@ -50,6 +50,13 @@
 - pkg:cargo/microsandbox-db@0.6.9
 - pkg:cargo/microsandbox-db@0.7.0
 - pkg:cargo/microsandbox-db@0.7.1
+- pkg:cargo/microsandbox-db@0.7.10
+- pkg:cargo/microsandbox-db@0.7.11
+- pkg:cargo/microsandbox-db@0.7.12
+- pkg:cargo/microsandbox-db@0.7.13
+- pkg:cargo/microsandbox-db@0.7.14
+- pkg:cargo/microsandbox-db@0.7.15
+- pkg:cargo/microsandbox-db@0.7.16
 - pkg:cargo/microsandbox-db@0.7.2
 - pkg:cargo/microsandbox-db@0.7.3
 - pkg:cargo/microsandbox-db@0.7.4
@@ -57,3 +64,8 @@
 - pkg:cargo/microsandbox-db@0.7.6
 - pkg:cargo/microsandbox-db@0.7.7
 - pkg:cargo/microsandbox-db@0.7.8
+- pkg:cargo/microsandbox-db@0.7.9
+- pkg:cargo/microsandbox-db@0.8.1
+- pkg:cargo/microsandbox-db@0.8.2
+- pkg:cargo/microsandbox-db@0.8.3
+- pkg:cargo/microsandbox-db@0.8.4
