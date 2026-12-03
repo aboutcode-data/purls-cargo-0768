@@ -1,4 +1,5 @@
 - pkg:cargo/miniflux_api@0.1.0
+- pkg:cargo/miniflux_api@0.10.0
 - pkg:cargo/miniflux_api@0.2.0
 - pkg:cargo/miniflux_api@0.2.1
 - pkg:cargo/miniflux_api@0.3.0
