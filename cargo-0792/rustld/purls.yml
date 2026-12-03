@@ -12,3 +12,5 @@
 - pkg:cargo/rustld@0.1.53
 - pkg:cargo/rustld@0.1.54
 - pkg:cargo/rustld@0.1.55
+- pkg:cargo/rustld@0.1.56
+- pkg:cargo/rustld@0.1.57
