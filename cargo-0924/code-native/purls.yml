@@ -73,6 +73,9 @@
 - pkg:cargo/code-native@2.33.0
 - pkg:cargo/code-native@2.34.0
 - pkg:cargo/code-native@2.35.0
+- pkg:cargo/code-native@2.36.0
+- pkg:cargo/code-native@2.36.1
+- pkg:cargo/code-native@2.36.2
 - pkg:cargo/code-native@2.4.0
 - pkg:cargo/code-native@2.5.0
 - pkg:cargo/code-native@2.6.0
