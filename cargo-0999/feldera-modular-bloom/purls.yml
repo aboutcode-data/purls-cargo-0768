@@ -48,3 +48,6 @@
 - pkg:cargo/feldera-modular-bloom@0.389.0
 - pkg:cargo/feldera-modular-bloom@0.390.0
 - pkg:cargo/feldera-modular-bloom@0.391.0
+- pkg:cargo/feldera-modular-bloom@0.392.0
+- pkg:cargo/feldera-modular-bloom@0.393.0
+- pkg:cargo/feldera-modular-bloom@0.394.0
