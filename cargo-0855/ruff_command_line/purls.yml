@@ -1,0 +1,10 @@
+- pkg:cargo/ruff_command_line@0.0.0
+- pkg:cargo/ruff_command_line@0.0.15
+- pkg:cargo/ruff_command_line@0.0.16
+- pkg:cargo/ruff_command_line@0.0.17
+- pkg:cargo/ruff_command_line@0.0.18
+- pkg:cargo/ruff_command_line@0.0.19
+- pkg:cargo/ruff_command_line@0.0.20
+- pkg:cargo/ruff_command_line@0.0.21
+- pkg:cargo/ruff_command_line@0.0.22
+- pkg:cargo/ruff_command_line@0.0.23
