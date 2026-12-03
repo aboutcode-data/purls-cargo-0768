@@ -1,0 +1,2 @@
+- pkg:cargo/ruststream-sqlx-macros@0.7.0
+- pkg:cargo/ruststream-sqlx-macros@0.7.1
