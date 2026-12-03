@@ -7,3 +7,4 @@
 - pkg:cargo/ethdigest@0.3.2
 - pkg:cargo/ethdigest@0.4.0
 - pkg:cargo/ethdigest@0.4.1
+- pkg:cargo/ethdigest@0.4.2
