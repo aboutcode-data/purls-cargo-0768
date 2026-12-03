@@ -69,3 +69,4 @@
 - pkg:cargo/minicbor@2.2.2
 - pkg:cargo/minicbor@2.2.3
 - pkg:cargo/minicbor@2.3.0
+- pkg:cargo/minicbor@2.3.1
