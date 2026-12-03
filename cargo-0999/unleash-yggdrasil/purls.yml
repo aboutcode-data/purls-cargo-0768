@@ -38,6 +38,7 @@
 - pkg:cargo/unleash-yggdrasil@0.21.5
 - pkg:cargo/unleash-yggdrasil@0.21.6
 - pkg:cargo/unleash-yggdrasil@0.21.7
+- pkg:cargo/unleash-yggdrasil@0.22.0
 - pkg:cargo/unleash-yggdrasil@0.3.0
 - pkg:cargo/unleash-yggdrasil@0.4.0
 - pkg:cargo/unleash-yggdrasil@0.4.1
