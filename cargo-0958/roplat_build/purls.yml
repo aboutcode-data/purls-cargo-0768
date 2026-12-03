@@ -1,1 +1,8 @@
 - pkg:cargo/roplat_build@0.1.0
+- pkg:cargo/roplat_build@0.2.0
+- pkg:cargo/roplat_build@0.2.1
+- pkg:cargo/roplat_build@0.2.2
+- pkg:cargo/roplat_build@0.3.0
+- pkg:cargo/roplat_build@0.4.0
+- pkg:cargo/roplat_build@0.5.0
+- pkg:cargo/roplat_build@0.5.1
