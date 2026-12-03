@@ -2,3 +2,14 @@
 - pkg:cargo/appcore-sync-sqlite@0.1.0-alpha.2
 - pkg:cargo/appcore-sync-sqlite@0.1.0-alpha.3
 - pkg:cargo/appcore-sync-sqlite@0.1.0-alpha.4
+- pkg:cargo/appcore-sync-sqlite@0.1.0-alpha.5
+- pkg:cargo/appcore-sync-sqlite@0.1.0-alpha.6
+- pkg:cargo/appcore-sync-sqlite@0.1.0-alpha.7
+- pkg:cargo/appcore-sync-sqlite@0.1.0-alpha.8
+- pkg:cargo/appcore-sync-sqlite@1.0.0-rc.1
+- pkg:cargo/appcore-sync-sqlite@1.0.0-rc.2
+- pkg:cargo/appcore-sync-sqlite@1.0.1-rc.1
+- pkg:cargo/appcore-sync-sqlite@1.0.1-rc.2
+- pkg:cargo/appcore-sync-sqlite@1.0.1-rc.3
+- pkg:cargo/appcore-sync-sqlite@1.0.1-rc.4
+- pkg:cargo/appcore-sync-sqlite@1.0.1-rc.5
