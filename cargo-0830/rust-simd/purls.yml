@@ -1,0 +1,2 @@
+- pkg:cargo/rust-simd@0.3.0
+- pkg:cargo/rust-simd@0.4.0
