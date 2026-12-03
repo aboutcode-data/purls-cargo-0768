@@ -16,3 +16,4 @@
 - pkg:cargo/cf-gears-toolkit-http-middleware@0.3.6
 - pkg:cargo/cf-gears-toolkit-http-middleware@0.3.7
 - pkg:cargo/cf-gears-toolkit-http-middleware@0.3.8
+- pkg:cargo/cf-gears-toolkit-http-middleware@0.3.9

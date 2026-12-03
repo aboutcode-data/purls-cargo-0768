@@ -1,3 +1,4 @@
+- pkg:cargo/cf-gears-toolkit-transport-grpc@0.10.0
 - pkg:cargo/cf-gears-toolkit-transport-grpc@0.6.4
 - pkg:cargo/cf-gears-toolkit-transport-grpc@0.6.5
 - pkg:cargo/cf-gears-toolkit-transport-grpc@0.6.6
