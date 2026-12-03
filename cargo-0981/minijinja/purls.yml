@@ -116,3 +116,9 @@
 - pkg:cargo/minijinja@3.0.0-alpha.1
 - pkg:cargo/minijinja@3.0.0-alpha.2
 - pkg:cargo/minijinja@3.0.0-alpha.3
+- pkg:cargo/minijinja@3.0.1
+- pkg:cargo/minijinja@3.0.2
+- pkg:cargo/minijinja@3.0.3
+- pkg:cargo/minijinja@3.0.4
+- pkg:cargo/minijinja@3.0.5
+- pkg:cargo/minijinja@3.1.0
