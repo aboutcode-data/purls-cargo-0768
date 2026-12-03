@@ -16,6 +16,7 @@
 - pkg:cargo/actix@0.13.3
 - pkg:cargo/actix@0.13.4
 - pkg:cargo/actix@0.13.5
+- pkg:cargo/actix@0.13.6
 - pkg:cargo/actix@0.2.0
 - pkg:cargo/actix@0.3.0
 - pkg:cargo/actix@0.3.1

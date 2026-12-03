@@ -22,3 +22,13 @@
 - pkg:cargo/acvm_blackbox_solver@0.44.0
 - pkg:cargo/acvm_blackbox_solver@0.45.0
 - pkg:cargo/acvm_blackbox_solver@0.46.0
+- pkg:cargo/acvm_blackbox_solver@1.0.0
+- pkg:cargo/acvm_blackbox_solver@1.0.0-beta.26
+- pkg:cargo/acvm_blackbox_solver@1.0.0-rc.0
+- pkg:cargo/acvm_blackbox_solver@1.0.0-rc.1
+- pkg:cargo/acvm_blackbox_solver@1.0.0-rc.2
+- pkg:cargo/acvm_blackbox_solver@1.0.0-rc.3
+- pkg:cargo/acvm_blackbox_solver@1.0.0-rc.4
+- pkg:cargo/acvm_blackbox_solver@1.0.0-rc.5
+- pkg:cargo/acvm_blackbox_solver@1.0.0-rc.6
+- pkg:cargo/acvm_blackbox_solver@1.0.0-rc.7
