@@ -1,1 +1,3 @@
 - pkg:cargo/ruvllm-wasm@2.0.0
+- pkg:cargo/ruvllm-wasm@2.0.2
+- pkg:cargo/ruvllm-wasm@2.0.4
