@@ -36,6 +36,7 @@
 - pkg:cargo/codingest@0.2.33
 - pkg:cargo/codingest@0.2.34
 - pkg:cargo/codingest@0.2.35
+- pkg:cargo/codingest@0.2.36
 - pkg:cargo/codingest@0.2.4
 - pkg:cargo/codingest@0.2.5
 - pkg:cargo/codingest@0.2.6
