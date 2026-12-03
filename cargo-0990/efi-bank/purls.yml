@@ -27,3 +27,6 @@
 - pkg:cargo/efi-bank@0.1.9
 - pkg:cargo/efi-bank@0.2.0
 - pkg:cargo/efi-bank@0.2.1
+- pkg:cargo/efi-bank@0.2.2
+- pkg:cargo/efi-bank@0.2.3
+- pkg:cargo/efi-bank@0.3.0
