@@ -12,6 +12,14 @@
 - pkg:cargo/pipechecker@0.3.2
 - pkg:cargo/pipechecker@0.4.0
 - pkg:cargo/pipechecker@0.4.1
+- pkg:cargo/pipechecker@0.4.10
 - pkg:cargo/pipechecker@0.4.2
 - pkg:cargo/pipechecker@0.4.3
 - pkg:cargo/pipechecker@0.4.4
+- pkg:cargo/pipechecker@0.4.5
+- pkg:cargo/pipechecker@0.4.6
+- pkg:cargo/pipechecker@0.4.7
+- pkg:cargo/pipechecker@0.4.8
+- pkg:cargo/pipechecker@0.4.9
+- pkg:cargo/pipechecker@0.5.0
+- pkg:cargo/pipechecker@0.5.1
