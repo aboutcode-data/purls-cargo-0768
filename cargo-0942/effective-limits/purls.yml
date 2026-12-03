@@ -8,3 +8,5 @@
 - pkg:cargo/effective-limits@0.5.3
 - pkg:cargo/effective-limits@0.5.4
 - pkg:cargo/effective-limits@0.5.5
+- pkg:cargo/effective-limits@0.6.0
+- pkg:cargo/effective-limits@0.7.0
