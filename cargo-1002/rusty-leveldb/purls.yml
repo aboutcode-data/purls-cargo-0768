@@ -38,3 +38,4 @@
 - pkg:cargo/rusty-leveldb@3.0.3
 - pkg:cargo/rusty-leveldb@4.0.0
 - pkg:cargo/rusty-leveldb@4.0.1
+- pkg:cargo/rusty-leveldb@4.0.2
