@@ -38,3 +38,5 @@
 - pkg:cargo/rust_icu_udata@5.4.0
 - pkg:cargo/rust_icu_udata@5.5.0
 - pkg:cargo/rust_icu_udata@5.6.0
+- pkg:cargo/rust_icu_udata@5.7.0
+- pkg:cargo/rust_icu_udata@5.8.0
