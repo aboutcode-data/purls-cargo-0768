@@ -1,5 +1,6 @@
 - pkg:cargo/cmvm@0.3.0
 - pkg:cargo/cmvm@0.3.1
+- pkg:cargo/cmvm@0.3.10
 - pkg:cargo/cmvm@0.3.2
 - pkg:cargo/cmvm@0.3.4
 - pkg:cargo/cmvm@0.3.5
