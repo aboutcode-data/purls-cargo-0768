@@ -13,3 +13,4 @@
 - pkg:cargo/openai-rust2@1.7.4
 - pkg:cargo/openai-rust2@1.7.5
 - pkg:cargo/openai-rust2@1.7.6
+- pkg:cargo/openai-rust2@2.0.0
