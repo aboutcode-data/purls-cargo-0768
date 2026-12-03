@@ -109,3 +109,10 @@
 - pkg:cargo/rnacos@0.8.1-beta
 - pkg:cargo/rnacos@0.8.2
 - pkg:cargo/rnacos@0.8.3
+- pkg:cargo/rnacos@0.8.4
+- pkg:cargo/rnacos@0.8.5
+- pkg:cargo/rnacos@0.8.5-beta.1
+- pkg:cargo/rnacos@0.8.6
+- pkg:cargo/rnacos@0.8.7
+- pkg:cargo/rnacos@0.8.8
+- pkg:cargo/rnacos@0.8.9
