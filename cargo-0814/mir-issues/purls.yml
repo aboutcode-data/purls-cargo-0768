@@ -1,5 +1,7 @@
 - pkg:cargo/mir-issues@0.1.0
 - pkg:cargo/mir-issues@0.10.0
+- pkg:cargo/mir-issues@0.100.0
+- pkg:cargo/mir-issues@0.101.0
 - pkg:cargo/mir-issues@0.12.0
 - pkg:cargo/mir-issues@0.13.0
 - pkg:cargo/mir-issues@0.14.0
@@ -104,5 +106,17 @@
 - pkg:cargo/mir-issues@0.85.0
 - pkg:cargo/mir-issues@0.86.0
 - pkg:cargo/mir-issues@0.87.0
+- pkg:cargo/mir-issues@0.88.0
+- pkg:cargo/mir-issues@0.89.0
 - pkg:cargo/mir-issues@0.9.0
 - pkg:cargo/mir-issues@0.9.1
+- pkg:cargo/mir-issues@0.90.0
+- pkg:cargo/mir-issues@0.91.0
+- pkg:cargo/mir-issues@0.92.0
+- pkg:cargo/mir-issues@0.93.0
+- pkg:cargo/mir-issues@0.94.0
+- pkg:cargo/mir-issues@0.95.0
+- pkg:cargo/mir-issues@0.96.0
+- pkg:cargo/mir-issues@0.97.0
+- pkg:cargo/mir-issues@0.98.0
+- pkg:cargo/mir-issues@0.99.0
