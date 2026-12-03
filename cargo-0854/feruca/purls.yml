@@ -12,6 +12,7 @@
 - pkg:cargo/feruca@0.11.4
 - pkg:cargo/feruca@0.11.5
 - pkg:cargo/feruca@0.12.0
+- pkg:cargo/feruca@0.13.0
 - pkg:cargo/feruca@0.2.0
 - pkg:cargo/feruca@0.2.1
 - pkg:cargo/feruca@0.2.2
