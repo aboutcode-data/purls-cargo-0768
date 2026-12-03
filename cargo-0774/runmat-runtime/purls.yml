@@ -14,3 +14,13 @@
 - pkg:cargo/runmat-runtime@0.4.5
 - pkg:cargo/runmat-runtime@0.4.6
 - pkg:cargo/runmat-runtime@0.4.8
+- pkg:cargo/runmat-runtime@0.4.9
+- pkg:cargo/runmat-runtime@0.5.0
+- pkg:cargo/runmat-runtime@0.5.2
+- pkg:cargo/runmat-runtime@0.5.3
+- pkg:cargo/runmat-runtime@0.5.4
+- pkg:cargo/runmat-runtime@0.5.5
+- pkg:cargo/runmat-runtime@0.5.6
+- pkg:cargo/runmat-runtime@0.6.0
+- pkg:cargo/runmat-runtime@0.6.1
+- pkg:cargo/runmat-runtime@0.6.2
