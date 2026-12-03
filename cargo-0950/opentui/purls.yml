@@ -1,1 +1,8 @@
 - pkg:cargo/opentui@0.0.0
+- pkg:cargo/opentui@0.9.10
+- pkg:cargo/opentui@0.9.12
+- pkg:cargo/opentui@0.9.13
+- pkg:cargo/opentui@0.9.6
+- pkg:cargo/opentui@0.9.7
+- pkg:cargo/opentui@0.9.8
+- pkg:cargo/opentui@0.9.9
