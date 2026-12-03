@@ -9,3 +9,5 @@
 - pkg:cargo/rosql@0.4.12
 - pkg:cargo/rosql@0.5.0
 - pkg:cargo/rosql@0.5.3
+- pkg:cargo/rosql@0.5.4
+- pkg:cargo/rosql@0.5.5
