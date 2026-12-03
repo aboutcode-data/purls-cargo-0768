@@ -6,6 +6,10 @@
 - pkg:cargo/easyfix-session@0.10.0
 - pkg:cargo/easyfix-session@0.11.0
 - pkg:cargo/easyfix-session@0.11.1
+- pkg:cargo/easyfix-session@0.11.10
+- pkg:cargo/easyfix-session@0.11.11
+- pkg:cargo/easyfix-session@0.11.12
+- pkg:cargo/easyfix-session@0.11.13
 - pkg:cargo/easyfix-session@0.11.2
 - pkg:cargo/easyfix-session@0.11.3
 - pkg:cargo/easyfix-session@0.11.4
@@ -13,9 +17,11 @@
 - pkg:cargo/easyfix-session@0.11.6
 - pkg:cargo/easyfix-session@0.11.7
 - pkg:cargo/easyfix-session@0.11.8
+- pkg:cargo/easyfix-session@0.11.9
 - pkg:cargo/easyfix-session@0.2.0
 - pkg:cargo/easyfix-session@0.2.1
 - pkg:cargo/easyfix-session@0.2.2
+- pkg:cargo/easyfix-session@0.20.0
 - pkg:cargo/easyfix-session@0.3.0
 - pkg:cargo/easyfix-session@0.4.0
 - pkg:cargo/easyfix-session@0.5.0
