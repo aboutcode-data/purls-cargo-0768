@@ -19,6 +19,15 @@
 - pkg:cargo/rustdds@0.11.6
 - pkg:cargo/rustdds@0.11.7
 - pkg:cargo/rustdds@0.11.8
+- pkg:cargo/rustdds@0.12.0
+- pkg:cargo/rustdds@0.13.0
+- pkg:cargo/rustdds@0.13.1
+- pkg:cargo/rustdds@0.14.0
+- pkg:cargo/rustdds@0.14.1
+- pkg:cargo/rustdds@0.14.2
+- pkg:cargo/rustdds@0.14.3
+- pkg:cargo/rustdds@0.15.0
+- pkg:cargo/rustdds@0.15.1
 - pkg:cargo/rustdds@0.2.2
 - pkg:cargo/rustdds@0.2.3
 - pkg:cargo/rustdds@0.2.4

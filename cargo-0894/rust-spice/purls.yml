@@ -26,3 +26,5 @@
 - pkg:cargo/rust-spice@0.7.5
 - pkg:cargo/rust-spice@0.7.6
 - pkg:cargo/rust-spice@0.7.8
+- pkg:cargo/rust-spice@1.0.0
+- pkg:cargo/rust-spice@1.0.1

@@ -1,3 +1,6 @@
 - pkg:cargo/rustls-ring@0.0.0
 - pkg:cargo/rustls-ring@0.0.1
 - pkg:cargo/rustls-ring@0.1.0-dev.0
+- pkg:cargo/rustls-ring@0.1.0-dev.1
+- pkg:cargo/rustls-ring@0.24.0-dev.2
+- pkg:cargo/rustls-ring@0.24.0-dev.3
