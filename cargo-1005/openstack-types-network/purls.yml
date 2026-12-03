@@ -1,2 +1,4 @@
 - pkg:cargo/openstack-types-network@0.1.0
 - pkg:cargo/openstack-types-network@0.22.7
+- pkg:cargo/openstack-types-network@0.22.8
+- pkg:cargo/openstack-types-network@0.23.0
