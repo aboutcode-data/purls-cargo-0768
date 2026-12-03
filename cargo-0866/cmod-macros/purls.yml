@@ -14,3 +14,5 @@
 - pkg:cargo/cmod-macros@0.4.3
 - pkg:cargo/cmod-macros@0.4.5
 - pkg:cargo/cmod-macros@0.4.6
+- pkg:cargo/cmod-macros@0.4.7
+- pkg:cargo/cmod-macros@0.4.8
