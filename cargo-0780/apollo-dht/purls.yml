@@ -1,1 +1,8 @@
 - pkg:cargo/apollo-dht@0.10.0
+- pkg:cargo/apollo-dht@0.11.0
+- pkg:cargo/apollo-dht@0.11.1
+- pkg:cargo/apollo-dht@0.12.0
+- pkg:cargo/apollo-dht@0.12.1
+- pkg:cargo/apollo-dht@0.12.2
+- pkg:cargo/apollo-dht@0.13.0
+- pkg:cargo/apollo-dht@0.14.0

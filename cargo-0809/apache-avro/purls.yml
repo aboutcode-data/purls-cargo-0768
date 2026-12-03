@@ -8,3 +8,5 @@
 - pkg:cargo/apache-avro@0.20.0
 - pkg:cargo/apache-avro@0.21.0
 - pkg:cargo/apache-avro@0.22.0
+- pkg:cargo/apache-avro@0.23.0
+- pkg:cargo/apache-avro@0.23.0-rc0
