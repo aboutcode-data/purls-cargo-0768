@@ -1,1 +1,4 @@
 - pkg:cargo/rocketmq-dashboard-common@0.8.0
+- pkg:cargo/rocketmq-dashboard-common@0.9.0
+- pkg:cargo/rocketmq-dashboard-common@1.0.0
+- pkg:cargo/rocketmq-dashboard-common@1.1.0

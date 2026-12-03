@@ -14,3 +14,8 @@
 - pkg:cargo/rocksolid@2.5.4
 - pkg:cargo/rocksolid@2.5.5
 - pkg:cargo/rocksolid@2.5.6
+- pkg:cargo/rocksolid@2.6.0
+- pkg:cargo/rocksolid@2.7.0
+- pkg:cargo/rocksolid@3.0.0
+- pkg:cargo/rocksolid@3.1.0
+- pkg:cargo/rocksolid@3.2.0
