@@ -1,2 +1,7 @@
 - pkg:cargo/bvm-lang@0.2.5
 - pkg:cargo/bvm-lang@1.0.0
+- pkg:cargo/bvm-lang@2.0.0-alpha.1
+- pkg:cargo/bvm-lang@2.0.0-alpha.2
+- pkg:cargo/bvm-lang@2.0.0-alpha.3
+- pkg:cargo/bvm-lang@2.0.0-alpha.4
+- pkg:cargo/bvm-lang@2.0.0-alpha.5
