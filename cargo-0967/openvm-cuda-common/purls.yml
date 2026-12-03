@@ -1,3 +1,4 @@
 - pkg:cargo/openvm-cuda-common@2.0.0
 - pkg:cargo/openvm-cuda-common@2.0.0-test.0
 - pkg:cargo/openvm-cuda-common@2.0.1
+- pkg:cargo/openvm-cuda-common@2.1.0
