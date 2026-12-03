@@ -1,1 +1,14 @@
 - pkg:cargo/skippy-protocol@0.74.0
+- pkg:cargo/skippy-protocol@0.75.0
+- pkg:cargo/skippy-protocol@0.76.0
+- pkg:cargo/skippy-protocol@0.76.1
+- pkg:cargo/skippy-protocol@0.76.2
+- pkg:cargo/skippy-protocol@0.77.0
+- pkg:cargo/skippy-protocol@0.78.0
+- pkg:cargo/skippy-protocol@0.78.1
+- pkg:cargo/skippy-protocol@0.80.3
+- pkg:cargo/skippy-protocol@0.80.4
+- pkg:cargo/skippy-protocol@0.80.5
+- pkg:cargo/skippy-protocol@0.80.6
+- pkg:cargo/skippy-protocol@0.80.7
+- pkg:cargo/skippy-protocol@0.80.8
