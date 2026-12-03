@@ -1,1 +1,4 @@
 - pkg:cargo/rune-chain-ollama@0.1.0
+- pkg:cargo/rune-chain-ollama@0.2.0
+- pkg:cargo/rune-chain-ollama@0.3.0
+- pkg:cargo/rune-chain-ollama@0.3.1
