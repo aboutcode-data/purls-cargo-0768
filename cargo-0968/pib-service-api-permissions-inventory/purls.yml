@@ -62,3 +62,7 @@
 - pkg:cargo/pib-service-api-permissions-inventory@0.50.1
 - pkg:cargo/pib-service-api-permissions-inventory@0.51.0
 - pkg:cargo/pib-service-api-permissions-inventory@0.52.0
+- pkg:cargo/pib-service-api-permissions-inventory@0.53.0
+- pkg:cargo/pib-service-api-permissions-inventory@0.54.0
+- pkg:cargo/pib-service-api-permissions-inventory@0.55.0
+- pkg:cargo/pib-service-api-permissions-inventory@0.56.0
