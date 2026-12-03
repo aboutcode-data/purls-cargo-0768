@@ -1,5 +1,6 @@
 - pkg:cargo/easyhttpmock@0.1.0
 - pkg:cargo/easyhttpmock@0.1.1
+- pkg:cargo/easyhttpmock@0.1.3
 - pkg:cargo/easyhttpmock@0.1.3-beta.1
 - pkg:cargo/easyhttpmock@0.1.3-beta.10
 - pkg:cargo/easyhttpmock@0.1.3-beta.11
@@ -13,3 +14,6 @@
 - pkg:cargo/easyhttpmock@0.1.3-beta.7
 - pkg:cargo/easyhttpmock@0.1.3-beta.8
 - pkg:cargo/easyhttpmock@0.1.3-beta.9
+- pkg:cargo/easyhttpmock@0.1.4
+- pkg:cargo/easyhttpmock@0.1.5-beta.1
+- pkg:cargo/easyhttpmock@0.1.5-beta.2
