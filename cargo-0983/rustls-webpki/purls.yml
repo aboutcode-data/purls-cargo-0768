@@ -37,6 +37,10 @@
 - pkg:cargo/rustls-webpki@0.103.11
 - pkg:cargo/rustls-webpki@0.103.12
 - pkg:cargo/rustls-webpki@0.103.13
+- pkg:cargo/rustls-webpki@0.103.14
+- pkg:cargo/rustls-webpki@0.103.15
+- pkg:cargo/rustls-webpki@0.103.16
+- pkg:cargo/rustls-webpki@0.103.17
 - pkg:cargo/rustls-webpki@0.103.2
 - pkg:cargo/rustls-webpki@0.103.3
 - pkg:cargo/rustls-webpki@0.103.4
@@ -52,3 +56,5 @@
 - pkg:cargo/rustls-webpki@0.104.0-alpha.5
 - pkg:cargo/rustls-webpki@0.104.0-alpha.6
 - pkg:cargo/rustls-webpki@0.104.0-alpha.7
+- pkg:cargo/rustls-webpki@0.104.0-alpha.8
+- pkg:cargo/rustls-webpki@0.104.0-alpha.9
