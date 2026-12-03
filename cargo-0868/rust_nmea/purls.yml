@@ -2,3 +2,5 @@
 - pkg:cargo/rust_nmea@1.2.4
 - pkg:cargo/rust_nmea@1.2.5
 - pkg:cargo/rust_nmea@1.2.6
+- pkg:cargo/rust_nmea@2.0.0
+- pkg:cargo/rust_nmea@3.0.0
