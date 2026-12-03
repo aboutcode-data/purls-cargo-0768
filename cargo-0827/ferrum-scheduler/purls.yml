@@ -15,6 +15,8 @@
 - pkg:cargo/ferrum-scheduler@0.18.5
 - pkg:cargo/ferrum-scheduler@0.19.0
 - pkg:cargo/ferrum-scheduler@0.19.1
+- pkg:cargo/ferrum-scheduler@0.20.0
+- pkg:cargo/ferrum-scheduler@0.20.1
 - pkg:cargo/ferrum-scheduler@0.3.0
 - pkg:cargo/ferrum-scheduler@0.4.0
 - pkg:cargo/ferrum-scheduler@0.5.0
