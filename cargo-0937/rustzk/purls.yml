@@ -21,3 +21,7 @@
 - pkg:cargo/rustzk@0.4.7
 - pkg:cargo/rustzk@0.4.8
 - pkg:cargo/rustzk@0.4.9
+- pkg:cargo/rustzk@1.0.0
+- pkg:cargo/rustzk@1.0.1
+- pkg:cargo/rustzk@1.0.2
+- pkg:cargo/rustzk@1.1.0
