@@ -1,1 +1,8 @@
 - pkg:cargo/apidoc-macros@0.1.0
+- pkg:cargo/apidoc-macros@1.5.0
+- pkg:cargo/apidoc-macros@1.6.0
+- pkg:cargo/apidoc-macros@1.6.1
+- pkg:cargo/apidoc-macros@1.6.2
+- pkg:cargo/apidoc-macros@2.0.0
+- pkg:cargo/apidoc-macros@2.1.0
+- pkg:cargo/apidoc-macros@2.2.1

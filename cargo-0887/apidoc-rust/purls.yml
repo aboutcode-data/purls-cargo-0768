@@ -1,1 +1,8 @@
 - pkg:cargo/apidoc-rust@0.1.0
+- pkg:cargo/apidoc-rust@1.5.0
+- pkg:cargo/apidoc-rust@1.6.0
+- pkg:cargo/apidoc-rust@1.6.1
+- pkg:cargo/apidoc-rust@1.6.2
+- pkg:cargo/apidoc-rust@2.0.0
+- pkg:cargo/apidoc-rust@2.1.0
+- pkg:cargo/apidoc-rust@2.2.1

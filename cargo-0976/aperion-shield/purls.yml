@@ -2,4 +2,8 @@
 - pkg:cargo/aperion-shield@0.9.1
 - pkg:cargo/aperion-shield@1.0.0
 - pkg:cargo/aperion-shield@1.0.1
+- pkg:cargo/aperion-shield@1.24.2
+- pkg:cargo/aperion-shield@1.25.0
+- pkg:cargo/aperion-shield@1.25.1
+- pkg:cargo/aperion-shield@1.26.0
 - pkg:cargo/aperion-shield@1.4.0
