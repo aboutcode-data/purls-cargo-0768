@@ -10,3 +10,4 @@
 - pkg:cargo/build_html@2.6.0
 - pkg:cargo/build_html@2.7.0
 - pkg:cargo/build_html@2.8.0
+- pkg:cargo/build_html@2.9.0

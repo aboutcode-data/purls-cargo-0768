@@ -34,5 +34,8 @@
 - pkg:cargo/build-info-build@0.0.42
 - pkg:cargo/build-info-build@0.0.43
 - pkg:cargo/build-info-build@0.0.44
+- pkg:cargo/build-info-build@0.0.45
+- pkg:cargo/build-info-build@0.0.46
+- pkg:cargo/build-info-build@0.0.47
 - pkg:cargo/build-info-build@0.0.5
 - pkg:cargo/build-info-build@0.0.6
