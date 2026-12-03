@@ -9,3 +9,6 @@
 - pkg:cargo/rust-args-parser@1.0.0
 - pkg:cargo/rust-args-parser@1.0.1
 - pkg:cargo/rust-args-parser@2.0.0
+- pkg:cargo/rust-args-parser@2.0.1
+- pkg:cargo/rust-args-parser@2.1.0
+- pkg:cargo/rust-args-parser@3.0.0

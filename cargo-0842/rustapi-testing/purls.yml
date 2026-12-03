@@ -26,4 +26,14 @@
 - pkg:cargo/rustapi-testing@0.1.453
 - pkg:cargo/rustapi-testing@0.1.470
 - pkg:cargo/rustapi-testing@0.1.478
+- pkg:cargo/rustapi-testing@0.1.499
+- pkg:cargo/rustapi-testing@0.1.500
+- pkg:cargo/rustapi-testing@0.1.501
+- pkg:cargo/rustapi-testing@0.1.507
+- pkg:cargo/rustapi-testing@0.1.508
+- pkg:cargo/rustapi-testing@0.1.528
+- pkg:cargo/rustapi-testing@0.1.537
 - pkg:cargo/rustapi-testing@0.1.9
+- pkg:cargo/rustapi-testing@0.2.0
+- pkg:cargo/rustapi-testing@0.2.1
+- pkg:cargo/rustapi-testing@0.2.2
