@@ -1,0 +1,3 @@
+- pkg:cargo/rustclamp-postgres@0.0.0
+- pkg:cargo/rustclamp-postgres@1.0.0
+- pkg:cargo/rustclamp-postgres@1.1.0
