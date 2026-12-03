@@ -1,0 +1,5 @@
+- pkg:cargo/rustaco-lsp@0.1.0
+- pkg:cargo/rustaco-lsp@0.2.0
+- pkg:cargo/rustaco-lsp@0.3.0
+- pkg:cargo/rustaco-lsp@1.0.0
+- pkg:cargo/rustaco-lsp@1.1.0

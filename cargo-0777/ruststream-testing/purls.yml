@@ -1,0 +1,2 @@
+- pkg:cargo/ruststream-testing@0.7.7
+- pkg:cargo/ruststream-testing@0.8.0-rc.1
