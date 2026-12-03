@@ -36,6 +36,11 @@
 - pkg:cargo/optionable@0.17.0
 - pkg:cargo/optionable@0.17.1
 - pkg:cargo/optionable@0.17.2
+- pkg:cargo/optionable@0.17.3
+- pkg:cargo/optionable@0.17.4
+- pkg:cargo/optionable@0.17.5
+- pkg:cargo/optionable@0.17.6
+- pkg:cargo/optionable@0.17.7
 - pkg:cargo/optionable@0.2.0
 - pkg:cargo/optionable@0.2.1
 - pkg:cargo/optionable@0.2.2
