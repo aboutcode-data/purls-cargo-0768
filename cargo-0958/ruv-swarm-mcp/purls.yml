@@ -1,2 +1,5 @@
 - pkg:cargo/ruv-swarm-mcp@0.1.0
 - pkg:cargo/ruv-swarm-mcp@0.2.0
+- pkg:cargo/ruv-swarm-mcp@1.0.6
+- pkg:cargo/ruv-swarm-mcp@1.0.7
+- pkg:cargo/ruv-swarm-mcp@1.0.8
