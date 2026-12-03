@@ -6,6 +6,9 @@
 - pkg:cargo/mindtask@0.11.0
 - pkg:cargo/mindtask@0.12.0
 - pkg:cargo/mindtask@0.13.0
+- pkg:cargo/mindtask@0.14.0
+- pkg:cargo/mindtask@0.17.0
+- pkg:cargo/mindtask@0.17.1
 - pkg:cargo/mindtask@0.2.0
 - pkg:cargo/mindtask@0.2.1
 - pkg:cargo/mindtask@0.3.0
