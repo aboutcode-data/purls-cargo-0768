@@ -1,0 +1,11 @@
+- pkg:cargo/athena-auth-core@1.10.0
+- pkg:cargo/athena-auth-core@1.12.2
+- pkg:cargo/athena-auth-core@1.13.0
+- pkg:cargo/athena-auth-core@1.13.1
+- pkg:cargo/athena-auth-core@1.14.0
+- pkg:cargo/athena-auth-core@1.14.2
+- pkg:cargo/athena-auth-core@1.14.3
+- pkg:cargo/athena-auth-core@1.14.4
+- pkg:cargo/athena-auth-core@1.9.1
+- pkg:cargo/athena-auth-core@1.9.4
+- pkg:cargo/athena-auth-core@1.9.5
