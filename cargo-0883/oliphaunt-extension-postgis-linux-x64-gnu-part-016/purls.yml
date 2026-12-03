@@ -1,1 +1,3 @@
 - pkg:cargo/oliphaunt-extension-postgis-linux-x64-gnu-part-016@0.1.0
+- pkg:cargo/oliphaunt-extension-postgis-linux-x64-gnu-part-016@0.1.1
+- pkg:cargo/oliphaunt-extension-postgis-linux-x64-gnu-part-016@0.2.0

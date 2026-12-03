@@ -1,1 +1,6 @@
 - pkg:cargo/oliphaunt-build@0.1.0
+- pkg:cargo/oliphaunt-build@0.1.1
+- pkg:cargo/oliphaunt-build@0.2.0
+- pkg:cargo/oliphaunt-build@0.3.0
+- pkg:cargo/oliphaunt-build@0.3.1
+- pkg:cargo/oliphaunt-build@0.3.2
