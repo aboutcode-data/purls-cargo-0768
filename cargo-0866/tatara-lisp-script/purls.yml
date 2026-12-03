@@ -63,6 +63,7 @@
 - pkg:cargo/tatara-lisp-script@0.4.24
 - pkg:cargo/tatara-lisp-script@0.4.25
 - pkg:cargo/tatara-lisp-script@0.4.26
+- pkg:cargo/tatara-lisp-script@0.4.27
 - pkg:cargo/tatara-lisp-script@0.4.3
 - pkg:cargo/tatara-lisp-script@0.4.4
 - pkg:cargo/tatara-lisp-script@0.4.5
