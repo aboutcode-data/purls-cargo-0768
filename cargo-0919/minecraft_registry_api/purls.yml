@@ -10,3 +10,8 @@
 - pkg:cargo/minecraft_registry_api@1.4.0
 - pkg:cargo/minecraft_registry_api@1.4.1
 - pkg:cargo/minecraft_registry_api@1.4.2
+- pkg:cargo/minecraft_registry_api@1.4.3
+- pkg:cargo/minecraft_registry_api@1.5.0
+- pkg:cargo/minecraft_registry_api@2.0.0
+- pkg:cargo/minecraft_registry_api@2.0.1
+- pkg:cargo/minecraft_registry_api@2.0.2

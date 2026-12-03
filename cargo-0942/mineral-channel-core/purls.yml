@@ -1,0 +1,3 @@
+- pkg:cargo/mineral-channel-core@0.5.10
+- pkg:cargo/mineral-channel-core@0.6.0
+- pkg:cargo/mineral-channel-core@0.6.1
