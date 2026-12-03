@@ -1,3 +1,4 @@
 - pkg:cargo/corevm-builder-common@0.1.26
 - pkg:cargo/corevm-builder-common@0.1.28
 - pkg:cargo/corevm-builder-common@0.1.29
+- pkg:cargo/corevm-builder-common@0.2.0
