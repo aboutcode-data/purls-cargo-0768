@@ -6,6 +6,7 @@
 - pkg:cargo/tano-native@0.15.0
 - pkg:cargo/tano-native@0.16.0
 - pkg:cargo/tano-native@0.17.0
+- pkg:cargo/tano-native@0.18.0
 - pkg:cargo/tano-native@0.8.1
 - pkg:cargo/tano-native@0.9.0
 - pkg:cargo/tano-native@0.9.1
