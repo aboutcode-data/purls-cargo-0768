@@ -1,0 +1,3 @@
+- pkg:cargo/openapi-aggregator@0.15.2
+- pkg:cargo/openapi-aggregator@0.16.0
+- pkg:cargo/openapi-aggregator@0.9.0

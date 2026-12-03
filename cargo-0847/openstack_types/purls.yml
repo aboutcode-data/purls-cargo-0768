@@ -13,3 +13,5 @@
 - pkg:cargo/openstack_types@0.22.5
 - pkg:cargo/openstack_types@0.22.6
 - pkg:cargo/openstack_types@0.22.7
+- pkg:cargo/openstack_types@0.22.8
+- pkg:cargo/openstack_types@0.23.0

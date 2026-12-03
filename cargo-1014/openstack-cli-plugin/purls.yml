@@ -1,0 +1,2 @@
+- pkg:cargo/openstack-cli-plugin@0.13.7
+- pkg:cargo/openstack-cli-plugin@0.13.8
