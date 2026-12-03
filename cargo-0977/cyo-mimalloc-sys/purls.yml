@@ -1,0 +1,2 @@
+- pkg:cargo/cyo-mimalloc-sys@0.0.1
+- pkg:cargo/cyo-mimalloc-sys@0.0.2
