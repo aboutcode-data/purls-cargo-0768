@@ -6,3 +6,7 @@
 - pkg:cargo/rumqttc-v4-next@0.32.0
 - pkg:cargo/rumqttc-v4-next@0.33.0
 - pkg:cargo/rumqttc-v4-next@0.33.1
+- pkg:cargo/rumqttc-v4-next@0.33.2
+- pkg:cargo/rumqttc-v4-next@0.33.3
+- pkg:cargo/rumqttc-v4-next@0.34.0
+- pkg:cargo/rumqttc-v4-next@0.34.0-alpha
