@@ -1,0 +1,4 @@
+- pkg:cargo/rungbot-backtest@0.5.12
+- pkg:cargo/rungbot-backtest@0.5.6
+- pkg:cargo/rungbot-backtest@0.5.7
+- pkg:cargo/rungbot-backtest@0.6.0
