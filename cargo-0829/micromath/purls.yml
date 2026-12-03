@@ -16,3 +16,4 @@
 - pkg:cargo/micromath@2.0.0
 - pkg:cargo/micromath@2.0.0-pre
 - pkg:cargo/micromath@2.1.0
+- pkg:cargo/micromath@2.2.0

@@ -31,7 +31,17 @@
 - pkg:cargo/micrortu_wasm_global_shared_data@0.5.20
 - pkg:cargo/micrortu_wasm_global_shared_data@0.5.21
 - pkg:cargo/micrortu_wasm_global_shared_data@0.5.22
+- pkg:cargo/micrortu_wasm_global_shared_data@0.5.23
+- pkg:cargo/micrortu_wasm_global_shared_data@0.5.24
+- pkg:cargo/micrortu_wasm_global_shared_data@0.5.25
+- pkg:cargo/micrortu_wasm_global_shared_data@0.5.26
+- pkg:cargo/micrortu_wasm_global_shared_data@0.5.27
+- pkg:cargo/micrortu_wasm_global_shared_data@0.5.28
+- pkg:cargo/micrortu_wasm_global_shared_data@0.5.29
 - pkg:cargo/micrortu_wasm_global_shared_data@0.5.3
+- pkg:cargo/micrortu_wasm_global_shared_data@0.5.30
+- pkg:cargo/micrortu_wasm_global_shared_data@0.5.31
+- pkg:cargo/micrortu_wasm_global_shared_data@0.5.32
 - pkg:cargo/micrortu_wasm_global_shared_data@0.5.4
 - pkg:cargo/micrortu_wasm_global_shared_data@0.5.5
 - pkg:cargo/micrortu_wasm_global_shared_data@0.5.6
