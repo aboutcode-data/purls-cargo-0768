@@ -2,3 +2,4 @@
 - pkg:cargo/ignit_render_graph@1.6.1
 - pkg:cargo/ignit_render_graph@1.6.2
 - pkg:cargo/ignit_render_graph@1.6.3
+- pkg:cargo/ignit_render_graph@1.7.0
