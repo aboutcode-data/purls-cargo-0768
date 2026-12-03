@@ -9,3 +9,4 @@
 - pkg:cargo/ferroui-linuxframebuffer@0.4.0
 - pkg:cargo/ferroui-linuxframebuffer@0.4.0-preview.1
 - pkg:cargo/ferroui-linuxframebuffer@0.5.0
+- pkg:cargo/ferroui-linuxframebuffer@0.6.0
