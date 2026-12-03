@@ -37,3 +37,5 @@
 - pkg:cargo/buoyant@0.7.0-alpha.1
 - pkg:cargo/buoyant@0.7.0-alpha.2
 - pkg:cargo/buoyant@0.7.0-alpha.3
+- pkg:cargo/buoyant@0.7.1
+- pkg:cargo/buoyant@0.8.0-alpha.0
