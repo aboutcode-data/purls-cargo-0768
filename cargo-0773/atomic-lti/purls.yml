@@ -1,2 +1,3 @@
 - pkg:cargo/atomic-lti@2.1.0
 - pkg:cargo/atomic-lti@2.2.0
+- pkg:cargo/atomic-lti@3.0.0
