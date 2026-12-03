@@ -1,2 +1,4 @@
 - pkg:cargo/miter-harness@0.1.0-alpha.1
 - pkg:cargo/miter-harness@0.1.0-alpha.2
+- pkg:cargo/miter-harness@0.1.0-beta.3
+- pkg:cargo/miter-harness@0.1.0-beta.4

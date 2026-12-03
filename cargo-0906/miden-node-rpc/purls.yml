@@ -72,6 +72,11 @@
 - pkg:cargo/miden-node-rpc@0.17.4
 - pkg:cargo/miden-node-rpc@0.17.5
 - pkg:cargo/miden-node-rpc@0.17.6
+- pkg:cargo/miden-node-rpc@0.18.0
+- pkg:cargo/miden-node-rpc@0.18.1
+- pkg:cargo/miden-node-rpc@0.18.2
+- pkg:cargo/miden-node-rpc@0.18.3
+- pkg:cargo/miden-node-rpc@0.18.4
 - pkg:cargo/miden-node-rpc@0.2.0
 - pkg:cargo/miden-node-rpc@0.2.1
 - pkg:cargo/miden-node-rpc@0.3.0

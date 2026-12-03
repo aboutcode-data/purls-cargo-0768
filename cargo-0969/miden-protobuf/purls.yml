@@ -7,3 +7,5 @@
 - pkg:cargo/miden-protobuf@0.17.0-rc.8
 - pkg:cargo/miden-protobuf@0.17.0-rc.9
 - pkg:cargo/miden-protobuf@0.17.1
+- pkg:cargo/miden-protobuf@0.18.0
+- pkg:cargo/miden-protobuf@0.19.0
