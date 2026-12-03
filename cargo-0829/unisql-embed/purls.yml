@@ -10,5 +10,8 @@
 - pkg:cargo/unisql-embed@0.27.0
 - pkg:cargo/unisql-embed@0.27.10
 - pkg:cargo/unisql-embed@0.27.15
+- pkg:cargo/unisql-embed@0.27.19
+- pkg:cargo/unisql-embed@0.27.20
+- pkg:cargo/unisql-embed@0.27.21
 - pkg:cargo/unisql-embed@0.27.8
 - pkg:cargo/unisql-embed@0.27.9
