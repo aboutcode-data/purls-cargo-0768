@@ -1,4 +1,9 @@
 - pkg:cargo/rustmax-cli@0.0.1
+- pkg:cargo/rustmax-cli@0.0.10
+- pkg:cargo/rustmax-cli@0.0.11
+- pkg:cargo/rustmax-cli@0.0.12
+- pkg:cargo/rustmax-cli@0.0.13
+- pkg:cargo/rustmax-cli@0.0.14
 - pkg:cargo/rustmax-cli@0.0.2
 - pkg:cargo/rustmax-cli@0.0.3
 - pkg:cargo/rustmax-cli@0.0.4

@@ -385,6 +385,7 @@
 - pkg:cargo/rustdb@7.0.60
 - pkg:cargo/rustdb@7.0.61
 - pkg:cargo/rustdb@7.0.62
+- pkg:cargo/rustdb@7.0.63
 - pkg:cargo/rustdb@7.0.7
 - pkg:cargo/rustdb@7.0.8
 - pkg:cargo/rustdb@7.0.9
