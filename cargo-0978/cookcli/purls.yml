@@ -31,3 +31,4 @@
 - pkg:cargo/cookcli@0.40.0
 - pkg:cargo/cookcli@0.41.0
 - pkg:cargo/cookcli@0.41.1
+- pkg:cargo/cookcli@0.42.0
