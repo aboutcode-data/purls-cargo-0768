@@ -1,0 +1,5 @@
+- pkg:cargo/rusuna-http-client@0.2.0
+- pkg:cargo/rusuna-http-client@0.2.1
+- pkg:cargo/rusuna-http-client@0.3.0
+- pkg:cargo/rusuna-http-client@0.4.0
+- pkg:cargo/rusuna-http-client@0.5.0

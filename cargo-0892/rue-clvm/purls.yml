@@ -1,3 +1,7 @@
 - pkg:cargo/rue-clvm@0.1.0
 - pkg:cargo/rue-clvm@0.1.1
+- pkg:cargo/rue-clvm@0.11.0
+- pkg:cargo/rue-clvm@0.12.0
+- pkg:cargo/rue-clvm@0.13.0
+- pkg:cargo/rue-clvm@0.13.1
 - pkg:cargo/rue-clvm@0.2.0

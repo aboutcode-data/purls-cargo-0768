@@ -5,3 +5,5 @@
 - pkg:cargo/rubedo-ssg@0.3.1
 - pkg:cargo/rubedo-ssg@0.4.0
 - pkg:cargo/rubedo-ssg@0.5.0
+- pkg:cargo/rubedo-ssg@1.0.0
+- pkg:cargo/rubedo-ssg@1.1.0
