@@ -14,7 +14,11 @@
 - pkg:cargo/svipall-quic@1.4.0
 - pkg:cargo/svipall-quic@2.0.0
 - pkg:cargo/svipall-quic@2.1.0
+- pkg:cargo/svipall-quic@2.11.0
 - pkg:cargo/svipall-quic@2.2.0
 - pkg:cargo/svipall-quic@2.4.0
 - pkg:cargo/svipall-quic@2.5.0
 - pkg:cargo/svipall-quic@2.6.0
+- pkg:cargo/svipall-quic@2.7.0
+- pkg:cargo/svipall-quic@2.8.0
+- pkg:cargo/svipall-quic@2.9.0
