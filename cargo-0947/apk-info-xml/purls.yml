@@ -1,9 +1,12 @@
 - pkg:cargo/apk-info-xml@1.0.10
 - pkg:cargo/apk-info-xml@1.0.11
 - pkg:cargo/apk-info-xml@1.0.12
+- pkg:cargo/apk-info-xml@1.0.13
 - pkg:cargo/apk-info-xml@1.0.4
 - pkg:cargo/apk-info-xml@1.0.5
 - pkg:cargo/apk-info-xml@1.0.6
 - pkg:cargo/apk-info-xml@1.0.7
 - pkg:cargo/apk-info-xml@1.0.8
 - pkg:cargo/apk-info-xml@1.0.9
+- pkg:cargo/apk-info-xml@1.1.0
+- pkg:cargo/apk-info-xml@1.1.1
