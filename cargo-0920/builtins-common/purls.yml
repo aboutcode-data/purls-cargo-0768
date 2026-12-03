@@ -1,1 +1,3 @@
 - pkg:cargo/builtins-common@1.10.0
+- pkg:cargo/builtins-common@2.0.0
+- pkg:cargo/builtins-common@2.0.0-pre.1
