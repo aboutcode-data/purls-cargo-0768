@@ -1,4 +1,5 @@
 - pkg:cargo/composefs-boot@0.10.0
+- pkg:cargo/composefs-boot@0.10.1
 - pkg:cargo/composefs-boot@0.3.0
 - pkg:cargo/composefs-boot@0.7.0
 - pkg:cargo/composefs-boot@0.9.0
