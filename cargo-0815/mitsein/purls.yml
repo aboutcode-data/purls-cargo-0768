@@ -1,6 +1,7 @@
 - pkg:cargo/mitsein@0.0.0
 - pkg:cargo/mitsein@0.1.0
 - pkg:cargo/mitsein@0.1.1
+- pkg:cargo/mitsein@0.10.0
 - pkg:cargo/mitsein@0.2.0
 - pkg:cargo/mitsein@0.3.0
 - pkg:cargo/mitsein@0.4.0
@@ -9,5 +10,8 @@
 - pkg:cargo/mitsein@0.6.0
 - pkg:cargo/mitsein@0.6.1
 - pkg:cargo/mitsein@0.7.0
+- pkg:cargo/mitsein@0.7.1
 - pkg:cargo/mitsein@0.8.0
+- pkg:cargo/mitsein@0.8.1
 - pkg:cargo/mitsein@0.9.0
+- pkg:cargo/mitsein@0.9.1

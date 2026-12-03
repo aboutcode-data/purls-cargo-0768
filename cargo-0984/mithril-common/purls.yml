@@ -23,3 +23,4 @@
 - pkg:cargo/mithril-common@0.6.43
 - pkg:cargo/mithril-common@0.6.67
 - pkg:cargo/mithril-common@0.7.14
+- pkg:cargo/mithril-common@0.8.3
