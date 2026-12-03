@@ -14,3 +14,4 @@
 - pkg:cargo/open-kioku-embeddings@3.0.3
 - pkg:cargo/open-kioku-embeddings@3.0.4
 - pkg:cargo/open-kioku-embeddings@3.1.0
+- pkg:cargo/open-kioku-embeddings@4.0.0
