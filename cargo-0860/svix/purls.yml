@@ -162,6 +162,7 @@
 - pkg:cargo/svix@2.10.0
 - pkg:cargo/svix@2.11.0
 - pkg:cargo/svix@2.11.1
+- pkg:cargo/svix@2.11.2
 - pkg:cargo/svix@2.2.0
 - pkg:cargo/svix@2.3.0
 - pkg:cargo/svix@2.4.0
