@@ -26,3 +26,4 @@
 - pkg:cargo/cosmian_pkcs11@5.26.0
 - pkg:cargo/cosmian_pkcs11@5.27.0
 - pkg:cargo/cosmian_pkcs11@5.28.0
+- pkg:cargo/cosmian_pkcs11@5.30.0
