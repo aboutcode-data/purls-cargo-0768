@@ -4,6 +4,9 @@
 - pkg:cargo/opys@0.10.1
 - pkg:cargo/opys@0.11.0
 - pkg:cargo/opys@0.12.0
+- pkg:cargo/opys@0.13.0
+- pkg:cargo/opys@0.13.1
+- pkg:cargo/opys@0.14.0
 - pkg:cargo/opys@0.2.0
 - pkg:cargo/opys@0.3.0
 - pkg:cargo/opys@0.4.0
