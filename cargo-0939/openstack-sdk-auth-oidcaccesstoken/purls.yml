@@ -1,2 +1,4 @@
 - pkg:cargo/openstack-sdk-auth-oidcaccesstoken@0.22.5
 - pkg:cargo/openstack-sdk-auth-oidcaccesstoken@0.22.6
+- pkg:cargo/openstack-sdk-auth-oidcaccesstoken@0.22.7
+- pkg:cargo/openstack-sdk-auth-oidcaccesstoken@0.22.8

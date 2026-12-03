@@ -25,3 +25,4 @@
 - pkg:cargo/opencc-sys@0.5.0%2B1.4.0
 - pkg:cargo/opencc-sys@0.5.1%2B1.4.1
 - pkg:cargo/opencc-sys@0.5.2%2B1.4.1
+- pkg:cargo/opencc-sys@0.6.0%2B1.4.1
