@@ -70,6 +70,7 @@
 - pkg:cargo/feagi-npu-runtime@0.0.65
 - pkg:cargo/feagi-npu-runtime@0.0.66
 - pkg:cargo/feagi-npu-runtime@0.0.67
+- pkg:cargo/feagi-npu-runtime@0.0.68
 - pkg:cargo/feagi-npu-runtime@0.0.7
 - pkg:cargo/feagi-npu-runtime@0.0.8
 - pkg:cargo/feagi-npu-runtime@0.0.9
