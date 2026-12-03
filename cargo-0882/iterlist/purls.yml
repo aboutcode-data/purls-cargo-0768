@@ -12,3 +12,4 @@
 - pkg:cargo/iterlist@0.4.4
 - pkg:cargo/iterlist@0.4.5
 - pkg:cargo/iterlist@0.5.0
+- pkg:cargo/iterlist@1.0.0
