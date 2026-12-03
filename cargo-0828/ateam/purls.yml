@@ -34,6 +34,9 @@
 - pkg:cargo/ateam@1.0.12
 - pkg:cargo/ateam@1.0.13
 - pkg:cargo/ateam@1.0.14
+- pkg:cargo/ateam@1.0.15
+- pkg:cargo/ateam@1.0.16
+- pkg:cargo/ateam@1.0.17
 - pkg:cargo/ateam@1.0.2
 - pkg:cargo/ateam@1.0.3
 - pkg:cargo/ateam@1.0.4
