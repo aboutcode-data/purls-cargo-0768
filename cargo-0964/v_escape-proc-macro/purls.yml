@@ -1,1 +1,2 @@
 - pkg:cargo/v_escape-proc-macro@0.1.0
+- pkg:cargo/v_escape-proc-macro@1.0.0
