@@ -1,2 +1,4 @@
 - pkg:cargo/rust-yespower@0.1.0
 - pkg:cargo/rust-yespower@0.2.0
+- pkg:cargo/rust-yespower@0.3.0
+- pkg:cargo/rust-yespower@0.4.0
