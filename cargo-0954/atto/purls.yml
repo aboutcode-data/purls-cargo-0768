@@ -11,6 +11,11 @@
 - pkg:cargo/atto@1.0.8
 - pkg:cargo/atto@1.0.9
 - pkg:cargo/atto@1.1.0
+- pkg:cargo/atto@1.10.0
+- pkg:cargo/atto@1.11.2
+- pkg:cargo/atto@1.11.3
+- pkg:cargo/atto@1.11.4
+- pkg:cargo/atto@1.12.0
 - pkg:cargo/atto@1.2.0
 - pkg:cargo/atto@1.2.1
 - pkg:cargo/atto@1.3.1
