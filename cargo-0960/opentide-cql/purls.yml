@@ -1,0 +1,14 @@
+- pkg:cargo/opentide-cql@0.12.0
+- pkg:cargo/opentide-cql@0.12.1
+- pkg:cargo/opentide-cql@0.13.0
+- pkg:cargo/opentide-cql@0.14.0
+- pkg:cargo/opentide-cql@0.15.0
+- pkg:cargo/opentide-cql@0.16.0
+- pkg:cargo/opentide-cql@0.16.1
+- pkg:cargo/opentide-cql@1.0.0
+- pkg:cargo/opentide-cql@1.0.0-rc.1
+- pkg:cargo/opentide-cql@1.0.0-rc.2
+- pkg:cargo/opentide-cql@1.0.0-rc.3
+- pkg:cargo/opentide-cql@1.0.0-rc.4
+- pkg:cargo/opentide-cql@1.0.0-rc.5
+- pkg:cargo/opentide-cql@1.1.0
