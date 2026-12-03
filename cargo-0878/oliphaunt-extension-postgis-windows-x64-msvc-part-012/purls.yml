@@ -1,1 +1,3 @@
 - pkg:cargo/oliphaunt-extension-postgis-windows-x64-msvc-part-012@0.1.0
+- pkg:cargo/oliphaunt-extension-postgis-windows-x64-msvc-part-012@0.1.1
+- pkg:cargo/oliphaunt-extension-postgis-windows-x64-msvc-part-012@0.2.0
