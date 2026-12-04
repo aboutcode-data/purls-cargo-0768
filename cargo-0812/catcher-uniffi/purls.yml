@@ -18,3 +18,4 @@
 - pkg:cargo/catcher-uniffi@0.3.7
 - pkg:cargo/catcher-uniffi@0.3.8
 - pkg:cargo/catcher-uniffi@0.3.9
+- pkg:cargo/catcher-uniffi@0.5.0
