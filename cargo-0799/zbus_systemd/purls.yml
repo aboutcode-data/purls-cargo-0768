@@ -23,3 +23,6 @@
 - pkg:cargo/zbus_systemd@0.25900.0
 - pkg:cargo/zbus_systemd@0.25901.0
 - pkg:cargo/zbus_systemd@0.26000.0
+- pkg:cargo/zbus_systemd@0.26100.0
+- pkg:cargo/zbus_systemd@0.26200.0
+- pkg:cargo/zbus_systemd@0.26201.0

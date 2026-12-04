@@ -21,3 +21,5 @@
 - pkg:cargo/zbar-rust@0.0.6
 - pkg:cargo/zbar-rust@0.0.7
 - pkg:cargo/zbar-rust@0.0.9
+- pkg:cargo/zbar-rust@0.1.0
+- pkg:cargo/zbar-rust@0.1.1
