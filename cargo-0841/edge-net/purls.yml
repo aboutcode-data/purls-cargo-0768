@@ -8,6 +8,10 @@
 - pkg:cargo/edge-net@0.12.0
 - pkg:cargo/edge-net@0.13.0
 - pkg:cargo/edge-net@0.13.1
+- pkg:cargo/edge-net@0.14.0
+- pkg:cargo/edge-net@0.15.0
+- pkg:cargo/edge-net@0.16.0
+- pkg:cargo/edge-net@0.17.0
 - pkg:cargo/edge-net@0.2.0
 - pkg:cargo/edge-net@0.3.0
 - pkg:cargo/edge-net@0.4.0
