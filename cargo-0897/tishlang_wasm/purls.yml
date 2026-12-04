@@ -81,3 +81,4 @@
 - pkg:cargo/tishlang_wasm@4.2.4
 - pkg:cargo/tishlang_wasm@4.2.5
 - pkg:cargo/tishlang_wasm@4.2.7
+- pkg:cargo/tishlang_wasm@4.3.0
