@@ -13,3 +13,5 @@
 - pkg:cargo/ebml-iterable@0.6.1
 - pkg:cargo/ebml-iterable@0.6.2
 - pkg:cargo/ebml-iterable@0.6.3
+- pkg:cargo/ebml-iterable@0.7.0
+- pkg:cargo/ebml-iterable@0.7.1
