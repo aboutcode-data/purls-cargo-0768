@@ -1,4 +1,5 @@
 - pkg:cargo/cardinal-harness@0.10.0
 - pkg:cargo/cardinal-harness@0.11.0
 - pkg:cargo/cardinal-harness@0.11.1
+- pkg:cargo/cardinal-harness@0.11.2
 - pkg:cargo/cardinal-harness@0.9.0
