@@ -1,2 +1,5 @@
+- pkg:cargo/forge-dsl@2026.10.1
 - pkg:cargo/forge-dsl@2026.7.27
 - pkg:cargo/forge-dsl@2026.7.28
+- pkg:cargo/forge-dsl@2026.9.7
+- pkg:cargo/forge-dsl@2026.9.8
