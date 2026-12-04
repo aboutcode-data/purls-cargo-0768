@@ -1,6 +1,9 @@
+- pkg:cargo/skippy-model-package@0.80.10
+- pkg:cargo/skippy-model-package@0.80.11
 - pkg:cargo/skippy-model-package@0.80.3
 - pkg:cargo/skippy-model-package@0.80.4
 - pkg:cargo/skippy-model-package@0.80.5
 - pkg:cargo/skippy-model-package@0.80.6
 - pkg:cargo/skippy-model-package@0.80.7
 - pkg:cargo/skippy-model-package@0.80.8
+- pkg:cargo/skippy-model-package@0.80.9
