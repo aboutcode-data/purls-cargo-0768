@@ -3,4 +3,9 @@
 - pkg:cargo/dora-ros2-bridge-arrow@1.0.0-rc.5
 - pkg:cargo/dora-ros2-bridge-arrow@1.0.1
 - pkg:cargo/dora-ros2-bridge-arrow@1.1.0
+- pkg:cargo/dora-ros2-bridge-arrow@1.2.0
 - pkg:cargo/dora-ros2-bridge-arrow@1.2.0-rc.1
+- pkg:cargo/dora-ros2-bridge-arrow@1.2.0-rc.2
+- pkg:cargo/dora-ros2-bridge-arrow@1.2.0-rc.3
+- pkg:cargo/dora-ros2-bridge-arrow@1.2.0-rc.4
+- pkg:cargo/dora-ros2-bridge-arrow@1.2.0-rc.5
