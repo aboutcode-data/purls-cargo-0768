@@ -26,6 +26,7 @@
 - pkg:cargo/rullst-macros@12.1.2
 - pkg:cargo/rullst-macros@12.2.0
 - pkg:cargo/rullst-macros@12.3.0
+- pkg:cargo/rullst-macros@13.0.0
 - pkg:cargo/rullst-macros@13.0.0-alpha.1
 - pkg:cargo/rullst-macros@13.0.0-alpha.2
 - pkg:cargo/rullst-macros@13.0.0-alpha.3

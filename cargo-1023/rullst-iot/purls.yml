@@ -5,6 +5,7 @@
 - pkg:cargo/rullst-iot@12.1.2
 - pkg:cargo/rullst-iot@12.2.0
 - pkg:cargo/rullst-iot@12.3.0
+- pkg:cargo/rullst-iot@13.0.0
 - pkg:cargo/rullst-iot@13.0.0-alpha.1
 - pkg:cargo/rullst-iot@13.0.0-alpha.2
 - pkg:cargo/rullst-iot@13.0.0-alpha.3
