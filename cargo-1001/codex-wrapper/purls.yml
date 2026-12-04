@@ -16,3 +16,5 @@
 - pkg:cargo/codex-wrapper@0.4.9
 - pkg:cargo/codex-wrapper@0.5.0
 - pkg:cargo/codex-wrapper@0.5.1
+- pkg:cargo/codex-wrapper@0.5.2
+- pkg:cargo/codex-wrapper@0.5.3
