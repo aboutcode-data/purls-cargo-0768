@@ -4,3 +4,4 @@
 - pkg:cargo/vsql-sqlx@1.7.1
 - pkg:cargo/vsql-sqlx@1.8.0
 - pkg:cargo/vsql-sqlx@1.9.2
+- pkg:cargo/vsql-sqlx@1.9.3
