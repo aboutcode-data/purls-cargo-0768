@@ -57,6 +57,9 @@
 - pkg:cargo/quillmark-content@0.145.1
 - pkg:cargo/quillmark-content@0.146.0
 - pkg:cargo/quillmark-content@0.146.1
+- pkg:cargo/quillmark-content@0.147.0
+- pkg:cargo/quillmark-content@0.147.1
+- pkg:cargo/quillmark-content@0.147.2
 - pkg:cargo/quillmark-content@0.94.0
 - pkg:cargo/quillmark-content@0.95.0
 - pkg:cargo/quillmark-content@0.95.1
