@@ -28,3 +28,4 @@
 - pkg:cargo/cooldown-conda@0.0.8
 - pkg:cargo/cooldown-conda@0.0.9
 - pkg:cargo/cooldown-conda@0.1.0
+- pkg:cargo/cooldown-conda@0.1.1
