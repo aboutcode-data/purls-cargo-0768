@@ -1,2 +1,7 @@
 - pkg:cargo/foundation_connectrpc@0.0.1
+- pkg:cargo/foundation_connectrpc@0.0.12
+- pkg:cargo/foundation_connectrpc@0.0.13
+- pkg:cargo/foundation_connectrpc@0.0.16
+- pkg:cargo/foundation_connectrpc@0.0.19
 - pkg:cargo/foundation_connectrpc@0.0.2
+- pkg:cargo/foundation_connectrpc@0.0.3
