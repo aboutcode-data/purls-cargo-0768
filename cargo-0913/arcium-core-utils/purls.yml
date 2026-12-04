@@ -55,3 +55,4 @@
 - pkg:cargo/arcium-core-utils@0.8.4
 - pkg:cargo/arcium-core-utils@0.8.5
 - pkg:cargo/arcium-core-utils@0.8.6
+- pkg:cargo/arcium-core-utils@0.9.0
