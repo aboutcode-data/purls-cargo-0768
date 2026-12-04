@@ -13,6 +13,8 @@
 - pkg:cargo/eryx-precompile@0.16.2
 - pkg:cargo/eryx-precompile@0.16.3
 - pkg:cargo/eryx-precompile@0.16.4
+- pkg:cargo/eryx-precompile@0.16.5
+- pkg:cargo/eryx-precompile@0.16.6
 - pkg:cargo/eryx-precompile@0.4.0
 - pkg:cargo/eryx-precompile@0.4.1
 - pkg:cargo/eryx-precompile@0.4.10
