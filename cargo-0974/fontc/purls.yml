@@ -9,3 +9,5 @@
 - pkg:cargo/fontc@0.5.0
 - pkg:cargo/fontc@0.6.0
 - pkg:cargo/fontc@1.0.0
+- pkg:cargo/fontc@2.0.0
+- pkg:cargo/fontc@2.0.1
