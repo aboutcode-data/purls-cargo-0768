@@ -1,1 +1,2 @@
 - pkg:cargo/bun_windows_sys@0.1.0
+- pkg:cargo/bun_windows_sys@0.2.3
