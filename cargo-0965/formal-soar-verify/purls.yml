@@ -1,0 +1,3 @@
+- pkg:cargo/formal-soar-verify@1.0.0
+- pkg:cargo/formal-soar-verify@2.0.0-beta.1
+- pkg:cargo/formal-soar-verify@2.0.0-beta.2
