@@ -35,3 +35,5 @@
 - pkg:cargo/artifactize-tools@0.27.2
 - pkg:cargo/artifactize-tools@0.28.0
 - pkg:cargo/artifactize-tools@0.29.0
+- pkg:cargo/artifactize-tools@0.30.0
+- pkg:cargo/artifactize-tools@0.31.0
