@@ -1,3 +1,4 @@
 - pkg:cargo/arc-malachitebft-discovery@0.7.0-pre
 - pkg:cargo/arc-malachitebft-discovery@0.8.1
 - pkg:cargo/arc-malachitebft-discovery@0.8.2
+- pkg:cargo/arc-malachitebft-discovery@0.9.0

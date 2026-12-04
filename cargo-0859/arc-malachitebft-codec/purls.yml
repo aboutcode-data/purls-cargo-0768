@@ -1,3 +1,4 @@
 - pkg:cargo/arc-malachitebft-codec@0.7.0-pre
 - pkg:cargo/arc-malachitebft-codec@0.8.1
 - pkg:cargo/arc-malachitebft-codec@0.8.2
+- pkg:cargo/arc-malachitebft-codec@0.9.0
