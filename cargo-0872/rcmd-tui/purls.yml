@@ -15,3 +15,4 @@
 - pkg:cargo/rcmd-tui@4.64.1
 - pkg:cargo/rcmd-tui@4.68.2
 - pkg:cargo/rcmd-tui@4.69.0
+- pkg:cargo/rcmd-tui@4.70.0
