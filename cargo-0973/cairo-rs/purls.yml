@@ -49,6 +49,8 @@
 - pkg:cargo/cairo-rs@0.22.0-alpha.1
 - pkg:cargo/cairo-rs@0.22.0-alpha.2
 - pkg:cargo/cairo-rs@0.22.0-alpha.3
+- pkg:cargo/cairo-rs@0.22.11
+- pkg:cargo/cairo-rs@0.22.9
 - pkg:cargo/cairo-rs@0.3.0
 - pkg:cargo/cairo-rs@0.4.0
 - pkg:cargo/cairo-rs@0.4.1

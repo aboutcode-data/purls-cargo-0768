@@ -2,3 +2,4 @@
 - pkg:cargo/cavs-lfs-agent@1.5.1
 - pkg:cargo/cavs-lfs-agent@1.6.0
 - pkg:cargo/cavs-lfs-agent@1.7.0
+- pkg:cargo/cavs-lfs-agent@1.8.0
