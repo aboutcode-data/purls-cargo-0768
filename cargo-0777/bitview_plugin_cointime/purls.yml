@@ -2,3 +2,4 @@
 - pkg:cargo/bitview_plugin_cointime@0.12.1
 - pkg:cargo/bitview_plugin_cointime@0.12.2
 - pkg:cargo/bitview_plugin_cointime@0.13.0
+- pkg:cargo/bitview_plugin_cointime@0.14.0
