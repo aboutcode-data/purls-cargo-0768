@@ -21,3 +21,4 @@
 - pkg:cargo/opentide-eql@1.0.0-rc.4
 - pkg:cargo/opentide-eql@1.0.0-rc.5
 - pkg:cargo/opentide-eql@1.1.0
+- pkg:cargo/opentide-eql@1.2.0
