@@ -9,3 +9,4 @@
 - pkg:cargo/forensic-vfs-resolver@0.3.2
 - pkg:cargo/forensic-vfs-resolver@0.4.0
 - pkg:cargo/forensic-vfs-resolver@0.4.1
+- pkg:cargo/forensic-vfs-resolver@0.4.2
