@@ -98,8 +98,14 @@
 - pkg:cargo/unpopped-cpu-c@0.66.26
 - pkg:cargo/unpopped-cpu-c@0.66.4
 - pkg:cargo/unpopped-cpu-c@0.67.0
+- pkg:cargo/unpopped-cpu-c@0.67.10
+- pkg:cargo/unpopped-cpu-c@0.67.11
 - pkg:cargo/unpopped-cpu-c@0.67.3
 - pkg:cargo/unpopped-cpu-c@0.67.4
+- pkg:cargo/unpopped-cpu-c@0.67.8
+- pkg:cargo/unpopped-cpu-c@0.67.9
+- pkg:cargo/unpopped-cpu-c@0.68.0
+- pkg:cargo/unpopped-cpu-c@0.68.1
 - pkg:cargo/unpopped-cpu-c@0.7.0
 - pkg:cargo/unpopped-cpu-c@0.7.1
 - pkg:cargo/unpopped-cpu-c@0.8.0
