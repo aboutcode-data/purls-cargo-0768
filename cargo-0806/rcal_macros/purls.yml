@@ -5,3 +5,4 @@
 - pkg:cargo/rcal_macros@2.1.2
 - pkg:cargo/rcal_macros@3.0.0
 - pkg:cargo/rcal_macros@3.0.1
+- pkg:cargo/rcal_macros@3.0.2
