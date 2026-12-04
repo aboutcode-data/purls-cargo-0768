@@ -7,6 +7,8 @@
 - pkg:cargo/arko_agents@0.1.6
 - pkg:cargo/arko_agents@0.1.7
 - pkg:cargo/arko_agents@0.1.8
+- pkg:cargo/arko_agents@0.10.0
+- pkg:cargo/arko_agents@0.11.0
 - pkg:cargo/arko_agents@0.2.0
 - pkg:cargo/arko_agents@0.2.1
 - pkg:cargo/arko_agents@0.2.2
