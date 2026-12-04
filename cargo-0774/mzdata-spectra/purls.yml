@@ -57,3 +57,4 @@
 - pkg:cargo/mzdata-spectra@0.67.4
 - pkg:cargo/mzdata-spectra@0.68.0
 - pkg:cargo/mzdata-spectra@0.69.0
+- pkg:cargo/mzdata-spectra@0.69.1
