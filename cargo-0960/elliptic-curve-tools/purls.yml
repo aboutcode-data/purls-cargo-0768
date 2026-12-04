@@ -7,3 +7,4 @@
 - pkg:cargo/elliptic-curve-tools@0.3.0-rc1
 - pkg:cargo/elliptic-curve-tools@0.3.0-rc2
 - pkg:cargo/elliptic-curve-tools@0.3.0-rc3
+- pkg:cargo/elliptic-curve-tools@0.4.0
