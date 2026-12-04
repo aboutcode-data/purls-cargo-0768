@@ -19,3 +19,4 @@
 - pkg:cargo/cordex-cache@0.2.5
 - pkg:cargo/cordex-cache@0.2.6
 - pkg:cargo/cordex-cache@0.3.0
+- pkg:cargo/cordex-cache@0.3.1
