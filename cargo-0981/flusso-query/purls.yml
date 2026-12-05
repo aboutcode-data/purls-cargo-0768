@@ -12,7 +12,10 @@
 - pkg:cargo/flusso-query@0.16.0
 - pkg:cargo/flusso-query@0.17.0
 - pkg:cargo/flusso-query@0.18.0
+- pkg:cargo/flusso-query@0.18.1
 - pkg:cargo/flusso-query@0.19.0
+- pkg:cargo/flusso-query@0.19.1
+- pkg:cargo/flusso-query@0.19.2
 - pkg:cargo/flusso-query@0.2.0
 - pkg:cargo/flusso-query@0.3.0
 - pkg:cargo/flusso-query@0.3.1
