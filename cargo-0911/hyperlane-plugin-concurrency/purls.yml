@@ -3,3 +3,8 @@
 - pkg:cargo/hyperlane-plugin-concurrency@23.0.0
 - pkg:cargo/hyperlane-plugin-concurrency@23.1.0
 - pkg:cargo/hyperlane-plugin-concurrency@23.2.0
+- pkg:cargo/hyperlane-plugin-concurrency@23.3.0
+- pkg:cargo/hyperlane-plugin-concurrency@23.3.1
+- pkg:cargo/hyperlane-plugin-concurrency@23.3.2
+- pkg:cargo/hyperlane-plugin-concurrency@23.4.0
+- pkg:cargo/hyperlane-plugin-concurrency@23.4.1
