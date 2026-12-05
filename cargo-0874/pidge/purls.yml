@@ -45,3 +45,5 @@
 - pkg:cargo/pidge@3.3.0
 - pkg:cargo/pidge@3.4.0
 - pkg:cargo/pidge@3.5.0
+- pkg:cargo/pidge@3.5.1
+- pkg:cargo/pidge@3.6.0
