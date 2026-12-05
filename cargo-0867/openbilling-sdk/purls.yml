@@ -1,5 +1,6 @@
 - pkg:cargo/openbilling-sdk@0.10.0
 - pkg:cargo/openbilling-sdk@0.12.0
+- pkg:cargo/openbilling-sdk@0.12.1
 - pkg:cargo/openbilling-sdk@0.7.0
 - pkg:cargo/openbilling-sdk@0.7.1
 - pkg:cargo/openbilling-sdk@0.8.0
