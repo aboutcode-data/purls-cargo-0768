@@ -57,3 +57,4 @@
 - pkg:cargo/snarkvm-ledger-narwhal@4.8.1
 - pkg:cargo/snarkvm-ledger-narwhal@4.9.0
 - pkg:cargo/snarkvm-ledger-narwhal@4.9.1
+- pkg:cargo/snarkvm-ledger-narwhal@5.0.0
