@@ -25,3 +25,5 @@
 - pkg:cargo/rigging@0.5.9
 - pkg:cargo/rigging@0.6.0
 - pkg:cargo/rigging@0.7.0
+- pkg:cargo/rigging@0.8.0
+- pkg:cargo/rigging@0.8.1
