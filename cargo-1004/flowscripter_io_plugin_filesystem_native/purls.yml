@@ -9,6 +9,7 @@
 - pkg:cargo/flowscripter_io_plugin_filesystem_native@1.0.16
 - pkg:cargo/flowscripter_io_plugin_filesystem_native@1.0.17
 - pkg:cargo/flowscripter_io_plugin_filesystem_native@1.0.18
+- pkg:cargo/flowscripter_io_plugin_filesystem_native@1.0.19
 - pkg:cargo/flowscripter_io_plugin_filesystem_native@1.0.2
 - pkg:cargo/flowscripter_io_plugin_filesystem_native@1.0.3
 - pkg:cargo/flowscripter_io_plugin_filesystem_native@1.0.4
@@ -17,3 +18,6 @@
 - pkg:cargo/flowscripter_io_plugin_filesystem_native@1.0.7
 - pkg:cargo/flowscripter_io_plugin_filesystem_native@1.0.8
 - pkg:cargo/flowscripter_io_plugin_filesystem_native@1.0.9
+- pkg:cargo/flowscripter_io_plugin_filesystem_native@1.1.0
+- pkg:cargo/flowscripter_io_plugin_filesystem_native@1.1.1
+- pkg:cargo/flowscripter_io_plugin_filesystem_native@1.1.2
