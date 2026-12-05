@@ -58,3 +58,6 @@
 - pkg:cargo/umadb-server@0.7.8
 - pkg:cargo/umadb-server@0.7.9
 - pkg:cargo/umadb-server@0.8.0
+- pkg:cargo/umadb-server@0.8.1
+- pkg:cargo/umadb-server@0.8.2
+- pkg:cargo/umadb-server@0.8.3
