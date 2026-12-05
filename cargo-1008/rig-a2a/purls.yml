@@ -1,5 +1,10 @@
 - pkg:cargo/rig-a2a@0.47.0
 - pkg:cargo/rig-a2a@0.47.1
+- pkg:cargo/rig-a2a@0.47.10
+- pkg:cargo/rig-a2a@0.47.11
+- pkg:cargo/rig-a2a@0.47.12
+- pkg:cargo/rig-a2a@0.47.13
+- pkg:cargo/rig-a2a@0.47.14
 - pkg:cargo/rig-a2a@0.47.2
 - pkg:cargo/rig-a2a@0.47.3
 - pkg:cargo/rig-a2a@0.47.4
@@ -7,3 +12,4 @@
 - pkg:cargo/rig-a2a@0.47.6
 - pkg:cargo/rig-a2a@0.47.7
 - pkg:cargo/rig-a2a@0.47.8
+- pkg:cargo/rig-a2a@0.47.9
