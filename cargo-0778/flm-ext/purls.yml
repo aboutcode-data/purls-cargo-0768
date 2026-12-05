@@ -1,1 +1,3 @@
 - pkg:cargo/flm-ext@0.6.0
+- pkg:cargo/flm-ext@0.7.0
+- pkg:cargo/flm-ext@0.7.1
