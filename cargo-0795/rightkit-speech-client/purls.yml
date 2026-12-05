@@ -11,3 +11,5 @@
 - pkg:cargo/rightkit-speech-client@0.4.1
 - pkg:cargo/rightkit-speech-client@0.4.2
 - pkg:cargo/rightkit-speech-client@0.5.0
+- pkg:cargo/rightkit-speech-client@0.5.1
+- pkg:cargo/rightkit-speech-client@0.5.2
