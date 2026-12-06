@@ -15,3 +15,4 @@
 - pkg:cargo/dji-log-parser@0.5.7
 - pkg:cargo/dji-log-parser@0.6.0
 - pkg:cargo/dji-log-parser@0.7.0
+- pkg:cargo/dji-log-parser@0.8.0
