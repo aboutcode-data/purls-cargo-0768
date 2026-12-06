@@ -12,6 +12,7 @@
 - pkg:cargo/shotori@0.18.1
 - pkg:cargo/shotori@0.19.0
 - pkg:cargo/shotori@0.19.1
+- pkg:cargo/shotori@0.20.1
 - pkg:cargo/shotori@0.5.0
 - pkg:cargo/shotori@0.7.0
 - pkg:cargo/shotori@0.8.0
