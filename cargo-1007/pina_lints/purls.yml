@@ -16,3 +16,4 @@
 - pkg:cargo/pina_lints@0.24.0
 - pkg:cargo/pina_lints@0.25.0
 - pkg:cargo/pina_lints@0.25.1
+- pkg:cargo/pina_lints@0.26.0
