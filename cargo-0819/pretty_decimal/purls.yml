@@ -5,3 +5,4 @@
 - pkg:cargo/pretty_decimal@0.2.0
 - pkg:cargo/pretty_decimal@0.2.1
 - pkg:cargo/pretty_decimal@0.3.0
+- pkg:cargo/pretty_decimal@0.3.1
