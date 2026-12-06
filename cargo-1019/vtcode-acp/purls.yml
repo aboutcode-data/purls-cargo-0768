@@ -223,6 +223,8 @@
 - pkg:cargo/vtcode-acp@0.185.4
 - pkg:cargo/vtcode-acp@0.185.5
 - pkg:cargo/vtcode-acp@0.186.0
+- pkg:cargo/vtcode-acp@0.187.0
+- pkg:cargo/vtcode-acp@0.188.0
 - pkg:cargo/vtcode-acp@0.88.0
 - pkg:cargo/vtcode-acp@0.88.1
 - pkg:cargo/vtcode-acp@0.88.2
