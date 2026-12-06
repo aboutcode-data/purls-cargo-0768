@@ -1,1 +1,3 @@
 - pkg:cargo/operant@0.3.3
+- pkg:cargo/operant@0.4.0-alpha.0
+- pkg:cargo/operant@0.4.0-alpha.1
