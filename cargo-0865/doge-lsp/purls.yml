@@ -6,3 +6,4 @@
 - pkg:cargo/doge-lsp@0.3.4
 - pkg:cargo/doge-lsp@0.3.5
 - pkg:cargo/doge-lsp@0.3.6
+- pkg:cargo/doge-lsp@0.4.0
