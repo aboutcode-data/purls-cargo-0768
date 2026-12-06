@@ -1,3 +1,5 @@
 - pkg:cargo/zip-framing@0.0.0
 - pkg:cargo/zip-framing@0.0.17
 - pkg:cargo/zip-framing@0.0.18
+- pkg:cargo/zip-framing@0.0.19
+- pkg:cargo/zip-framing@0.0.20
