@@ -15,3 +15,5 @@
 - pkg:cargo/anodizer-stage-install-script@0.28.1
 - pkg:cargo/anodizer-stage-install-script@0.29.0
 - pkg:cargo/anodizer-stage-install-script@0.30.0
+- pkg:cargo/anodizer-stage-install-script@0.31.0
+- pkg:cargo/anodizer-stage-install-script@0.31.1
