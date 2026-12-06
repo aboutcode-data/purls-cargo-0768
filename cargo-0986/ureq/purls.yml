@@ -117,3 +117,4 @@
 - pkg:cargo/ureq@3.5.0
 - pkg:cargo/ureq@3.5.1
 - pkg:cargo/ureq@3.5.2
+- pkg:cargo/ureq@3.6.0
