@@ -8,3 +8,14 @@
 - pkg:cargo/shaul-cli@1.2.2
 - pkg:cargo/shaul-cli@1.3.0
 - pkg:cargo/shaul-cli@1.4.0
+- pkg:cargo/shaul-cli@2.0.0
+- pkg:cargo/shaul-cli@3.0.0
+- pkg:cargo/shaul-cli@3.0.1
+- pkg:cargo/shaul-cli@3.1.0
+- pkg:cargo/shaul-cli@3.2.0
+- pkg:cargo/shaul-cli@3.3.0
+- pkg:cargo/shaul-cli@3.4.0
+- pkg:cargo/shaul-cli@4.0.0
+- pkg:cargo/shaul-cli@4.0.1
+- pkg:cargo/shaul-cli@4.1.0
+- pkg:cargo/shaul-cli@5.0.0
