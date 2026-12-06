@@ -8,6 +8,12 @@
 - pkg:cargo/oakum@0.11.1
 - pkg:cargo/oakum@0.12.0
 - pkg:cargo/oakum@0.12.1
+- pkg:cargo/oakum@0.13.0
+- pkg:cargo/oakum@0.13.1
+- pkg:cargo/oakum@0.14.0
+- pkg:cargo/oakum@0.14.1
+- pkg:cargo/oakum@0.15.0
+- pkg:cargo/oakum@0.15.1
 - pkg:cargo/oakum@0.2.0
 - pkg:cargo/oakum@0.3.0
 - pkg:cargo/oakum@0.3.1
