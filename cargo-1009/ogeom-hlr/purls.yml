@@ -25,6 +25,11 @@
 - pkg:cargo/ogeom-hlr@0.2.1
 - pkg:cargo/ogeom-hlr@0.20.0
 - pkg:cargo/ogeom-hlr@0.21.0
+- pkg:cargo/ogeom-hlr@0.22.0
+- pkg:cargo/ogeom-hlr@0.23.1
+- pkg:cargo/ogeom-hlr@0.23.2
+- pkg:cargo/ogeom-hlr@0.23.3
+- pkg:cargo/ogeom-hlr@0.23.4
 - pkg:cargo/ogeom-hlr@0.3.0
 - pkg:cargo/ogeom-hlr@0.3.1
 - pkg:cargo/ogeom-hlr@0.3.2
