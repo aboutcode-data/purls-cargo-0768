@@ -54,6 +54,9 @@
 - pkg:cargo/ziyuan-app@1.46.0
 - pkg:cargo/ziyuan-app@1.47.0
 - pkg:cargo/ziyuan-app@1.47.1
+- pkg:cargo/ziyuan-app@1.48.0
+- pkg:cargo/ziyuan-app@1.49.0
+- pkg:cargo/ziyuan-app@1.49.1
 - pkg:cargo/ziyuan-app@1.5.0
 - pkg:cargo/ziyuan-app@1.5.1
 - pkg:cargo/ziyuan-app@1.5.2
