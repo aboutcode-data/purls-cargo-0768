@@ -2,3 +2,4 @@
 - pkg:cargo/sdl3-mixer-src@3.2.0
 - pkg:cargo/sdl3-mixer-src@3.2.2
 - pkg:cargo/sdl3-mixer-src@3.2.4
+- pkg:cargo/sdl3-mixer-src@3.2.6
