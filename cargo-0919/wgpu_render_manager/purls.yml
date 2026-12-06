@@ -32,3 +32,4 @@
 - pkg:cargo/wgpu_render_manager@30.0.6
 - pkg:cargo/wgpu_render_manager@30.0.7
 - pkg:cargo/wgpu_render_manager@30.0.9
+- pkg:cargo/wgpu_render_manager@31.0.1
