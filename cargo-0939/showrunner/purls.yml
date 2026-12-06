@@ -31,3 +31,4 @@
 - pkg:cargo/showrunner@0.29.7
 - pkg:cargo/showrunner@0.29.8
 - pkg:cargo/showrunner@0.29.9
+- pkg:cargo/showrunner@0.30.0
