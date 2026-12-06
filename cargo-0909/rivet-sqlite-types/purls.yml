@@ -22,6 +22,7 @@
 - pkg:cargo/rivet-sqlite-types@3.1.2-rc.1
 - pkg:cargo/rivet-sqlite-types@3.1.2-rc.10
 - pkg:cargo/rivet-sqlite-types@3.1.2-rc.11
+- pkg:cargo/rivet-sqlite-types@3.1.2-rc.12
 - pkg:cargo/rivet-sqlite-types@3.1.2-rc.2
 - pkg:cargo/rivet-sqlite-types@3.1.2-rc.3
 - pkg:cargo/rivet-sqlite-types@3.1.2-rc.4
