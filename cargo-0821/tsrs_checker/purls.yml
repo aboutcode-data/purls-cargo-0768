@@ -8,3 +8,4 @@
 - pkg:cargo/tsrs_checker@7.1.0-beta.tsrs7
 - pkg:cargo/tsrs_checker@7.1.0-beta.tsrs8
 - pkg:cargo/tsrs_checker@7.1.0-beta.tsrs9
+- pkg:cargo/tsrs_checker@7.1.0-rc.1
