@@ -11,3 +11,7 @@
 - pkg:cargo/shield-oauth@0.5.3
 - pkg:cargo/shield-oauth@0.5.4
 - pkg:cargo/shield-oauth@0.5.5
+- pkg:cargo/shield-oauth@0.6.0
+- pkg:cargo/shield-oauth@0.7.0
+- pkg:cargo/shield-oauth@0.7.1
+- pkg:cargo/shield-oauth@0.8.0
