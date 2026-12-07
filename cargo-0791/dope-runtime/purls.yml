@@ -66,3 +66,5 @@
 - pkg:cargo/dope-runtime@0.73.0
 - pkg:cargo/dope-runtime@0.74.0
 - pkg:cargo/dope-runtime@0.75.0
+- pkg:cargo/dope-runtime@0.76.0
+- pkg:cargo/dope-runtime@0.77.0
