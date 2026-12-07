@@ -74,6 +74,7 @@
 - pkg:cargo/prikk-hash@0.62.0
 - pkg:cargo/prikk-hash@0.63.0
 - pkg:cargo/prikk-hash@0.64.0
+- pkg:cargo/prikk-hash@0.65.0
 - pkg:cargo/prikk-hash@0.7.0
 - pkg:cargo/prikk-hash@0.8.0
 - pkg:cargo/prikk-hash@0.9.0

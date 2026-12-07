@@ -70,6 +70,7 @@
 - pkg:cargo/prikk-crypto@0.62.0
 - pkg:cargo/prikk-crypto@0.63.0
 - pkg:cargo/prikk-crypto@0.64.0
+- pkg:cargo/prikk-crypto@0.65.0
 - pkg:cargo/prikk-crypto@0.7.0
 - pkg:cargo/prikk-crypto@0.8.0
 - pkg:cargo/prikk-crypto@0.9.0
