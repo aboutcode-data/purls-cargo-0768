@@ -6,3 +6,5 @@
 - pkg:cargo/nk-store@0.16.0
 - pkg:cargo/nk-store@0.17.0
 - pkg:cargo/nk-store@0.18.0
+- pkg:cargo/nk-store@0.19.0
+- pkg:cargo/nk-store@0.19.1
