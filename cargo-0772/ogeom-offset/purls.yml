@@ -30,6 +30,7 @@
 - pkg:cargo/ogeom-offset@0.23.2
 - pkg:cargo/ogeom-offset@0.23.3
 - pkg:cargo/ogeom-offset@0.23.4
+- pkg:cargo/ogeom-offset@0.23.5
 - pkg:cargo/ogeom-offset@0.3.0
 - pkg:cargo/ogeom-offset@0.3.1
 - pkg:cargo/ogeom-offset@0.3.2
