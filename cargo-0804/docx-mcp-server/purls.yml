@@ -3,3 +3,4 @@
 - pkg:cargo/docx-mcp-server@2.1.0
 - pkg:cargo/docx-mcp-server@2.2.0
 - pkg:cargo/docx-mcp-server@2.2.1
+- pkg:cargo/docx-mcp-server@3.0.0
