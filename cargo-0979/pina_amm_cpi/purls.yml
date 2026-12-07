@@ -2,3 +2,5 @@
 - pkg:cargo/pina_amm_cpi@0.1.0
 - pkg:cargo/pina_amm_cpi@0.2.0
 - pkg:cargo/pina_amm_cpi@0.2.1
+- pkg:cargo/pina_amm_cpi@0.2.2
+- pkg:cargo/pina_amm_cpi@0.3.0
