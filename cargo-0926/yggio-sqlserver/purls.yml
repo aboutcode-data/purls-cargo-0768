@@ -1,3 +1,4 @@
 - pkg:cargo/yggio-sqlserver@0.0.17
 - pkg:cargo/yggio-sqlserver@0.0.18
 - pkg:cargo/yggio-sqlserver@0.0.20
+- pkg:cargo/yggio-sqlserver@0.0.21
