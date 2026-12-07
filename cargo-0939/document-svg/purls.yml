@@ -2,3 +2,4 @@
 - pkg:cargo/document-svg@2.0.0
 - pkg:cargo/document-svg@2.0.1
 - pkg:cargo/document-svg@2.0.2
+- pkg:cargo/document-svg@2.1.0
