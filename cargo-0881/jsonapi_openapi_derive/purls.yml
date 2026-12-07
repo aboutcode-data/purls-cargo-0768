@@ -1,1 +1,2 @@
 - pkg:cargo/jsonapi_openapi_derive@0.1.0
+- pkg:cargo/jsonapi_openapi_derive@0.1.1
