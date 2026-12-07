@@ -1,3 +1,4 @@
+- pkg:cargo/donk-llm@26.12.10
 - pkg:cargo/donk-llm@26.12.2
 - pkg:cargo/donk-llm@26.12.3
 - pkg:cargo/donk-llm@26.12.4
