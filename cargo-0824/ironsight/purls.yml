@@ -13,6 +13,7 @@
 - pkg:cargo/ironsight@0.0.9
 - pkg:cargo/ironsight@0.1.15
 - pkg:cargo/ironsight@0.1.16
+- pkg:cargo/ironsight@0.10.0
 - pkg:cargo/ironsight@0.2.1
 - pkg:cargo/ironsight@0.3.0
 - pkg:cargo/ironsight@0.4.0
