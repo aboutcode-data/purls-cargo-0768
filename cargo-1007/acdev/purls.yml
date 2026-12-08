@@ -1,6 +1,10 @@
 - pkg:cargo/acdev@0.0.0
 - pkg:cargo/acdev@1.0.0
 - pkg:cargo/acdev@1.2.3-ces.1
+- pkg:cargo/acdev@1.2.3-ces.2
+- pkg:cargo/acdev@1.2.3-ces.4
+- pkg:cargo/acdev@1.2.3-ces.5
+- pkg:cargo/acdev@1.2.3-ces.7
 - pkg:cargo/acdev@2.0.0
 - pkg:cargo/acdev@2.0.1
 - pkg:cargo/acdev@2.0.2
@@ -9,3 +13,5 @@
 - pkg:cargo/acdev@2.0.5
 - pkg:cargo/acdev@2.0.6
 - pkg:cargo/acdev@2.0.7
+- pkg:cargo/acdev@2.1.0
+- pkg:cargo/acdev@2.1.1
