@@ -1,2 +1,3 @@
 - pkg:cargo/capture-system-or-process-audio-windows@1.3.1
 - pkg:cargo/capture-system-or-process-audio-windows@1.4.0
+- pkg:cargo/capture-system-or-process-audio-windows@1.4.1
