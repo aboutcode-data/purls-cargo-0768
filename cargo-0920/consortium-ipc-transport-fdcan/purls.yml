@@ -1,3 +1,4 @@
 - pkg:cargo/consortium-ipc-transport-fdcan@0.4.0
 - pkg:cargo/consortium-ipc-transport-fdcan@0.5.0
 - pkg:cargo/consortium-ipc-transport-fdcan@0.6.0
+- pkg:cargo/consortium-ipc-transport-fdcan@0.7.0
