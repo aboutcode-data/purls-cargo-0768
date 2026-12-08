@@ -18,3 +18,7 @@
 - pkg:cargo/microclaw@1.7.1
 - pkg:cargo/microclaw@1.8.0
 - pkg:cargo/microclaw@1.8.1
+- pkg:cargo/microclaw@1.8.2
+- pkg:cargo/microclaw@1.8.3
+- pkg:cargo/microclaw@1.8.5
+- pkg:cargo/microclaw@1.8.6
