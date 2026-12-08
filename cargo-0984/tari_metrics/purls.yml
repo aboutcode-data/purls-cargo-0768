@@ -63,3 +63,4 @@
 - pkg:cargo/tari_metrics@6.3.0-pre.4
 - pkg:cargo/tari_metrics@6.3.0-pre.5
 - pkg:cargo/tari_metrics@6.3.0-pre.6
+- pkg:cargo/tari_metrics@6.3.0-pre.8
