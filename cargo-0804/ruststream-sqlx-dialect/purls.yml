@@ -1,2 +1,3 @@
 - pkg:cargo/ruststream-sqlx-dialect@0.7.0
 - pkg:cargo/ruststream-sqlx-dialect@0.7.1
+- pkg:cargo/ruststream-sqlx-dialect@0.8.0-rc.4
