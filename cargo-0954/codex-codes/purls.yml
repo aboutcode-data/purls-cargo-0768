@@ -114,6 +114,10 @@
 - pkg:cargo/codex-codes@0.169.19
 - pkg:cargo/codex-codes@0.169.2
 - pkg:cargo/codex-codes@0.169.20
+- pkg:cargo/codex-codes@0.169.21
+- pkg:cargo/codex-codes@0.169.22
+- pkg:cargo/codex-codes@0.169.23
+- pkg:cargo/codex-codes@0.169.24
 - pkg:cargo/codex-codes@0.169.3
 - pkg:cargo/codex-codes@0.169.4
 - pkg:cargo/codex-codes@0.169.5
