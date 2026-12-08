@@ -39,6 +39,7 @@
 - pkg:cargo/doido-controller-macros@0.0.32-test3
 - pkg:cargo/doido-controller-macros@0.0.32-test4
 - pkg:cargo/doido-controller-macros@0.0.32-test5
+- pkg:cargo/doido-controller-macros@0.0.33
 - pkg:cargo/doido-controller-macros@0.0.33-rc0
 - pkg:cargo/doido-controller-macros@0.0.33-rc1
 - pkg:cargo/doido-controller-macros@0.0.33-rc2
