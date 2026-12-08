@@ -23,3 +23,4 @@
 - pkg:cargo/task-supervisor@0.5.0
 - pkg:cargo/task-supervisor@0.5.1
 - pkg:cargo/task-supervisor@0.5.2
+- pkg:cargo/task-supervisor@0.6.0
