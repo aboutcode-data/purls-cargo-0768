@@ -11,3 +11,5 @@
 - pkg:cargo/carbon-raydium-liquidity-locking-decoder@0.9.0
 - pkg:cargo/carbon-raydium-liquidity-locking-decoder@0.9.1
 - pkg:cargo/carbon-raydium-liquidity-locking-decoder@1.0.0
+- pkg:cargo/carbon-raydium-liquidity-locking-decoder@2.0.0
+- pkg:cargo/carbon-raydium-liquidity-locking-decoder@3.0.0
