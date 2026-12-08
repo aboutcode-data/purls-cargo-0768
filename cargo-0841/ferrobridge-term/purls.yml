@@ -47,6 +47,9 @@
 - pkg:cargo/ferrobridge-term@0.31.0
 - pkg:cargo/ferrobridge-term@0.31.1
 - pkg:cargo/ferrobridge-term@0.32.0
+- pkg:cargo/ferrobridge-term@0.33.0
+- pkg:cargo/ferrobridge-term@0.34.0
+- pkg:cargo/ferrobridge-term@0.34.1
 - pkg:cargo/ferrobridge-term@0.4.0
 - pkg:cargo/ferrobridge-term@0.5.0
 - pkg:cargo/ferrobridge-term@0.6.0
