@@ -1,3 +1,4 @@
 - pkg:cargo/openstack-sdk-auth-multifactor@0.22.6
 - pkg:cargo/openstack-sdk-auth-multifactor@0.22.7
 - pkg:cargo/openstack-sdk-auth-multifactor@0.23.0
+- pkg:cargo/openstack-sdk-auth-multifactor@0.24.0
