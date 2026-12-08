@@ -80,3 +80,5 @@
 - pkg:cargo/apr-cli@0.75.0
 - pkg:cargo/apr-cli@0.75.3
 - pkg:cargo/apr-cli@0.75.4
+- pkg:cargo/apr-cli@0.76.0
+- pkg:cargo/apr-cli@0.76.1
