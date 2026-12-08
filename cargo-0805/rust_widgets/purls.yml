@@ -46,3 +46,4 @@
 - pkg:cargo/rust_widgets@4.3.0
 - pkg:cargo/rust_widgets@4.4.0
 - pkg:cargo/rust_widgets@4.4.1
+- pkg:cargo/rust_widgets@4.5.0
