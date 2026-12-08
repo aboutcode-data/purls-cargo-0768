@@ -1,0 +1,2 @@
+- pkg:cargo/cashier-stripe-rs-sqlx@0.1.0
+- pkg:cargo/cashier-stripe-rs-sqlx@1.0.0
