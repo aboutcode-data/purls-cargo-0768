@@ -1,4 +1,6 @@
 - pkg:cargo/miosa@0.1.0
 - pkg:cargo/miosa@3.10.0
 - pkg:cargo/miosa@3.11.0
+- pkg:cargo/miosa@3.12.0
+- pkg:cargo/miosa@3.14.0
 - pkg:cargo/miosa@3.9.0
