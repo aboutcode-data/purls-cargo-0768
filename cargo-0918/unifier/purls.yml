@@ -9,3 +9,4 @@
 - pkg:cargo/unifier@0.5.2
 - pkg:cargo/unifier@0.5.3
 - pkg:cargo/unifier@0.6.0
+- pkg:cargo/unifier@0.7.0
