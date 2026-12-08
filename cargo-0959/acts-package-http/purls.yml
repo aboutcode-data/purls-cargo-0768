@@ -10,3 +10,4 @@
 - pkg:cargo/acts-package-http@0.24.0
 - pkg:cargo/acts-package-http@0.25.0
 - pkg:cargo/acts-package-http@0.26.0
+- pkg:cargo/acts-package-http@0.27.0
