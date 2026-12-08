@@ -1,2 +1,5 @@
 - pkg:cargo/capsula-capture-json@0.13.0
 - pkg:cargo/capsula-capture-json@0.14.0
+- pkg:cargo/capsula-capture-json@0.15.0
+- pkg:cargo/capsula-capture-json@0.15.1
+- pkg:cargo/capsula-capture-json@0.16.0
