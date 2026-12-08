@@ -1,6 +1,7 @@
 - pkg:cargo/hdrshot-gui@2.0.0
 - pkg:cargo/hdrshot-gui@2.0.1
 - pkg:cargo/hdrshot-gui@2.1.0
+- pkg:cargo/hdrshot-gui@2.10.0
 - pkg:cargo/hdrshot-gui@2.2.0
 - pkg:cargo/hdrshot-gui@2.3.0
 - pkg:cargo/hdrshot-gui@2.3.1
@@ -11,3 +12,4 @@
 - pkg:cargo/hdrshot-gui@2.6.0
 - pkg:cargo/hdrshot-gui@2.7.0
 - pkg:cargo/hdrshot-gui@2.8.0
+- pkg:cargo/hdrshot-gui@2.9.0
