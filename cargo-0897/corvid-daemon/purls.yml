@@ -10,6 +10,12 @@
 - pkg:cargo/corvid-daemon@0.12.4
 - pkg:cargo/corvid-daemon@0.12.5
 - pkg:cargo/corvid-daemon@0.13.0
+- pkg:cargo/corvid-daemon@0.13.1
+- pkg:cargo/corvid-daemon@0.13.2
+- pkg:cargo/corvid-daemon@0.13.3
+- pkg:cargo/corvid-daemon@0.14.0
+- pkg:cargo/corvid-daemon@0.15.0
+- pkg:cargo/corvid-daemon@0.15.1
 - pkg:cargo/corvid-daemon@0.3.6
 - pkg:cargo/corvid-daemon@0.3.7
 - pkg:cargo/corvid-daemon@0.4.0
