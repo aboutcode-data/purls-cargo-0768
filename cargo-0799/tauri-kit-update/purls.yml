@@ -19,3 +19,4 @@
 - pkg:cargo/tauri-kit-update@0.35.1
 - pkg:cargo/tauri-kit-update@0.35.2
 - pkg:cargo/tauri-kit-update@0.35.3
+- pkg:cargo/tauri-kit-update@0.36.0
