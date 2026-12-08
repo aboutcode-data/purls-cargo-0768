@@ -1,1 +1,2 @@
 - pkg:cargo/opendal-service-hf3fs@0.0.0
+- pkg:cargo/opendal-service-hf3fs@0.60.0

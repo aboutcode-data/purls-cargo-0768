@@ -2,3 +2,4 @@
 - pkg:cargo/openstack-sdk-placement@0.22.7
 - pkg:cargo/openstack-sdk-placement@0.22.8
 - pkg:cargo/openstack-sdk-placement@0.23.0
+- pkg:cargo/openstack-sdk-placement@0.24.0
