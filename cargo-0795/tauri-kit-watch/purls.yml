@@ -30,6 +30,7 @@
 - pkg:cargo/tauri-kit-watch@0.35.1
 - pkg:cargo/tauri-kit-watch@0.35.2
 - pkg:cargo/tauri-kit-watch@0.35.3
+- pkg:cargo/tauri-kit-watch@0.36.0
 - pkg:cargo/tauri-kit-watch@0.6.0
 - pkg:cargo/tauri-kit-watch@0.7.0
 - pkg:cargo/tauri-kit-watch@0.8.0
