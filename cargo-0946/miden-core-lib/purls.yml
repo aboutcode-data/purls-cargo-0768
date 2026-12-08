@@ -56,3 +56,4 @@
 - pkg:cargo/miden-core-lib@0.36.7
 - pkg:cargo/miden-core-lib@1.0.0-rc.0
 - pkg:cargo/miden-core-lib@1.0.0-rc.1
+- pkg:cargo/miden-core-lib@1.0.0-rc.2

@@ -70,3 +70,4 @@
 - pkg:cargo/miden-utils-sync@0.36.7
 - pkg:cargo/miden-utils-sync@1.0.0-rc.0
 - pkg:cargo/miden-utils-sync@1.0.0-rc.1
+- pkg:cargo/miden-utils-sync@1.0.0-rc.2
