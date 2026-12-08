@@ -87,3 +87,4 @@
 - pkg:cargo/miden-vm@0.9.1
 - pkg:cargo/miden-vm@1.0.0-rc.0
 - pkg:cargo/miden-vm@1.0.0-rc.1
+- pkg:cargo/miden-vm@1.0.0-rc.2
