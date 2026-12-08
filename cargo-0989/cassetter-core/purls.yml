@@ -1,0 +1,5 @@
+- pkg:cargo/cassetter-core@0.11.0
+- pkg:cargo/cassetter-core@0.15.1
+- pkg:cargo/cassetter-core@0.15.2
+- pkg:cargo/cassetter-core@0.16.1
+- pkg:cargo/cassetter-core@0.17.0
