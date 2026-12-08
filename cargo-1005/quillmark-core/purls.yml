@@ -112,6 +112,8 @@
 - pkg:cargo/quillmark-core@0.147.0
 - pkg:cargo/quillmark-core@0.147.1
 - pkg:cargo/quillmark-core@0.147.2
+- pkg:cargo/quillmark-core@0.148.0
+- pkg:cargo/quillmark-core@0.149.0
 - pkg:cargo/quillmark-core@0.15.0
 - pkg:cargo/quillmark-core@0.15.1
 - pkg:cargo/quillmark-core@0.16.0
