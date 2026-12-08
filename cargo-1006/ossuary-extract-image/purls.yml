@@ -24,3 +24,4 @@
 - pkg:cargo/ossuary-extract-image@0.27.1
 - pkg:cargo/ossuary-extract-image@0.27.2
 - pkg:cargo/ossuary-extract-image@0.27.3
+- pkg:cargo/ossuary-extract-image@0.28.1
