@@ -1,3 +1,4 @@
 - pkg:cargo/context-init@0.3.0
 - pkg:cargo/context-init@0.5.1
 - pkg:cargo/context-init@0.5.2
+- pkg:cargo/context-init@0.6.0
