@@ -1,4 +1,5 @@
 - pkg:cargo/tiqian@0.1.0
+- pkg:cargo/tiqian@0.10.0
 - pkg:cargo/tiqian@0.2.0
 - pkg:cargo/tiqian@0.3.0
 - pkg:cargo/tiqian@0.4.0
