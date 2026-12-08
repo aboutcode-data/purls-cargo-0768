@@ -385,3 +385,5 @@
 - pkg:cargo/mit-prepare-commit-msg@6.5.7
 - pkg:cargo/mit-prepare-commit-msg@6.6.0
 - pkg:cargo/mit-prepare-commit-msg@6.6.1
+- pkg:cargo/mit-prepare-commit-msg@6.6.2
+- pkg:cargo/mit-prepare-commit-msg@6.6.3

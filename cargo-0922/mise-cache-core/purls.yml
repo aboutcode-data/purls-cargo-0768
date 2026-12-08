@@ -32,6 +32,8 @@
 - pkg:cargo/mise-cache-core@2026.12.2
 - pkg:cargo/mise-cache-core@2026.12.3
 - pkg:cargo/mise-cache-core@2026.12.4
+- pkg:cargo/mise-cache-core@2026.12.5
+- pkg:cargo/mise-cache-core@2026.12.6
 - pkg:cargo/mise-cache-core@2026.8.0
 - pkg:cargo/mise-cache-core@2026.8.1
 - pkg:cargo/mise-cache-core@2026.8.2
