@@ -11,9 +11,13 @@
 - pkg:cargo/formatkit-corpus@0.1.18
 - pkg:cargo/formatkit-corpus@0.1.19
 - pkg:cargo/formatkit-corpus@0.1.2
+- pkg:cargo/formatkit-corpus@0.1.20
 - pkg:cargo/formatkit-corpus@0.1.4
 - pkg:cargo/formatkit-corpus@0.1.5
 - pkg:cargo/formatkit-corpus@0.1.6
 - pkg:cargo/formatkit-corpus@0.1.7
 - pkg:cargo/formatkit-corpus@0.1.8
 - pkg:cargo/formatkit-corpus@0.1.9
+- pkg:cargo/formatkit-corpus@0.2.0
+- pkg:cargo/formatkit-corpus@0.2.1
+- pkg:cargo/formatkit-corpus@0.2.2
