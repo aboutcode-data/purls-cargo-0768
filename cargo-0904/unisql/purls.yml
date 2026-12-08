@@ -23,5 +23,13 @@
 - pkg:cargo/unisql@0.27.19
 - pkg:cargo/unisql@0.27.20
 - pkg:cargo/unisql@0.27.21
+- pkg:cargo/unisql@0.27.22
 - pkg:cargo/unisql@0.27.8
 - pkg:cargo/unisql@0.27.9
+- pkg:cargo/unisql@0.28.0
+- pkg:cargo/unisql@0.28.2
+- pkg:cargo/unisql@0.29.0
+- pkg:cargo/unisql@0.29.1
+- pkg:cargo/unisql@0.30.0
+- pkg:cargo/unisql@0.31.0
+- pkg:cargo/unisql@0.32.0
