@@ -25,6 +25,8 @@
 - pkg:cargo/ccgo@3.10.7
 - pkg:cargo/ccgo@3.10.8
 - pkg:cargo/ccgo@3.10.9
+- pkg:cargo/ccgo@3.11.1
+- pkg:cargo/ccgo@3.11.2
 - pkg:cargo/ccgo@3.2.0
 - pkg:cargo/ccgo@3.3.0
 - pkg:cargo/ccgo@3.4.0
