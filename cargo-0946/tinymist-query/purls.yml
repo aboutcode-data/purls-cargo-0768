@@ -64,6 +64,7 @@
 - pkg:cargo/tinymist-query@0.15.10-rc2
 - pkg:cargo/tinymist-query@0.15.12
 - pkg:cargo/tinymist-query@0.15.12-rc1
+- pkg:cargo/tinymist-query@0.15.14
 - pkg:cargo/tinymist-query@0.15.14-rc1
 - pkg:cargo/tinymist-query@0.15.2
 - pkg:cargo/tinymist-query@0.15.2-rc1
