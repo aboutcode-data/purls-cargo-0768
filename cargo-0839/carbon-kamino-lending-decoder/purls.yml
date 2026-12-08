@@ -17,3 +17,5 @@
 - pkg:cargo/carbon-kamino-lending-decoder@0.9.0
 - pkg:cargo/carbon-kamino-lending-decoder@0.9.1
 - pkg:cargo/carbon-kamino-lending-decoder@1.0.0
+- pkg:cargo/carbon-kamino-lending-decoder@2.0.0
+- pkg:cargo/carbon-kamino-lending-decoder@3.0.0

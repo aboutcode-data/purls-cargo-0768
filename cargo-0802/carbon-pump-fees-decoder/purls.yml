@@ -2,3 +2,5 @@
 - pkg:cargo/carbon-pump-fees-decoder@0.11.0
 - pkg:cargo/carbon-pump-fees-decoder@0.12.0
 - pkg:cargo/carbon-pump-fees-decoder@1.0.0
+- pkg:cargo/carbon-pump-fees-decoder@2.0.0
+- pkg:cargo/carbon-pump-fees-decoder@3.0.0
