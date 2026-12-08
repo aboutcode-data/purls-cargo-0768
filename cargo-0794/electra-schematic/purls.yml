@@ -1,4 +1,15 @@
+- pkg:cargo/electra-schematic@0.9.10
+- pkg:cargo/electra-schematic@0.9.11
+- pkg:cargo/electra-schematic@0.9.12
+- pkg:cargo/electra-schematic@0.9.13
+- pkg:cargo/electra-schematic@0.9.14
+- pkg:cargo/electra-schematic@0.9.15
+- pkg:cargo/electra-schematic@0.9.16
+- pkg:cargo/electra-schematic@0.9.17
+- pkg:cargo/electra-schematic@0.9.18
+- pkg:cargo/electra-schematic@0.9.19
 - pkg:cargo/electra-schematic@0.9.2
+- pkg:cargo/electra-schematic@0.9.20
 - pkg:cargo/electra-schematic@0.9.4
 - pkg:cargo/electra-schematic@0.9.5
 - pkg:cargo/electra-schematic@0.9.6
