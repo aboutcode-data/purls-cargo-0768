@@ -9,3 +9,4 @@
 - pkg:cargo/opendal-layer-chaos@0.59.3
 - pkg:cargo/opendal-layer-chaos@0.59.4
 - pkg:cargo/opendal-layer-chaos@0.59.5
+- pkg:cargo/opendal-layer-chaos@0.60.0
