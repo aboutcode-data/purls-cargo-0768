@@ -2,4 +2,5 @@
 - pkg:cargo/openstack-cli-object-store@0.13.7
 - pkg:cargo/openstack-cli-object-store@0.13.8
 - pkg:cargo/openstack-cli-object-store@0.14.0
+- pkg:cargo/openstack-cli-object-store@0.15.0
 - pkg:cargo/openstack-cli-object-store@0.2.0
