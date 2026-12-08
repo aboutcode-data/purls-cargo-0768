@@ -5,3 +5,4 @@
 - pkg:cargo/rustyphoenixcheckstream@2.0.1
 - pkg:cargo/rustyphoenixcheckstream@2.1.0
 - pkg:cargo/rustyphoenixcheckstream@2.1.1
+- pkg:cargo/rustyphoenixcheckstream@3.0.0
