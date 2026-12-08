@@ -2,5 +2,7 @@
 - pkg:cargo/arqlet-query-cypher@0.11.0
 - pkg:cargo/arqlet-query-cypher@0.12.0
 - pkg:cargo/arqlet-query-cypher@0.13.0
+- pkg:cargo/arqlet-query-cypher@0.14.0
+- pkg:cargo/arqlet-query-cypher@0.14.1
 - pkg:cargo/arqlet-query-cypher@0.8.0
 - pkg:cargo/arqlet-query-cypher@0.9.0
