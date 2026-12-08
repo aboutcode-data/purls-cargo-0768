@@ -22,6 +22,7 @@
 - pkg:cargo/tachyonfx@0.25.0
 - pkg:cargo/tachyonfx@0.25.1
 - pkg:cargo/tachyonfx@0.25.2
+- pkg:cargo/tachyonfx@0.25.3
 - pkg:cargo/tachyonfx@0.3.0
 - pkg:cargo/tachyonfx@0.4.0
 - pkg:cargo/tachyonfx@0.5.0
