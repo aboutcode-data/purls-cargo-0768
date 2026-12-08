@@ -70,6 +70,7 @@
 - pkg:cargo/unpdf@0.55.0
 - pkg:cargo/unpdf@0.55.1
 - pkg:cargo/unpdf@0.56.0
+- pkg:cargo/unpdf@0.57.0
 - pkg:cargo/unpdf@0.6.0
 - pkg:cargo/unpdf@0.6.1
 - pkg:cargo/unpdf@0.6.2
