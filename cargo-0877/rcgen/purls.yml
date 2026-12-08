@@ -14,6 +14,8 @@
 - pkg:cargo/rcgen@0.14.0
 - pkg:cargo/rcgen@0.14.1
 - pkg:cargo/rcgen@0.14.10
+- pkg:cargo/rcgen@0.14.11
+- pkg:cargo/rcgen@0.14.12
 - pkg:cargo/rcgen@0.14.2
 - pkg:cargo/rcgen@0.14.3
 - pkg:cargo/rcgen@0.14.4
