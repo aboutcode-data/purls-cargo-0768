@@ -18,3 +18,5 @@
 - pkg:cargo/color-log@10.9.0
 - pkg:cargo/color-log@11.0.0
 - pkg:cargo/color-log@11.1.0
+- pkg:cargo/color-log@11.2.0
+- pkg:cargo/color-log@11.3.0
