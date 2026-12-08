@@ -1,2 +1,5 @@
+- pkg:cargo/mimalloc-rich-src-build@0.1.0
 - pkg:cargo/mimalloc-rich-src-build@0.1.0-alpha.1
 - pkg:cargo/mimalloc-rich-src-build@0.1.0-beta.1
+- pkg:cargo/mimalloc-rich-src-build@0.1.0-beta.3
+- pkg:cargo/mimalloc-rich-src-build@0.1.4
