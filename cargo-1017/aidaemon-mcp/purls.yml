@@ -13,3 +13,5 @@
 - pkg:cargo/aidaemon-mcp@0.28.0
 - pkg:cargo/aidaemon-mcp@0.29.0
 - pkg:cargo/aidaemon-mcp@0.29.1
+- pkg:cargo/aidaemon-mcp@0.30.0
+- pkg:cargo/aidaemon-mcp@0.30.1
