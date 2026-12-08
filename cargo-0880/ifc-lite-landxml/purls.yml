@@ -22,3 +22,5 @@
 - pkg:cargo/ifc-lite-landxml@31.1.1
 - pkg:cargo/ifc-lite-landxml@31.2.0
 - pkg:cargo/ifc-lite-landxml@31.3.0
+- pkg:cargo/ifc-lite-landxml@32.0.0
+- pkg:cargo/ifc-lite-landxml@33.0.0
