@@ -32,3 +32,4 @@
 - pkg:cargo/tiktoken-wasm@5.7.2
 - pkg:cargo/tiktoken-wasm@5.7.3
 - pkg:cargo/tiktoken-wasm@5.7.4
+- pkg:cargo/tiktoken-wasm@5.8.0
