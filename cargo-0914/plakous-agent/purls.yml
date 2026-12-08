@@ -2,3 +2,4 @@
 - pkg:cargo/plakous-agent@0.0.2
 - pkg:cargo/plakous-agent@0.0.3
 - pkg:cargo/plakous-agent@0.0.4
+- pkg:cargo/plakous-agent@0.0.5
