@@ -9,3 +9,4 @@
 - pkg:cargo/opendal-service-github@0.59.3
 - pkg:cargo/opendal-service-github@0.59.4
 - pkg:cargo/opendal-service-github@0.59.5
+- pkg:cargo/opendal-service-github@0.60.0

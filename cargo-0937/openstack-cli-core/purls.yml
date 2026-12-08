@@ -3,3 +3,4 @@
 - pkg:cargo/openstack-cli-core@0.13.7
 - pkg:cargo/openstack-cli-core@0.13.8
 - pkg:cargo/openstack-cli-core@0.14.0
+- pkg:cargo/openstack-cli-core@0.15.0
