@@ -195,7 +195,14 @@
 - pkg:cargo/edifact-parser@0.53.24
 - pkg:cargo/edifact-parser@0.53.25
 - pkg:cargo/edifact-parser@0.53.26
+- pkg:cargo/edifact-parser@0.53.27
+- pkg:cargo/edifact-parser@0.53.28
+- pkg:cargo/edifact-parser@0.53.29
 - pkg:cargo/edifact-parser@0.53.3
+- pkg:cargo/edifact-parser@0.53.30
+- pkg:cargo/edifact-parser@0.53.31
+- pkg:cargo/edifact-parser@0.53.32
+- pkg:cargo/edifact-parser@0.53.33
 - pkg:cargo/edifact-parser@0.53.4
 - pkg:cargo/edifact-parser@0.53.5
 - pkg:cargo/edifact-parser@0.53.6
