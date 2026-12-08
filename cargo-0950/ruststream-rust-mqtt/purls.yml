@@ -1,1 +1,2 @@
 - pkg:cargo/ruststream-rust-mqtt@0.8.0-rc.2
+- pkg:cargo/ruststream-rust-mqtt@0.8.0-rc.4
