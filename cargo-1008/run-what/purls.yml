@@ -32,3 +32,4 @@
 - pkg:cargo/run-what@1.7.5
 - pkg:cargo/run-what@2.0.0
 - pkg:cargo/run-what@2.1.0
+- pkg:cargo/run-what@2.1.1
