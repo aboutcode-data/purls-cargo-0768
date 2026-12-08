@@ -58,3 +58,4 @@
 - pkg:cargo/quarb-lsp@0.74.0
 - pkg:cargo/quarb-lsp@0.75.0
 - pkg:cargo/quarb-lsp@0.76.0
+- pkg:cargo/quarb-lsp@0.77.0
