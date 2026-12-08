@@ -39,6 +39,7 @@
 - pkg:cargo/forjar@1.32.0
 - pkg:cargo/forjar@1.33.0
 - pkg:cargo/forjar@1.34.2
+- pkg:cargo/forjar@1.34.3
 - pkg:cargo/forjar@1.4.0
 - pkg:cargo/forjar@1.4.1
 - pkg:cargo/forjar@1.4.2
