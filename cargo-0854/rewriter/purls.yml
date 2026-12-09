@@ -2,3 +2,8 @@
 - pkg:cargo/rewriter@0.1.1
 - pkg:cargo/rewriter@0.2.0
 - pkg:cargo/rewriter@0.2.1
+- pkg:cargo/rewriter@1.0.0
+- pkg:cargo/rewriter@2.0.0
+- pkg:cargo/rewriter@2.1.0
+- pkg:cargo/rewriter@2.1.1
+- pkg:cargo/rewriter@3.0.0
