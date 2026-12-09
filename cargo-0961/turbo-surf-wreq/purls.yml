@@ -1,1 +1,5 @@
 - pkg:cargo/turbo-surf-wreq@0.16.1
+- pkg:cargo/turbo-surf-wreq@0.16.5
+- pkg:cargo/turbo-surf-wreq@0.16.6
+- pkg:cargo/turbo-surf-wreq@0.16.7
+- pkg:cargo/turbo-surf-wreq@0.16.8

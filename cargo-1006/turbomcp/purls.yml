@@ -84,9 +84,14 @@
 - pkg:cargo/turbomcp@3.6.0
 - pkg:cargo/turbomcp@3.7.0
 - pkg:cargo/turbomcp@3.7.1
+- pkg:cargo/turbomcp@3.7.2
+- pkg:cargo/turbomcp@3.7.3
 - pkg:cargo/turbomcp@4.0.0-alpha.1
 - pkg:cargo/turbomcp@4.0.0-alpha.2
 - pkg:cargo/turbomcp@4.0.0-alpha.4
 - pkg:cargo/turbomcp@4.0.0-alpha.5
 - pkg:cargo/turbomcp@4.0.0-alpha.6
 - pkg:cargo/turbomcp@4.0.0-beta.1
+- pkg:cargo/turbomcp@4.0.0-beta.2
+- pkg:cargo/turbomcp@4.0.0-beta.3
+- pkg:cargo/turbomcp@4.0.0-beta.4
