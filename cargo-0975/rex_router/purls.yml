@@ -8,3 +8,5 @@
 - pkg:cargo/rex_router@0.19.2
 - pkg:cargo/rex_router@0.19.3
 - pkg:cargo/rex_router@0.20.0
+- pkg:cargo/rex_router@0.20.1
+- pkg:cargo/rex_router@0.20.2
