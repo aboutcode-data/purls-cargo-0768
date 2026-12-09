@@ -9,3 +9,4 @@
 - pkg:cargo/ripgraph@0.12.5
 - pkg:cargo/ripgraph@0.13.0
 - pkg:cargo/ripgraph@0.14.0
+- pkg:cargo/ripgraph@0.14.1
