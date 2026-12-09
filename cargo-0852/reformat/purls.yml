@@ -1,3 +1,7 @@
 - pkg:cargo/reformat@0.1.4
 - pkg:cargo/reformat@0.1.5
 - pkg:cargo/reformat@0.1.6
+- pkg:cargo/reformat@0.1.7
+- pkg:cargo/reformat@0.1.8
+- pkg:cargo/reformat@0.2.0
+- pkg:cargo/reformat@0.3.0

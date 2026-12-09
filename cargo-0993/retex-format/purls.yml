@@ -1,0 +1,3 @@
+- pkg:cargo/retex-format@0.9.0
+- pkg:cargo/retex-format@0.9.9
+- pkg:cargo/retex-format@1.0.0-rc.2
