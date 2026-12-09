@@ -51,3 +51,5 @@
 - pkg:cargo/rpfm_extensions@4.5.2
 - pkg:cargo/rpfm_extensions@4.5.3
 - pkg:cargo/rpfm_extensions@4.5.4
+- pkg:cargo/rpfm_extensions@5.3.2
+- pkg:cargo/rpfm_extensions@5.3.3
