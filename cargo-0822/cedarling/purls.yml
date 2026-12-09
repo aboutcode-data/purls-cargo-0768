@@ -72,7 +72,18 @@
 - pkg:cargo/cedarling@0.0.163
 - pkg:cargo/cedarling@0.0.164
 - pkg:cargo/cedarling@0.0.165
+- pkg:cargo/cedarling@0.0.166
+- pkg:cargo/cedarling@0.0.167
+- pkg:cargo/cedarling@0.0.168
+- pkg:cargo/cedarling@0.0.169
 - pkg:cargo/cedarling@0.0.17
+- pkg:cargo/cedarling@0.0.170
+- pkg:cargo/cedarling@0.0.171
+- pkg:cargo/cedarling@0.0.172
+- pkg:cargo/cedarling@0.0.173
+- pkg:cargo/cedarling@0.0.174
+- pkg:cargo/cedarling@0.0.175
+- pkg:cargo/cedarling@0.0.176
 - pkg:cargo/cedarling@0.0.18
 - pkg:cargo/cedarling@0.0.19
 - pkg:cargo/cedarling@0.0.2
@@ -169,3 +180,5 @@
 - pkg:cargo/cedarling@2.5.0
 - pkg:cargo/cedarling@2.6.0
 - pkg:cargo/cedarling@2.6.1
+- pkg:cargo/cedarling@2.7.0
+- pkg:cargo/cedarling@2.7.1
