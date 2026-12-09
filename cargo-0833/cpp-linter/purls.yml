@@ -13,6 +13,7 @@
 - pkg:cargo/cpp-linter@2.0.0-rc.27
 - pkg:cargo/cpp-linter@2.0.0-rc.28
 - pkg:cargo/cpp-linter@2.0.0-rc.29
+- pkg:cargo/cpp-linter@2.0.0-rc.30
 - pkg:cargo/cpp-linter@2.0.0-rc1
 - pkg:cargo/cpp-linter@2.0.0-rc10
 - pkg:cargo/cpp-linter@2.0.0-rc11
