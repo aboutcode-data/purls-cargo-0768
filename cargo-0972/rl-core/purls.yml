@@ -8,6 +8,7 @@
 - pkg:cargo/rl-core@0.2.0
 - pkg:cargo/rl-core@0.3.0
 - pkg:cargo/rl-core@0.4.0
+- pkg:cargo/rl-core@0.46.0
 - pkg:cargo/rl-core@0.7.0
 - pkg:cargo/rl-core@0.9.0
 - pkg:cargo/rl-core@1.0.0
