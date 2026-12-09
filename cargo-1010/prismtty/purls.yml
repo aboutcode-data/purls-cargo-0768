@@ -51,6 +51,7 @@
 - pkg:cargo/prismtty@1.6.0
 - pkg:cargo/prismtty@1.6.1
 - pkg:cargo/prismtty@1.6.10
+- pkg:cargo/prismtty@1.6.11
 - pkg:cargo/prismtty@1.6.2
 - pkg:cargo/prismtty@1.6.3
 - pkg:cargo/prismtty@1.6.4
