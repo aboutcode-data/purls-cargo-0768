@@ -17,7 +17,15 @@
 - pkg:cargo/revision@0.20.0
 - pkg:cargo/revision@0.21.0
 - pkg:cargo/revision@0.22.0
+- pkg:cargo/revision@0.23.0
+- pkg:cargo/revision@0.24.0
+- pkg:cargo/revision@0.25.0
+- pkg:cargo/revision@0.26.0
+- pkg:cargo/revision@0.27.0
+- pkg:cargo/revision@0.28.0
+- pkg:cargo/revision@0.29.0
 - pkg:cargo/revision@0.3.0
+- pkg:cargo/revision@0.30.0
 - pkg:cargo/revision@0.4.0
 - pkg:cargo/revision@0.5.0
 - pkg:cargo/revision@0.6.0
