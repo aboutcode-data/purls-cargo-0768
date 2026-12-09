@@ -30,5 +30,9 @@
 - pkg:cargo/reflexo@0.6.1-rc3
 - pkg:cargo/reflexo@0.6.1-rc4
 - pkg:cargo/reflexo@0.6.1-rc5
+- pkg:cargo/reflexo@0.7.0
 - pkg:cargo/reflexo@0.7.0-rc1
 - pkg:cargo/reflexo@0.7.0-rc2
+- pkg:cargo/reflexo@0.8.0-rc1
+- pkg:cargo/reflexo@0.8.0-rc2
+- pkg:cargo/reflexo@0.8.0-rc3
