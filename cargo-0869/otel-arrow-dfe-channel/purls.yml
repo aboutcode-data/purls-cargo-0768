@@ -15,3 +15,4 @@
 - pkg:cargo/otel-arrow-dfe-channel@0.66.0
 - pkg:cargo/otel-arrow-dfe-channel@0.67.0
 - pkg:cargo/otel-arrow-dfe-channel@0.68.0
+- pkg:cargo/otel-arrow-dfe-channel@0.69.0
