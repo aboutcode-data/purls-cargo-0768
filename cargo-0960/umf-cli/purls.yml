@@ -1,3 +1,4 @@
 - pkg:cargo/umf-cli@0.10.12
 - pkg:cargo/umf-cli@0.10.13
 - pkg:cargo/umf-cli@0.10.15
+- pkg:cargo/umf-cli@0.10.17
