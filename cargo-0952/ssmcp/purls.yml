@@ -11,6 +11,9 @@
 - pkg:cargo/ssmcp@0.10.48
 - pkg:cargo/ssmcp@0.10.54
 - pkg:cargo/ssmcp@0.10.60
+- pkg:cargo/ssmcp@0.10.64
+- pkg:cargo/ssmcp@0.11.0
+- pkg:cargo/ssmcp@0.11.1
 - pkg:cargo/ssmcp@0.4.0
 - pkg:cargo/ssmcp@0.5.1
 - pkg:cargo/ssmcp@0.6.3
