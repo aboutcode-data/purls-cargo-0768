@@ -1,0 +1,6 @@
+- pkg:cargo/cerulion_cli@0.0.1-alpha
+- pkg:cargo/cerulion_cli@0.1.0
+- pkg:cargo/cerulion_cli@0.2.0
+- pkg:cargo/cerulion_cli@1.0.0
+- pkg:cargo/cerulion_cli@2.0.0
+- pkg:cargo/cerulion_cli@2.1.0
