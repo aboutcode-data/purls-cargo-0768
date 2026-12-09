@@ -138,5 +138,6 @@
 - pkg:cargo/cnm-cli@0.71.0
 - pkg:cargo/cnm-cli@0.72.0
 - pkg:cargo/cnm-cli@0.73.0
+- pkg:cargo/cnm-cli@0.74.0
 - pkg:cargo/cnm-cli@0.8.0
 - pkg:cargo/cnm-cli@0.9.0
