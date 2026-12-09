@@ -15,3 +15,5 @@
 - pkg:cargo/realms@2.3.4
 - pkg:cargo/realms@3.3.4
 - pkg:cargo/realms@3.4.4
+- pkg:cargo/realms@3.5.5
+- pkg:cargo/realms@4.5.5
