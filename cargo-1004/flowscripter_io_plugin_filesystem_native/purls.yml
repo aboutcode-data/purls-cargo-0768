@@ -23,3 +23,4 @@
 - pkg:cargo/flowscripter_io_plugin_filesystem_native@1.1.2
 - pkg:cargo/flowscripter_io_plugin_filesystem_native@1.1.3
 - pkg:cargo/flowscripter_io_plugin_filesystem_native@1.1.4
+- pkg:cargo/flowscripter_io_plugin_filesystem_native@1.1.5
