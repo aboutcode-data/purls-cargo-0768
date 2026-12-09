@@ -6,6 +6,18 @@
 - pkg:cargo/repl-cli@1.12.0
 - pkg:cargo/repl-cli@1.13.0
 - pkg:cargo/repl-cli@1.14.1
+- pkg:cargo/repl-cli@1.14.2
+- pkg:cargo/repl-cli@1.14.3
+- pkg:cargo/repl-cli@1.15.0
+- pkg:cargo/repl-cli@1.15.1
+- pkg:cargo/repl-cli@1.15.2
+- pkg:cargo/repl-cli@1.16.0
+- pkg:cargo/repl-cli@1.17.0
+- pkg:cargo/repl-cli@1.18.0
+- pkg:cargo/repl-cli@1.19.0
+- pkg:cargo/repl-cli@1.20.0
+- pkg:cargo/repl-cli@1.21.0
+- pkg:cargo/repl-cli@1.21.1
 - pkg:cargo/repl-cli@1.4.0
 - pkg:cargo/repl-cli@1.5.0
 - pkg:cargo/repl-cli@1.6.0
@@ -16,3 +28,6 @@
 - pkg:cargo/repl-cli@1.8.1
 - pkg:cargo/repl-cli@1.9.0
 - pkg:cargo/repl-cli@1.9.1
+- pkg:cargo/repl-cli@2.0.0
+- pkg:cargo/repl-cli@2.0.1
+- pkg:cargo/repl-cli@3.0.0
