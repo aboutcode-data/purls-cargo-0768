@@ -4,6 +4,13 @@
 - pkg:cargo/rpptx-oxml@0.10.0
 - pkg:cargo/rpptx-oxml@0.11.0
 - pkg:cargo/rpptx-oxml@0.12.1
+- pkg:cargo/rpptx-oxml@0.13.1
+- pkg:cargo/rpptx-oxml@0.14.0
+- pkg:cargo/rpptx-oxml@0.14.1
+- pkg:cargo/rpptx-oxml@0.14.2
+- pkg:cargo/rpptx-oxml@0.14.3
+- pkg:cargo/rpptx-oxml@0.14.4
+- pkg:cargo/rpptx-oxml@0.15.0
 - pkg:cargo/rpptx-oxml@0.2.0
 - pkg:cargo/rpptx-oxml@0.3.0
 - pkg:cargo/rpptx-oxml@0.4.0
