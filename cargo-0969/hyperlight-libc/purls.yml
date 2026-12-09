@@ -4,3 +4,4 @@
 - pkg:cargo/hyperlight-libc@0.17.0
 - pkg:cargo/hyperlight-libc@0.18.0
 - pkg:cargo/hyperlight-libc@0.19.0
+- pkg:cargo/hyperlight-libc@0.20.0
