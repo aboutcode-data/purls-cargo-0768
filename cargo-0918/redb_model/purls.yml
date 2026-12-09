@@ -4,6 +4,7 @@
 - pkg:cargo/redb_model@0.11.2
 - pkg:cargo/redb_model@0.11.3
 - pkg:cargo/redb_model@0.12.0
+- pkg:cargo/redb_model@0.13.0
 - pkg:cargo/redb_model@0.2.2
 - pkg:cargo/redb_model@0.2.3
 - pkg:cargo/redb_model@0.3.0

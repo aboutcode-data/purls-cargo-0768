@@ -1,4 +1,5 @@
 - pkg:cargo/redb_model_trait@0.1.0
+- pkg:cargo/redb_model_trait@0.10.0
 - pkg:cargo/redb_model_trait@0.2.0
 - pkg:cargo/redb_model_trait@0.2.2
 - pkg:cargo/redb_model_trait@0.3.0
