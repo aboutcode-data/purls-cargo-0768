@@ -1,2 +1,4 @@
 - pkg:cargo/zigbee-host@0.3.0
+- pkg:cargo/zigbee-host@0.3.1
 - pkg:cargo/zigbee-host@0.4.0
+- pkg:cargo/zigbee-host@0.4.1
