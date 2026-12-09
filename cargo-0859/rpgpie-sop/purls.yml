@@ -4,6 +4,10 @@
 - pkg:cargo/rpgpie-sop@0.11.1
 - pkg:cargo/rpgpie-sop@0.11.2
 - pkg:cargo/rpgpie-sop@0.11.3
+- pkg:cargo/rpgpie-sop@0.11.4
+- pkg:cargo/rpgpie-sop@0.11.5
+- pkg:cargo/rpgpie-sop@0.12.0
+- pkg:cargo/rpgpie-sop@0.13.0
 - pkg:cargo/rpgpie-sop@0.2.0
 - pkg:cargo/rpgpie-sop@0.2.1
 - pkg:cargo/rpgpie-sop@0.3.0
