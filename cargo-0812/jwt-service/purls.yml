@@ -45,3 +45,4 @@
 - pkg:cargo/jwt-service@11.1.0
 - pkg:cargo/jwt-service@11.2.0
 - pkg:cargo/jwt-service@11.3.0
+- pkg:cargo/jwt-service@11.4.0
