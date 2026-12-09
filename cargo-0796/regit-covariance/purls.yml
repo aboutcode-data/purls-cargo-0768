@@ -2,3 +2,5 @@
 - pkg:cargo/regit-covariance@0.1.1
 - pkg:cargo/regit-covariance@0.1.2
 - pkg:cargo/regit-covariance@1.0.0
+- pkg:cargo/regit-covariance@1.0.1
+- pkg:cargo/regit-covariance@2.0.0
