@@ -37,10 +37,14 @@
 - pkg:cargo/revm-primitives@22.1.0
 - pkg:cargo/revm-primitives@23.0.0
 - pkg:cargo/revm-primitives@24.0.0
+- pkg:cargo/revm-primitives@24.0.1
 - pkg:cargo/revm-primitives@3.0.0
 - pkg:cargo/revm-primitives@3.1.0
 - pkg:cargo/revm-primitives@3.1.1
 - pkg:cargo/revm-primitives@4.0.0
+- pkg:cargo/revm-primitives@41.0.0
+- pkg:cargo/revm-primitives@42.0.0
+- pkg:cargo/revm-primitives@43.0.0
 - pkg:cargo/revm-primitives@5.0.0
 - pkg:cargo/revm-primitives@6.0.0
 - pkg:cargo/revm-primitives@7.0.0

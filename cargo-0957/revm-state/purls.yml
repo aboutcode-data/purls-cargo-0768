@@ -8,11 +8,16 @@
 - pkg:cargo/revm-state@11.0.0
 - pkg:cargo/revm-state@11.0.1
 - pkg:cargo/revm-state@12.0.0
+- pkg:cargo/revm-state@12.0.1
 - pkg:cargo/revm-state@2.0.0
 - pkg:cargo/revm-state@3.0.0
 - pkg:cargo/revm-state@3.0.1
 - pkg:cargo/revm-state@4.0.0
 - pkg:cargo/revm-state@4.0.1
+- pkg:cargo/revm-state@41.0.0
+- pkg:cargo/revm-state@42.0.0
+- pkg:cargo/revm-state@43.0.0
+- pkg:cargo/revm-state@43.0.1
 - pkg:cargo/revm-state@5.0.0
 - pkg:cargo/revm-state@6.0.0
 - pkg:cargo/revm-state@7.0.0
