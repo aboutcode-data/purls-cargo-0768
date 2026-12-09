@@ -12,6 +12,7 @@
 - pkg:cargo/wp-core-connectors@0.11.4
 - pkg:cargo/wp-core-connectors@0.11.5
 - pkg:cargo/wp-core-connectors@0.12.0
+- pkg:cargo/wp-core-connectors@0.13.0
 - pkg:cargo/wp-core-connectors@0.2.0
 - pkg:cargo/wp-core-connectors@0.3.0
 - pkg:cargo/wp-core-connectors@0.3.1
