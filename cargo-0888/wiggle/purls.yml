@@ -145,6 +145,7 @@
 - pkg:cargo/wiggle@36.0.21
 - pkg:cargo/wiggle@36.0.22
 - pkg:cargo/wiggle@36.0.23
+- pkg:cargo/wiggle@36.0.24
 - pkg:cargo/wiggle@36.0.3
 - pkg:cargo/wiggle@36.0.4
 - pkg:cargo/wiggle@36.0.5
@@ -202,6 +203,7 @@
 - pkg:cargo/wiggle@48.0.0
 - pkg:cargo/wiggle@48.0.1
 - pkg:cargo/wiggle@48.0.10
+- pkg:cargo/wiggle@48.0.11
 - pkg:cargo/wiggle@48.0.2
 - pkg:cargo/wiggle@48.0.3
 - pkg:cargo/wiggle@48.0.4
@@ -226,8 +228,11 @@
 - pkg:cargo/wiggle@50.0.1
 - pkg:cargo/wiggle@50.0.2
 - pkg:cargo/wiggle@50.0.3
+- pkg:cargo/wiggle@50.0.4
 - pkg:cargo/wiggle@51.0.0
 - pkg:cargo/wiggle@51.0.0-rc.1
+- pkg:cargo/wiggle@51.0.1
+- pkg:cargo/wiggle@52.0.0-rc.1
 - pkg:cargo/wiggle@6.0.0
 - pkg:cargo/wiggle@6.0.1
 - pkg:cargo/wiggle@6.0.2

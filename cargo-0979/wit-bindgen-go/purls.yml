@@ -55,5 +55,6 @@
 - pkg:cargo/wit-bindgen-go@0.61.1
 - pkg:cargo/wit-bindgen-go@0.62.0
 - pkg:cargo/wit-bindgen-go@0.63.0
+- pkg:cargo/wit-bindgen-go@0.64.0
 - pkg:cargo/wit-bindgen-go@0.7.0
 - pkg:cargo/wit-bindgen-go@0.8.0

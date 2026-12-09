@@ -101,6 +101,7 @@
 - pkg:cargo/wit-parser@0.261.0
 - pkg:cargo/wit-parser@0.262.0
 - pkg:cargo/wit-parser@0.263.0
+- pkg:cargo/wit-parser@0.264.0
 - pkg:cargo/wit-parser@0.3.0
 - pkg:cargo/wit-parser@0.3.1
 - pkg:cargo/wit-parser@0.4.0
