@@ -15,3 +15,5 @@
 - pkg:cargo/wireless-mbus-link-layer@0.7.0
 - pkg:cargo/wireless-mbus-link-layer@0.7.1
 - pkg:cargo/wireless-mbus-link-layer@0.7.4
+- pkg:cargo/wireless-mbus-link-layer@0.8.0
+- pkg:cargo/wireless-mbus-link-layer@0.9.0

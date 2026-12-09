@@ -16,3 +16,6 @@
 - pkg:cargo/wireman-config@0.5.2
 - pkg:cargo/wireman-config@0.5.3
 - pkg:cargo/wireman-config@0.6.0
+- pkg:cargo/wireman-config@0.7.0
+- pkg:cargo/wireman-config@0.8.0
+- pkg:cargo/wireman-config@0.9.0
