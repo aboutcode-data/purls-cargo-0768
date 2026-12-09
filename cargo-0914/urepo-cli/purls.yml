@@ -22,3 +22,5 @@
 - pkg:cargo/urepo-cli@202612.4.5
 - pkg:cargo/urepo-cli@202612.4.6
 - pkg:cargo/urepo-cli@202612.4.7
+- pkg:cargo/urepo-cli@202612.5.0
+- pkg:cargo/urepo-cli@202612.6.0
