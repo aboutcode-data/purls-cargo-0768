@@ -11,3 +11,4 @@
 - pkg:cargo/winrm-rs@2.0.1
 - pkg:cargo/winrm-rs@2.1.0
 - pkg:cargo/winrm-rs@3.0.0
+- pkg:cargo/winrm-rs@3.1.0
