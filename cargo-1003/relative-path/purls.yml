@@ -43,3 +43,6 @@
 - pkg:cargo/relative-path@1.9.3
 - pkg:cargo/relative-path@2.0.0
 - pkg:cargo/relative-path@2.0.1
+- pkg:cargo/relative-path@2.0.2
+- pkg:cargo/relative-path@2.0.3
+- pkg:cargo/relative-path@2.0.4
