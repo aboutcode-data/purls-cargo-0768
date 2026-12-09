@@ -31,6 +31,8 @@
 - pkg:cargo/ogeom-bool@0.23.3
 - pkg:cargo/ogeom-bool@0.23.4
 - pkg:cargo/ogeom-bool@0.23.5
+- pkg:cargo/ogeom-bool@0.23.6
+- pkg:cargo/ogeom-bool@0.24.0
 - pkg:cargo/ogeom-bool@0.3.0
 - pkg:cargo/ogeom-bool@0.3.1
 - pkg:cargo/ogeom-bool@0.3.2
