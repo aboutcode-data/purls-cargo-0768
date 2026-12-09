@@ -1,3 +1,4 @@
 - pkg:cargo/pkarr-client@4.0.0
 - pkg:cargo/pkarr-client@4.1.0
 - pkg:cargo/pkarr-client@4.1.1
+- pkg:cargo/pkarr-client@5.0.0
