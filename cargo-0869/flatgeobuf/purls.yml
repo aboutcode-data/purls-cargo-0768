@@ -29,3 +29,4 @@
 - pkg:cargo/flatgeobuf@6.0.1
 - pkg:cargo/flatgeobuf@6.1.0
 - pkg:cargo/flatgeobuf@7.0.0
+- pkg:cargo/flatgeobuf@7.1.0
