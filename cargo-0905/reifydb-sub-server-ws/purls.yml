@@ -1,5 +1,11 @@
 - pkg:cargo/reifydb-sub-server-ws@0.1.6
 - pkg:cargo/reifydb-sub-server-ws@0.1.7
+- pkg:cargo/reifydb-sub-server-ws@0.10.0
+- pkg:cargo/reifydb-sub-server-ws@0.10.1
+- pkg:cargo/reifydb-sub-server-ws@0.10.2
+- pkg:cargo/reifydb-sub-server-ws@0.10.3
+- pkg:cargo/reifydb-sub-server-ws@0.10.4
+- pkg:cargo/reifydb-sub-server-ws@0.10.5
 - pkg:cargo/reifydb-sub-server-ws@0.2.0
 - pkg:cargo/reifydb-sub-server-ws@0.3.0
 - pkg:cargo/reifydb-sub-server-ws@0.4.0
@@ -16,3 +22,10 @@
 - pkg:cargo/reifydb-sub-server-ws@0.4.9
 - pkg:cargo/reifydb-sub-server-ws@0.5.0
 - pkg:cargo/reifydb-sub-server-ws@0.5.6
+- pkg:cargo/reifydb-sub-server-ws@0.6.0
+- pkg:cargo/reifydb-sub-server-ws@0.7.0
+- pkg:cargo/reifydb-sub-server-ws@0.8.0
+- pkg:cargo/reifydb-sub-server-ws@0.8.1
+- pkg:cargo/reifydb-sub-server-ws@0.9.0
+- pkg:cargo/reifydb-sub-server-ws@0.9.1
+- pkg:cargo/reifydb-sub-server-ws@0.9.3
