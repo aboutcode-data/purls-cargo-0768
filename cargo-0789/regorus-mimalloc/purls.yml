@@ -1,1 +1,5 @@
+- pkg:cargo/regorus-mimalloc@2.2.10
 - pkg:cargo/regorus-mimalloc@2.2.6
+- pkg:cargo/regorus-mimalloc@2.2.7
+- pkg:cargo/regorus-mimalloc@2.2.8
+- pkg:cargo/regorus-mimalloc@2.2.9
