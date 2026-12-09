@@ -5,3 +5,5 @@
 - pkg:cargo/rigorix-gate-wasm@1.14.3
 - pkg:cargo/rigorix-gate-wasm@1.15.0
 - pkg:cargo/rigorix-gate-wasm@1.16.1
+- pkg:cargo/rigorix-gate-wasm@1.17.0
+- pkg:cargo/rigorix-gate-wasm@1.18.0
