@@ -7,3 +7,4 @@
 - pkg:cargo/windows-headless@0.3.4-alpha
 - pkg:cargo/windows-headless@0.3.5-alpha
 - pkg:cargo/windows-headless@0.3.6-alpha
+- pkg:cargo/windows-headless@0.3.7-alpha
