@@ -22,6 +22,7 @@
 - pkg:cargo/ssh-key@0.6.5
 - pkg:cargo/ssh-key@0.6.6
 - pkg:cargo/ssh-key@0.6.7
+- pkg:cargo/ssh-key@0.7.0
 - pkg:cargo/ssh-key@0.7.0-pre.0
 - pkg:cargo/ssh-key@0.7.0-pre.1
 - pkg:cargo/ssh-key@0.7.0-rc.0
@@ -29,6 +30,7 @@
 - pkg:cargo/ssh-key@0.7.0-rc.10
 - pkg:cargo/ssh-key@0.7.0-rc.11
 - pkg:cargo/ssh-key@0.7.0-rc.12
+- pkg:cargo/ssh-key@0.7.0-rc.13
 - pkg:cargo/ssh-key@0.7.0-rc.2
 - pkg:cargo/ssh-key@0.7.0-rc.3
 - pkg:cargo/ssh-key@0.7.0-rc.4
