@@ -2,6 +2,7 @@
 - pkg:cargo/process-wrap@10.0.1
 - pkg:cargo/process-wrap@10.0.2
 - pkg:cargo/process-wrap@11.0.0
+- pkg:cargo/process-wrap@11.1.0
 - pkg:cargo/process-wrap@5.1.0
 - pkg:cargo/process-wrap@5.2.0
 - pkg:cargo/process-wrap@5.3.0
