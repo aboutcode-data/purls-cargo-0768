@@ -16,3 +16,4 @@
 - pkg:cargo/o41-metrics-collector@0.3.6
 - pkg:cargo/o41-metrics-collector@0.3.7
 - pkg:cargo/o41-metrics-collector@0.3.8
+- pkg:cargo/o41-metrics-collector@0.4.0
