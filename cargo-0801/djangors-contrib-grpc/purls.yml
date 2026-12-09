@@ -1,1 +1,2 @@
 - pkg:cargo/djangors-contrib-grpc@1.1.0
+- pkg:cargo/djangors-contrib-grpc@1.1.1

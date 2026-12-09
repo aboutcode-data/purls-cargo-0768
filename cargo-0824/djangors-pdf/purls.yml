@@ -17,3 +17,4 @@
 - pkg:cargo/djangors-pdf@0.9.0
 - pkg:cargo/djangors-pdf@1.0.0
 - pkg:cargo/djangors-pdf@1.1.0
+- pkg:cargo/djangors-pdf@1.1.1

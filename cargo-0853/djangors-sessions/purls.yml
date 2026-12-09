@@ -18,3 +18,4 @@
 - pkg:cargo/djangors-sessions@0.9.0
 - pkg:cargo/djangors-sessions@1.0.0
 - pkg:cargo/djangors-sessions@1.1.0
+- pkg:cargo/djangors-sessions@1.1.1
