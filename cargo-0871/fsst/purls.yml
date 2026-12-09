@@ -52,6 +52,7 @@
 - pkg:cargo/fsst@14.0.1
 - pkg:cargo/fsst@14.0.2
 - pkg:cargo/fsst@14.0.3
+- pkg:cargo/fsst@15.0.0
 - pkg:cargo/fsst@2.0.0
 - pkg:cargo/fsst@2.0.1
 - pkg:cargo/fsst@3.0.0
