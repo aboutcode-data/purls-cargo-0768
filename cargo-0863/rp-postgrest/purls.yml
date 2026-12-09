@@ -1,3 +1,10 @@
 - pkg:cargo/rp-postgrest@1.6.0
 - pkg:cargo/rp-postgrest@2.0.0
 - pkg:cargo/rp-postgrest@2.1.0
+- pkg:cargo/rp-postgrest@3.0.0
+- pkg:cargo/rp-postgrest@3.1.0
+- pkg:cargo/rp-postgrest@3.2.0
+- pkg:cargo/rp-postgrest@3.2.1
+- pkg:cargo/rp-postgrest@3.2.2
+- pkg:cargo/rp-postgrest@3.3.0
+- pkg:cargo/rp-postgrest@3.3.1
