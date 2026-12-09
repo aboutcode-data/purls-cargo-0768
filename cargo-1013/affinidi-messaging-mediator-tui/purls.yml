@@ -36,6 +36,7 @@
 - pkg:cargo/affinidi-messaging-mediator-tui@0.59.0
 - pkg:cargo/affinidi-messaging-mediator-tui@0.6.0
 - pkg:cargo/affinidi-messaging-mediator-tui@0.60.0
+- pkg:cargo/affinidi-messaging-mediator-tui@0.61.0
 - pkg:cargo/affinidi-messaging-mediator-tui@0.7.0
 - pkg:cargo/affinidi-messaging-mediator-tui@0.8.0
 - pkg:cargo/affinidi-messaging-mediator-tui@0.9.0
