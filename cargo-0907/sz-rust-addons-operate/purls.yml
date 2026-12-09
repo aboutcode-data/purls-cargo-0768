@@ -11,3 +11,4 @@
 - pkg:cargo/sz-rust-addons-operate@0.6.6
 - pkg:cargo/sz-rust-addons-operate@0.6.7
 - pkg:cargo/sz-rust-addons-operate@0.7.0
+- pkg:cargo/sz-rust-addons-operate@2.1.0

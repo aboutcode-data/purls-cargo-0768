@@ -6,6 +6,14 @@
 - pkg:cargo/sz-orm-macros@1.3.0
 - pkg:cargo/sz-orm-macros@1.4.0
 - pkg:cargo/sz-orm-macros@1.5.0
+- pkg:cargo/sz-orm-macros@10.13.0
+- pkg:cargo/sz-orm-macros@10.13.1
+- pkg:cargo/sz-orm-macros@10.13.2
+- pkg:cargo/sz-orm-macros@10.13.3
+- pkg:cargo/sz-orm-macros@10.13.4
+- pkg:cargo/sz-orm-macros@10.13.5
+- pkg:cargo/sz-orm-macros@10.6.0
+- pkg:cargo/sz-orm-macros@10.7.0
 - pkg:cargo/sz-orm-macros@2.0.0
 - pkg:cargo/sz-orm-macros@2.1.0
 - pkg:cargo/sz-orm-macros@2.3.0

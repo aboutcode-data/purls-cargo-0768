@@ -2,3 +2,4 @@
 - pkg:cargo/sz-rust-frontend-codegen@1.4.0
 - pkg:cargo/sz-rust-frontend-codegen@1.6.0
 - pkg:cargo/sz-rust-frontend-codegen@1.7.0
+- pkg:cargo/sz-rust-frontend-codegen@2.1.0

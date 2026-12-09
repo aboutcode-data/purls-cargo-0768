@@ -1,3 +1,11 @@
+- pkg:cargo/sz-orm-nl-query@10.13.0
+- pkg:cargo/sz-orm-nl-query@10.13.1
+- pkg:cargo/sz-orm-nl-query@10.13.2
+- pkg:cargo/sz-orm-nl-query@10.13.3
+- pkg:cargo/sz-orm-nl-query@10.13.4
+- pkg:cargo/sz-orm-nl-query@10.13.5
+- pkg:cargo/sz-orm-nl-query@10.6.0
+- pkg:cargo/sz-orm-nl-query@10.7.0
 - pkg:cargo/sz-orm-nl-query@6.0.0
 - pkg:cargo/sz-orm-nl-query@6.2.0
 - pkg:cargo/sz-orm-nl-query@7.3.0
