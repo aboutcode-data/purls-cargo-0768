@@ -29,3 +29,5 @@
 - pkg:cargo/glog-tui@0.8.1
 - pkg:cargo/glog-tui@0.9.0
 - pkg:cargo/glog-tui@1.0.0
+- pkg:cargo/glog-tui@1.1.0
+- pkg:cargo/glog-tui@1.2.0
