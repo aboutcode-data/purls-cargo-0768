@@ -14,7 +14,12 @@
 - pkg:cargo/oakum@0.14.1
 - pkg:cargo/oakum@0.15.0
 - pkg:cargo/oakum@0.15.1
+- pkg:cargo/oakum@0.16.0
+- pkg:cargo/oakum@0.17.0
+- pkg:cargo/oakum@0.18.0
+- pkg:cargo/oakum@0.19.0
 - pkg:cargo/oakum@0.2.0
+- pkg:cargo/oakum@0.20.0
 - pkg:cargo/oakum@0.3.0
 - pkg:cargo/oakum@0.3.1
 - pkg:cargo/oakum@0.3.2
