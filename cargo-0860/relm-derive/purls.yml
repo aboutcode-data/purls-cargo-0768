@@ -29,6 +29,7 @@
 - pkg:cargo/relm-derive@0.22.0
 - pkg:cargo/relm-derive@0.23.0
 - pkg:cargo/relm-derive@0.24.0
+- pkg:cargo/relm-derive@0.25.0
 - pkg:cargo/relm-derive@0.6.0
 - pkg:cargo/relm-derive@0.7.0
 - pkg:cargo/relm-derive@0.8.0
