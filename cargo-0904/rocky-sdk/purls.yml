@@ -42,6 +42,10 @@
 - pkg:cargo/rocky-sdk@0.1.0-beta.32
 - pkg:cargo/rocky-sdk@0.1.0-beta.33
 - pkg:cargo/rocky-sdk@0.1.0-beta.34
+- pkg:cargo/rocky-sdk@0.1.0-beta.35
+- pkg:cargo/rocky-sdk@0.1.0-beta.36
+- pkg:cargo/rocky-sdk@0.1.0-beta.37
+- pkg:cargo/rocky-sdk@0.1.0-beta.38
 - pkg:cargo/rocky-sdk@0.1.0-beta.4
 - pkg:cargo/rocky-sdk@0.1.0-beta.6
 - pkg:cargo/rocky-sdk@0.1.0-beta.7
@@ -58,3 +62,4 @@
 - pkg:cargo/rocky-sdk@0.1.0-nightly.20261204
 - pkg:cargo/rocky-sdk@0.1.0-nightly.20261206
 - pkg:cargo/rocky-sdk@0.1.0-nightly.20261207
+- pkg:cargo/rocky-sdk@0.1.0-nightly.20261210
