@@ -8,6 +8,8 @@
 - pkg:cargo/rusty_xml-valid@0.10.6
 - pkg:cargo/rusty_xml-valid@0.11.0
 - pkg:cargo/rusty_xml-valid@0.11.1
+- pkg:cargo/rusty_xml-valid@0.11.2
+- pkg:cargo/rusty_xml-valid@0.11.3
 - pkg:cargo/rusty_xml-valid@0.2.0
 - pkg:cargo/rusty_xml-valid@0.3.0
 - pkg:cargo/rusty_xml-valid@0.4.0
