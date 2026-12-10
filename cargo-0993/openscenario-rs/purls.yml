@@ -6,3 +6,4 @@
 - pkg:cargo/openscenario-rs@0.4.2
 - pkg:cargo/openscenario-rs@0.5.0
 - pkg:cargo/openscenario-rs@0.6.0
+- pkg:cargo/openscenario-rs@0.8.0
