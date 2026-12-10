@@ -10,3 +10,5 @@
 - pkg:cargo/rumqttc-v4-next@0.33.3
 - pkg:cargo/rumqttc-v4-next@0.34.0
 - pkg:cargo/rumqttc-v4-next@0.34.0-alpha
+- pkg:cargo/rumqttc-v4-next@0.35.0-alpha
+- pkg:cargo/rumqttc-v4-next@0.35.0-alpha-1
