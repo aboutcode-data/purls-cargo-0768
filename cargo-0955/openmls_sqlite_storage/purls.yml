@@ -9,3 +9,4 @@
 - pkg:cargo/openmls_sqlite_storage@0.3.0-rc.3
 - pkg:cargo/openmls_sqlite_storage@0.3.0-rc.4
 - pkg:cargo/openmls_sqlite_storage@0.4.0-rc.1
+- pkg:cargo/openmls_sqlite_storage@0.4.0-rc.2
