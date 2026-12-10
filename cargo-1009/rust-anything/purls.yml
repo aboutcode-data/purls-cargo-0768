@@ -21,3 +21,5 @@
 - pkg:cargo/rust-anything@5.1.0
 - pkg:cargo/rust-anything@5.1.1
 - pkg:cargo/rust-anything@5.2.0
+- pkg:cargo/rust-anything@5.3.0
+- pkg:cargo/rust-anything@5.3.1
