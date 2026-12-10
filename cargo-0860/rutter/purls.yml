@@ -2,4 +2,6 @@
 - pkg:cargo/rutter@0.11.0
 - pkg:cargo/rutter@0.12.0
 - pkg:cargo/rutter@0.13.0
+- pkg:cargo/rutter@0.14.0
+- pkg:cargo/rutter@0.15.1
 - pkg:cargo/rutter@0.9.0
