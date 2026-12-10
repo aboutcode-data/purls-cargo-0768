@@ -28,6 +28,7 @@
 - pkg:cargo/aic-sdk@0.25.1
 - pkg:cargo/aic-sdk@0.25.2
 - pkg:cargo/aic-sdk@0.26.0
+- pkg:cargo/aic-sdk@0.27.0
 - pkg:cargo/aic-sdk@0.6.3
 - pkg:cargo/aic-sdk@0.8.0
 - pkg:cargo/aic-sdk@0.8.1
