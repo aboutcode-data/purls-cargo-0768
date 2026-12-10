@@ -14,3 +14,4 @@
 - pkg:cargo/opengrid-pivot@0.24.0
 - pkg:cargo/opengrid-pivot@0.24.1
 - pkg:cargo/opengrid-pivot@0.25.0
+- pkg:cargo/opengrid-pivot@1.0.0-rc.1
