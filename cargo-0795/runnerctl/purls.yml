@@ -9,3 +9,5 @@
 - pkg:cargo/runnerctl@0.4.3
 - pkg:cargo/runnerctl@0.4.4
 - pkg:cargo/runnerctl@0.4.5
+- pkg:cargo/runnerctl@0.4.6
+- pkg:cargo/runnerctl@0.4.7
