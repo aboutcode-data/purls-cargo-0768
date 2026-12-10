@@ -7,3 +7,4 @@
 - pkg:cargo/ruprizzle-macros@1.0.0-rc.1
 - pkg:cargo/ruprizzle-macros@1.5.1
 - pkg:cargo/ruprizzle-macros@1.6.0
+- pkg:cargo/ruprizzle-macros@1.8.0
