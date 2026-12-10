@@ -36,3 +36,4 @@
 - pkg:cargo/rolldown_plugin_vite_resolve@1.3.0
 - pkg:cargo/rolldown_plugin_vite_resolve@1.3.1
 - pkg:cargo/rolldown_plugin_vite_resolve@1.3.2
+- pkg:cargo/rolldown_plugin_vite_resolve@1.5.0
