@@ -90,3 +90,4 @@
 - pkg:cargo/openssl-src@400.0.1%2B4.0.2
 - pkg:cargo/openssl-src@400.0.2%2B4.0.3
 - pkg:cargo/openssl-src@400.0.3%2B4.0.4
+- pkg:cargo/openssl-src@400.1.0%2B4.1.0
