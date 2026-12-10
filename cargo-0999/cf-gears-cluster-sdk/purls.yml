@@ -17,6 +17,7 @@
 - pkg:cargo/cf-gears-cluster-sdk@0.2.8
 - pkg:cargo/cf-gears-cluster-sdk@0.3.0
 - pkg:cargo/cf-gears-cluster-sdk@0.3.1
+- pkg:cargo/cf-gears-cluster-sdk@0.3.10
 - pkg:cargo/cf-gears-cluster-sdk@0.3.2
 - pkg:cargo/cf-gears-cluster-sdk@0.3.3
 - pkg:cargo/cf-gears-cluster-sdk@0.3.4

@@ -1,4 +1,5 @@
 - pkg:cargo/cf-gears-toolkit-auth@0.10.0
+- pkg:cargo/cf-gears-toolkit-auth@0.10.1
 - pkg:cargo/cf-gears-toolkit-auth@0.7.0
 - pkg:cargo/cf-gears-toolkit-auth@0.7.1
 - pkg:cargo/cf-gears-toolkit-auth@0.7.10
