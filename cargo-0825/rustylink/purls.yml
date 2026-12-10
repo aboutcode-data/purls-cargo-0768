@@ -13,3 +13,4 @@
 - pkg:cargo/rustylink@3.0.7
 - pkg:cargo/rustylink@3.1.0
 - pkg:cargo/rustylink@3.1.1
+- pkg:cargo/rustylink@3.1.4
