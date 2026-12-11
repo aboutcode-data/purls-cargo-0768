@@ -4,3 +4,9 @@
 - pkg:cargo/rupm@1.0.0
 - pkg:cargo/rupm@1.2.0
 - pkg:cargo/rupm@1.3.0
+- pkg:cargo/rupm@2.0.0
+- pkg:cargo/rupm@2.1.1
+- pkg:cargo/rupm@2.2.0
+- pkg:cargo/rupm@2.3.0
+- pkg:cargo/rupm@2.5.0
+- pkg:cargo/rupm@2.7.0
