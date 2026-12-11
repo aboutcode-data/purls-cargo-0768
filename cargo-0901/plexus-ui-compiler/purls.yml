@@ -19,3 +19,4 @@
 - pkg:cargo/plexus-ui-compiler@0.4.5
 - pkg:cargo/plexus-ui-compiler@0.4.6
 - pkg:cargo/plexus-ui-compiler@0.4.7
+- pkg:cargo/plexus-ui-compiler@0.4.8
