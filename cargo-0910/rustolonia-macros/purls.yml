@@ -1,1 +1,2 @@
 - pkg:cargo/rustolonia-macros@12.2.3
+- pkg:cargo/rustolonia-macros@12.2.4
