@@ -24,6 +24,8 @@
 - pkg:cargo/qubit-io@0.19.4
 - pkg:cargo/qubit-io@0.19.5
 - pkg:cargo/qubit-io@0.19.6
+- pkg:cargo/qubit-io@0.19.7
+- pkg:cargo/qubit-io@0.19.8
 - pkg:cargo/qubit-io@0.2.0
 - pkg:cargo/qubit-io@0.3.0
 - pkg:cargo/qubit-io@0.4.0

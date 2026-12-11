@@ -17,6 +17,7 @@
 - pkg:cargo/qubit-codec@0.17.4
 - pkg:cargo/qubit-codec@0.17.5
 - pkg:cargo/qubit-codec@0.17.6
+- pkg:cargo/qubit-codec@0.17.7
 - pkg:cargo/qubit-codec@0.2.0
 - pkg:cargo/qubit-codec@0.3.0
 - pkg:cargo/qubit-codec@0.3.1
