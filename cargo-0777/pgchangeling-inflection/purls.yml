@@ -1,1 +1,2 @@
 - pkg:cargo/pgchangeling-inflection@0.2.0
+- pkg:cargo/pgchangeling-inflection@0.2.1
