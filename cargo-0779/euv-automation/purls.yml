@@ -77,3 +77,6 @@
 - pkg:cargo/euv-automation@0.67.0
 - pkg:cargo/euv-automation@0.68.0
 - pkg:cargo/euv-automation@0.69.0
+- pkg:cargo/euv-automation@0.70.0
+- pkg:cargo/euv-automation@0.71.0
+- pkg:cargo/euv-automation@0.72.0
