@@ -36,8 +36,10 @@
 - pkg:cargo/minotari_node@6.2.0-pre.0
 - pkg:cargo/minotari_node@6.2.0-pre.1
 - pkg:cargo/minotari_node@6.2.0-pre.2
+- pkg:cargo/minotari_node@6.3.0
 - pkg:cargo/minotari_node@6.3.0-pre.1
 - pkg:cargo/minotari_node@6.3.0-pre.2
 - pkg:cargo/minotari_node@6.3.0-pre.3
 - pkg:cargo/minotari_node@6.3.0-pre.4
 - pkg:cargo/minotari_node@6.3.0-pre.5
+- pkg:cargo/minotari_node@6.3.0-pre.8
