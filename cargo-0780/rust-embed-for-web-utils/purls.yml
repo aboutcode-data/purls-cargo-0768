@@ -12,6 +12,7 @@
 - pkg:cargo/rust-embed-for-web-utils@11.4.0
 - pkg:cargo/rust-embed-for-web-utils@11.4.1
 - pkg:cargo/rust-embed-for-web-utils@11.5.0
+- pkg:cargo/rust-embed-for-web-utils@11.5.1
 - pkg:cargo/rust-embed-for-web-utils@8.0.0
 - pkg:cargo/rust-embed-for-web-utils@9.0.0
 - pkg:cargo/rust-embed-for-web-utils@9.1.0
