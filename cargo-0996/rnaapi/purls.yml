@@ -38,3 +38,6 @@
 - pkg:cargo/rnaapi@2.0.8
 - pkg:cargo/rnaapi@2.0.9
 - pkg:cargo/rnaapi@2.1.1
+- pkg:cargo/rnaapi@2.2.10
+- pkg:cargo/rnaapi@2.2.4
+- pkg:cargo/rnaapi@2.2.9
