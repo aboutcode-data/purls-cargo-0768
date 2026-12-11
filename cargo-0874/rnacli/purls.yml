@@ -1,1 +1,4 @@
 - pkg:cargo/rnacli@2.1.1
+- pkg:cargo/rnacli@2.2.10
+- pkg:cargo/rnacli@2.2.4
+- pkg:cargo/rnacli@2.2.9
