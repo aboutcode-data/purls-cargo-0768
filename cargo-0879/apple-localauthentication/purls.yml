@@ -11,3 +11,4 @@
 - pkg:cargo/apple-localauthentication@0.5.0
 - pkg:cargo/apple-localauthentication@0.5.1
 - pkg:cargo/apple-localauthentication@0.5.2
+- pkg:cargo/apple-localauthentication@0.6.0
