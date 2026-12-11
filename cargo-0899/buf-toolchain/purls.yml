@@ -42,3 +42,4 @@
 - pkg:cargo/buf-toolchain@1.75.0
 - pkg:cargo/buf-toolchain@1.75.0-dev.39897258495
 - pkg:cargo/buf-toolchain@1.75.0-rc.1
+- pkg:cargo/buf-toolchain@1.76.0-rc.1
