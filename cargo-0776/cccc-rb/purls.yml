@@ -1,6 +1,7 @@
 - pkg:cargo/cccc-rb@1.10.0
 - pkg:cargo/cccc-rb@1.10.1
 - pkg:cargo/cccc-rb@1.10.2
+- pkg:cargo/cccc-rb@1.10.3
 - pkg:cargo/cccc-rb@1.7.0
 - pkg:cargo/cccc-rb@1.7.1
 - pkg:cargo/cccc-rb@1.8.0
