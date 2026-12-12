@@ -32,7 +32,15 @@
 - pkg:cargo/rlobkit-dialogs@0.8.20
 - pkg:cargo/rlobkit-dialogs@0.8.21
 - pkg:cargo/rlobkit-dialogs@0.8.22
+- pkg:cargo/rlobkit-dialogs@0.8.23
+- pkg:cargo/rlobkit-dialogs@0.8.24
+- pkg:cargo/rlobkit-dialogs@0.8.25
+- pkg:cargo/rlobkit-dialogs@0.8.26
+- pkg:cargo/rlobkit-dialogs@0.8.27
+- pkg:cargo/rlobkit-dialogs@0.8.28
 - pkg:cargo/rlobkit-dialogs@0.8.3
+- pkg:cargo/rlobkit-dialogs@0.8.30
+- pkg:cargo/rlobkit-dialogs@0.8.31
 - pkg:cargo/rlobkit-dialogs@0.8.4
 - pkg:cargo/rlobkit-dialogs@0.8.5
 - pkg:cargo/rlobkit-dialogs@0.8.6
