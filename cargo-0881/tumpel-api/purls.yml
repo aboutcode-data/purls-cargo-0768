@@ -52,6 +52,12 @@
 - pkg:cargo/tumpel-api@1.0.0-rc.113
 - pkg:cargo/tumpel-api@1.0.0-rc.114
 - pkg:cargo/tumpel-api@1.0.0-rc.115
+- pkg:cargo/tumpel-api@1.0.0-rc.117
+- pkg:cargo/tumpel-api@1.0.0-rc.118
+- pkg:cargo/tumpel-api@1.0.0-rc.119
+- pkg:cargo/tumpel-api@1.0.0-rc.120
+- pkg:cargo/tumpel-api@1.0.0-rc.121
+- pkg:cargo/tumpel-api@1.0.0-rc.122
 - pkg:cargo/tumpel-api@1.0.0-rc.38
 - pkg:cargo/tumpel-api@1.0.0-rc.39
 - pkg:cargo/tumpel-api@1.0.0-rc.40
