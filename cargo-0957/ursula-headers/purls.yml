@@ -2,6 +2,7 @@
 - pkg:cargo/ursula-headers@0.10.1
 - pkg:cargo/ursula-headers@0.11.0
 - pkg:cargo/ursula-headers@0.11.1
+- pkg:cargo/ursula-headers@0.11.10
 - pkg:cargo/ursula-headers@0.11.2
 - pkg:cargo/ursula-headers@0.11.3
 - pkg:cargo/ursula-headers@0.11.4
@@ -9,6 +10,9 @@
 - pkg:cargo/ursula-headers@0.11.6
 - pkg:cargo/ursula-headers@0.11.7
 - pkg:cargo/ursula-headers@0.11.8
+- pkg:cargo/ursula-headers@0.11.9
+- pkg:cargo/ursula-headers@0.12.0
+- pkg:cargo/ursula-headers@0.12.1
 - pkg:cargo/ursula-headers@0.8.0
 - pkg:cargo/ursula-headers@0.8.1
 - pkg:cargo/ursula-headers@0.8.2
