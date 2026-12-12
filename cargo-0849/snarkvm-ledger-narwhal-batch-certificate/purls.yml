@@ -58,3 +58,4 @@
 - pkg:cargo/snarkvm-ledger-narwhal-batch-certificate@4.9.0
 - pkg:cargo/snarkvm-ledger-narwhal-batch-certificate@4.9.1
 - pkg:cargo/snarkvm-ledger-narwhal-batch-certificate@5.0.0
+- pkg:cargo/snarkvm-ledger-narwhal-batch-certificate@5.1.0

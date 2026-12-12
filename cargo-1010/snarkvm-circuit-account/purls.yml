@@ -102,3 +102,4 @@
 - pkg:cargo/snarkvm-circuit-account@4.9.0
 - pkg:cargo/snarkvm-circuit-account@4.9.1
 - pkg:cargo/snarkvm-circuit-account@5.0.0
+- pkg:cargo/snarkvm-circuit-account@5.1.0

@@ -65,3 +65,4 @@
 - pkg:cargo/snarkvm-ledger-test-helpers@4.9.0
 - pkg:cargo/snarkvm-ledger-test-helpers@4.9.1
 - pkg:cargo/snarkvm-ledger-test-helpers@5.0.0
+- pkg:cargo/snarkvm-ledger-test-helpers@5.1.0
