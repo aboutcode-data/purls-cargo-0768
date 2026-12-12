@@ -9,3 +9,4 @@
 - pkg:cargo/pickled@2.0.0-alpha7
 - pkg:cargo/pickled@2.0.0-alpha8
 - pkg:cargo/pickled@2.0.0-alpha9
+- pkg:cargo/pickled@2.0.0-beta.1
