@@ -11,3 +11,6 @@
 - pkg:cargo/aft-secret-rules@0.69.0
 - pkg:cargo/aft-secret-rules@0.70.0
 - pkg:cargo/aft-secret-rules@0.71.0
+- pkg:cargo/aft-secret-rules@0.72.0
+- pkg:cargo/aft-secret-rules@0.72.1
+- pkg:cargo/aft-secret-rules@0.73.0
