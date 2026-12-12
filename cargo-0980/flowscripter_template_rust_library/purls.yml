@@ -46,6 +46,7 @@
 - pkg:cargo/flowscripter_template_rust_library@1.1.45
 - pkg:cargo/flowscripter_template_rust_library@1.1.46
 - pkg:cargo/flowscripter_template_rust_library@1.1.47
+- pkg:cargo/flowscripter_template_rust_library@1.1.48
 - pkg:cargo/flowscripter_template_rust_library@1.1.5
 - pkg:cargo/flowscripter_template_rust_library@1.1.6
 - pkg:cargo/flowscripter_template_rust_library@1.1.7
