@@ -162,7 +162,11 @@
 - pkg:cargo/vrchatapi@1.23.1-nightly.26
 - pkg:cargo/vrchatapi@1.23.1-nightly.27
 - pkg:cargo/vrchatapi@1.23.1-nightly.28
+- pkg:cargo/vrchatapi@1.23.1-nightly.29
 - pkg:cargo/vrchatapi@1.23.1-nightly.3
+- pkg:cargo/vrchatapi@1.23.1-nightly.30
+- pkg:cargo/vrchatapi@1.23.1-nightly.31
+- pkg:cargo/vrchatapi@1.23.1-nightly.32
 - pkg:cargo/vrchatapi@1.23.1-nightly.4
 - pkg:cargo/vrchatapi@1.23.1-nightly.5
 - pkg:cargo/vrchatapi@1.23.1-nightly.6
