@@ -115,4 +115,5 @@
 - pkg:cargo/rpi-cli@1.0.0
 - pkg:cargo/rpi-cli@1.0.1
 - pkg:cargo/rpi-cli@1.1.0
+- pkg:cargo/rpi-cli@1.1.1
 - pkg:cargo/rpi-cli@2.0.0

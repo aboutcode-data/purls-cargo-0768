@@ -112,4 +112,5 @@
 - pkg:cargo/rpi-plugin-sdk@1.0.0
 - pkg:cargo/rpi-plugin-sdk@1.0.1
 - pkg:cargo/rpi-plugin-sdk@1.1.0
+- pkg:cargo/rpi-plugin-sdk@1.1.1
 - pkg:cargo/rpi-plugin-sdk@2.0.0
