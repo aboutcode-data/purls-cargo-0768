@@ -51,6 +51,7 @@
 - pkg:cargo/binance@0.21.1
 - pkg:cargo/binance@0.21.2
 - pkg:cargo/binance@0.21.3
+- pkg:cargo/binance@0.21.4
 - pkg:cargo/binance@0.3.0
 - pkg:cargo/binance@0.3.1
 - pkg:cargo/binance@0.3.2
