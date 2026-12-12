@@ -33,6 +33,9 @@
 - pkg:cargo/ogeom-heal@0.23.5
 - pkg:cargo/ogeom-heal@0.23.6
 - pkg:cargo/ogeom-heal@0.24.0
+- pkg:cargo/ogeom-heal@0.24.1
+- pkg:cargo/ogeom-heal@0.24.2
+- pkg:cargo/ogeom-heal@0.24.3
 - pkg:cargo/ogeom-heal@0.3.0
 - pkg:cargo/ogeom-heal@0.3.1
 - pkg:cargo/ogeom-heal@0.3.2
