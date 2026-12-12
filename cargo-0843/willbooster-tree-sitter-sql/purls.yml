@@ -16,3 +16,4 @@
 - pkg:cargo/willbooster-tree-sitter-sql@8.0.0
 - pkg:cargo/willbooster-tree-sitter-sql@8.0.1
 - pkg:cargo/willbooster-tree-sitter-sql@8.0.2
+- pkg:cargo/willbooster-tree-sitter-sql@8.0.3
