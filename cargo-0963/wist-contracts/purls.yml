@@ -29,6 +29,8 @@
 - pkg:cargo/wist-contracts@0.17.2
 - pkg:cargo/wist-contracts@0.17.3
 - pkg:cargo/wist-contracts@0.17.4
+- pkg:cargo/wist-contracts@0.17.5
+- pkg:cargo/wist-contracts@0.17.6
 - pkg:cargo/wist-contracts@0.2.0
 - pkg:cargo/wist-contracts@0.3.0
 - pkg:cargo/wist-contracts@0.4.0
