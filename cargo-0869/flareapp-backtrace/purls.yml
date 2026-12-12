@@ -7,3 +7,5 @@
 - pkg:cargo/flareapp-backtrace@0.3.4
 - pkg:cargo/flareapp-backtrace@0.3.5
 - pkg:cargo/flareapp-backtrace@0.3.6
+- pkg:cargo/flareapp-backtrace@0.3.7
+- pkg:cargo/flareapp-backtrace@0.3.8
