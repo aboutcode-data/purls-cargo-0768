@@ -11,4 +11,7 @@
 - pkg:cargo/flight-spatial@0.6.0-next.10005.12a0913
 - pkg:cargo/flight-spatial@0.6.1-next.2.9de3cab
 - pkg:cargo/flight-spatial@0.6.1-next.47.49c510e
+- pkg:cargo/flight-spatial@0.7.0
 - pkg:cargo/flight-spatial@0.7.0-next.5213.ead804b
+- pkg:cargo/flight-spatial@0.7.1-next.12907.156f4dc
+- pkg:cargo/flight-spatial@0.8.0-next.12914.063a6e0
