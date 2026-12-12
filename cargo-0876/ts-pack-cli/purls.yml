@@ -156,3 +156,4 @@
 - pkg:cargo/ts-pack-cli@1.9.1
 - pkg:cargo/ts-pack-cli@2.0.0
 - pkg:cargo/ts-pack-cli@2.1.0
+- pkg:cargo/ts-pack-cli@2.1.1
