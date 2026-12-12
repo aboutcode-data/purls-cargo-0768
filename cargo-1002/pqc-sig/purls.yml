@@ -12,3 +12,4 @@
 - pkg:cargo/pqc-sig@0.5.2
 - pkg:cargo/pqc-sig@0.5.3
 - pkg:cargo/pqc-sig@0.5.3-rc.1
+- pkg:cargo/pqc-sig@0.6.0
