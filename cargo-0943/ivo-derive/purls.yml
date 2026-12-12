@@ -13,3 +13,4 @@
 - pkg:cargo/ivo-derive@0.7.1
 - pkg:cargo/ivo-derive@0.7.2
 - pkg:cargo/ivo-derive@0.8.0
+- pkg:cargo/ivo-derive@0.8.1
