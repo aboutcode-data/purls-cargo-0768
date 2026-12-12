@@ -7,3 +7,4 @@
 - pkg:cargo/rigorix-gate-wasm@1.16.1
 - pkg:cargo/rigorix-gate-wasm@1.17.0
 - pkg:cargo/rigorix-gate-wasm@1.18.0
+- pkg:cargo/rigorix-gate-wasm@1.19.0
