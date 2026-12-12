@@ -1,1 +1,2 @@
 - pkg:cargo/flm-cpu-kernels@0.2.0
+- pkg:cargo/flm-cpu-kernels@0.2.2

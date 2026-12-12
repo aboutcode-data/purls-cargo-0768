@@ -30,3 +30,4 @@
 - pkg:cargo/flatgeobuf@6.1.0
 - pkg:cargo/flatgeobuf@7.0.0
 - pkg:cargo/flatgeobuf@7.1.0
+- pkg:cargo/flatgeobuf@7.1.1
