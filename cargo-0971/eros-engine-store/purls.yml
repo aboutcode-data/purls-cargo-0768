@@ -83,6 +83,7 @@
 - pkg:cargo/eros-engine-store@2.11.0
 - pkg:cargo/eros-engine-store@2.11.1
 - pkg:cargo/eros-engine-store@2.11.2
+- pkg:cargo/eros-engine-store@2.11.3
 - pkg:cargo/eros-engine-store@2.2.0
 - pkg:cargo/eros-engine-store@2.2.1
 - pkg:cargo/eros-engine-store@2.2.2
@@ -115,3 +116,5 @@
 - pkg:cargo/eros-engine-store@2.9.3
 - pkg:cargo/eros-engine-store@2.9.4
 - pkg:cargo/eros-engine-store@2.9.5
+- pkg:cargo/eros-engine-store@3.0.0
+- pkg:cargo/eros-engine-store@3.0.1
