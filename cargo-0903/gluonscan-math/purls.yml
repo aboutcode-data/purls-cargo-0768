@@ -42,4 +42,5 @@
 - pkg:cargo/gluonscan-math@0.3.1-beta.2
 - pkg:cargo/gluonscan-math@0.3.2
 - pkg:cargo/gluonscan-math@0.3.2-beta.1
+- pkg:cargo/gluonscan-math@0.3.3
 - pkg:cargo/gluonscan-math@0.3.3-beta.1
