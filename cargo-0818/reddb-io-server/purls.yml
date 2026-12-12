@@ -227,6 +227,8 @@
 - pkg:cargo/reddb-io-server@1.51.3
 - pkg:cargo/reddb-io-server@1.51.4
 - pkg:cargo/reddb-io-server@1.51.5
+- pkg:cargo/reddb-io-server@1.52.0
+- pkg:cargo/reddb-io-server@1.53.2
 - pkg:cargo/reddb-io-server@1.6.0
 - pkg:cargo/reddb-io-server@1.7.0
 - pkg:cargo/reddb-io-server@1.8.0
