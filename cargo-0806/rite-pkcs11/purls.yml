@@ -1,4 +1,5 @@
 - pkg:cargo/rite-pkcs11@0.10.0
+- pkg:cargo/rite-pkcs11@0.11.0
 - pkg:cargo/rite-pkcs11@0.6.0
 - pkg:cargo/rite-pkcs11@0.7.0
 - pkg:cargo/rite-pkcs11@0.7.1
