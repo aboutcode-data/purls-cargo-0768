@@ -1,6 +1,7 @@
 - pkg:cargo/donk-tui@26.12.10
 - pkg:cargo/donk-tui@26.12.11
 - pkg:cargo/donk-tui@26.12.12
+- pkg:cargo/donk-tui@26.12.13
 - pkg:cargo/donk-tui@26.12.2
 - pkg:cargo/donk-tui@26.12.3
 - pkg:cargo/donk-tui@26.12.4
