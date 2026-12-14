@@ -9,6 +9,7 @@
 - pkg:cargo/hyperfile-cleaner@0.14.1
 - pkg:cargo/hyperfile-cleaner@0.15.0
 - pkg:cargo/hyperfile-cleaner@0.16.0
+- pkg:cargo/hyperfile-cleaner@0.16.2
 - pkg:cargo/hyperfile-cleaner@0.2.0
 - pkg:cargo/hyperfile-cleaner@0.3.0
 - pkg:cargo/hyperfile-cleaner@0.5.0
