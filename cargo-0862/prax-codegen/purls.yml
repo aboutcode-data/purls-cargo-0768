@@ -14,6 +14,7 @@
 - pkg:cargo/prax-codegen@0.13.2
 - pkg:cargo/prax-codegen@0.13.3
 - pkg:cargo/prax-codegen@0.14.0
+- pkg:cargo/prax-codegen@0.15.0
 - pkg:cargo/prax-codegen@0.2.0
 - pkg:cargo/prax-codegen@0.3.0
 - pkg:cargo/prax-codegen@0.3.1
