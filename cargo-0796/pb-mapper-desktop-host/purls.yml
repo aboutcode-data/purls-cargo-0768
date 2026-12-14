@@ -3,3 +3,4 @@
 - pkg:cargo/pb-mapper-desktop-host@0.18.1
 - pkg:cargo/pb-mapper-desktop-host@0.18.2
 - pkg:cargo/pb-mapper-desktop-host@0.19.0
+- pkg:cargo/pb-mapper-desktop-host@0.20.0
