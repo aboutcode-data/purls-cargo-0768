@@ -3,3 +3,5 @@
 - pkg:cargo/hydrolysis@0.2.1
 - pkg:cargo/hydrolysis@0.3.0
 - pkg:cargo/hydrolysis@0.3.1
+- pkg:cargo/hydrolysis@0.6.0
+- pkg:cargo/hydrolysis@0.7.0
