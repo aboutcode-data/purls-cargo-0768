@@ -5,3 +5,5 @@
 - pkg:cargo/binforge@0.1.0-alpha.6
 - pkg:cargo/binforge@0.1.0-alpha.7
 - pkg:cargo/binforge@0.1.0-alpha.8
+- pkg:cargo/binforge@1.0.0
+- pkg:cargo/binforge@1.0.1
