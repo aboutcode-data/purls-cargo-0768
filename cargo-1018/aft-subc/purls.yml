@@ -4,3 +4,5 @@
 - pkg:cargo/aft-subc@0.72.0
 - pkg:cargo/aft-subc@0.72.1
 - pkg:cargo/aft-subc@0.73.0
+- pkg:cargo/aft-subc@0.73.2
+- pkg:cargo/aft-subc@0.73.3
