@@ -8,6 +8,7 @@
 - pkg:cargo/bitsandbytes-macros@0.11.3
 - pkg:cargo/bitsandbytes-macros@0.11.4
 - pkg:cargo/bitsandbytes-macros@0.12.0
+- pkg:cargo/bitsandbytes-macros@0.13.0
 - pkg:cargo/bitsandbytes-macros@0.2.0
 - pkg:cargo/bitsandbytes-macros@0.3.0
 - pkg:cargo/bitsandbytes-macros@0.3.1
