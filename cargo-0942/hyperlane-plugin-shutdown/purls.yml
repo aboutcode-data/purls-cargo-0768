@@ -16,3 +16,4 @@
 - pkg:cargo/hyperlane-plugin-shutdown@23.4.1
 - pkg:cargo/hyperlane-plugin-shutdown@23.5.0
 - pkg:cargo/hyperlane-plugin-shutdown@23.6.0
+- pkg:cargo/hyperlane-plugin-shutdown@23.6.1
