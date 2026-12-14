@@ -9,6 +9,7 @@
 - pkg:cargo/sgl-core@0.16.0
 - pkg:cargo/sgl-core@0.17.0
 - pkg:cargo/sgl-core@0.18.0
+- pkg:cargo/sgl-core@0.19.0
 - pkg:cargo/sgl-core@0.2.0
 - pkg:cargo/sgl-core@0.2.1
 - pkg:cargo/sgl-core@0.3.0
