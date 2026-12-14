@@ -2,3 +2,5 @@
 - pkg:cargo/ursa-server@0.14.0
 - pkg:cargo/ursa-server@0.15.0
 - pkg:cargo/ursa-server@0.15.1
+- pkg:cargo/ursa-server@0.15.2
+- pkg:cargo/ursa-server@0.15.3
