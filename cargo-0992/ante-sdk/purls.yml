@@ -25,3 +25,5 @@
 - pkg:cargo/ante-sdk@0.4.3
 - pkg:cargo/ante-sdk@0.4.4
 - pkg:cargo/ante-sdk@0.4.6
+- pkg:cargo/ante-sdk@0.4.7
+- pkg:cargo/ante-sdk@0.4.8
