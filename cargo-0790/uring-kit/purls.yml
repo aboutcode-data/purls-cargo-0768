@@ -1,5 +1,8 @@
 - pkg:cargo/uring-kit@0.1.0
 - pkg:cargo/uring-kit@0.1.1
+- pkg:cargo/uring-kit@0.1.10
+- pkg:cargo/uring-kit@0.1.11
+- pkg:cargo/uring-kit@0.1.12
 - pkg:cargo/uring-kit@0.1.2
 - pkg:cargo/uring-kit@0.1.3
 - pkg:cargo/uring-kit@0.1.4
@@ -8,3 +11,4 @@
 - pkg:cargo/uring-kit@0.1.7
 - pkg:cargo/uring-kit@0.1.8
 - pkg:cargo/uring-kit@0.1.9
+- pkg:cargo/uring-kit@0.2.0
