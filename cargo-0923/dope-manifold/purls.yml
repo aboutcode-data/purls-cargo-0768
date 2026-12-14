@@ -67,3 +67,4 @@
 - pkg:cargo/dope-manifold@0.77.0
 - pkg:cargo/dope-manifold@0.79.0
 - pkg:cargo/dope-manifold@0.79.1
+- pkg:cargo/dope-manifold@0.80.0
