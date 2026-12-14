@@ -28,3 +28,4 @@
 - pkg:cargo/c5store@0.5.1
 - pkg:cargo/c5store@0.5.2
 - pkg:cargo/c5store@0.6.0
+- pkg:cargo/c5store@0.7.0
