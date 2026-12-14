@@ -1,3 +1,5 @@
 - pkg:cargo/pir-durable@0.3.3
 - pkg:cargo/pir-durable@0.3.4
 - pkg:cargo/pir-durable@0.3.5-rc.1
+- pkg:cargo/pir-durable@0.3.5-rc.2
+- pkg:cargo/pir-durable@0.3.5-rc.3
