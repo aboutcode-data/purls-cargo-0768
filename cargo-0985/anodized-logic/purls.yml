@@ -1,4 +1,5 @@
 - pkg:cargo/anodized-logic@0.1.0
+- pkg:cargo/anodized-logic@0.10.0
 - pkg:cargo/anodized-logic@0.5.0
 - pkg:cargo/anodized-logic@0.5.1
 - pkg:cargo/anodized-logic@0.6.0
