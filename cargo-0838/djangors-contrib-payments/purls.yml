@@ -21,3 +21,6 @@
 - pkg:cargo/djangors-contrib-payments@1.2.0
 - pkg:cargo/djangors-contrib-payments@1.3.0
 - pkg:cargo/djangors-contrib-payments@1.4.0
+- pkg:cargo/djangors-contrib-payments@1.5.0
+- pkg:cargo/djangors-contrib-payments@1.5.1
+- pkg:cargo/djangors-contrib-payments@1.5.2
