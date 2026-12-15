@@ -6,6 +6,7 @@
 - pkg:cargo/sz-orm-advisor@10.13.5
 - pkg:cargo/sz-orm-advisor@10.6.0
 - pkg:cargo/sz-orm-advisor@10.7.0
+- pkg:cargo/sz-orm-advisor@11.0.0
 - pkg:cargo/sz-orm-advisor@4.9.0
 - pkg:cargo/sz-orm-advisor@5.1.0
 - pkg:cargo/sz-orm-advisor@6.0.0

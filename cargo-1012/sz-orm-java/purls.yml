@@ -6,6 +6,7 @@
 - pkg:cargo/sz-orm-java@10.13.5
 - pkg:cargo/sz-orm-java@10.6.0
 - pkg:cargo/sz-orm-java@10.7.0
+- pkg:cargo/sz-orm-java@11.0.0
 - pkg:cargo/sz-orm-java@4.9.0
 - pkg:cargo/sz-orm-java@5.1.0
 - pkg:cargo/sz-orm-java@6.0.0

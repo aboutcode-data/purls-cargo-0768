@@ -6,6 +6,7 @@
 - pkg:cargo/sz-orm-explain@10.13.5
 - pkg:cargo/sz-orm-explain@10.6.0
 - pkg:cargo/sz-orm-explain@10.7.0
+- pkg:cargo/sz-orm-explain@11.0.0
 - pkg:cargo/sz-orm-explain@4.6.0
 - pkg:cargo/sz-orm-explain@4.7.0
 - pkg:cargo/sz-orm-explain@4.9.0

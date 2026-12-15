@@ -12,6 +12,7 @@
 - pkg:cargo/sz-orm-websocket@10.13.5
 - pkg:cargo/sz-orm-websocket@10.6.0
 - pkg:cargo/sz-orm-websocket@10.7.0
+- pkg:cargo/sz-orm-websocket@11.0.0
 - pkg:cargo/sz-orm-websocket@2.0.0
 - pkg:cargo/sz-orm-websocket@2.1.0
 - pkg:cargo/sz-orm-websocket@2.3.0
