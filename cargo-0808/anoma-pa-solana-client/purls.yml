@@ -5,3 +5,4 @@
 - pkg:cargo/anoma-pa-solana-client@0.14.0
 - pkg:cargo/anoma-pa-solana-client@0.15.0
 - pkg:cargo/anoma-pa-solana-client@0.16.0
+- pkg:cargo/anoma-pa-solana-client@0.16.1
