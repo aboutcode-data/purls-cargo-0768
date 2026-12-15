@@ -20,3 +20,5 @@
 - pkg:cargo/vtcode-tui-runtime@0.189.1
 - pkg:cargo/vtcode-tui-runtime@0.189.2
 - pkg:cargo/vtcode-tui-runtime@0.190.0
+- pkg:cargo/vtcode-tui-runtime@0.191.0
+- pkg:cargo/vtcode-tui-runtime@0.191.1
