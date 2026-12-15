@@ -14,6 +14,7 @@
 - pkg:cargo/sz-orm-macros@10.13.5
 - pkg:cargo/sz-orm-macros@10.6.0
 - pkg:cargo/sz-orm-macros@10.7.0
+- pkg:cargo/sz-orm-macros@11.0.0
 - pkg:cargo/sz-orm-macros@2.0.0
 - pkg:cargo/sz-orm-macros@2.1.0
 - pkg:cargo/sz-orm-macros@2.3.0
