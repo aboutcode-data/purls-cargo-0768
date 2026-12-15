@@ -1,0 +1,2 @@
+- pkg:cargo/django_orm_bridge@0.2.1
+- pkg:cargo/django_orm_bridge@0.3.0
