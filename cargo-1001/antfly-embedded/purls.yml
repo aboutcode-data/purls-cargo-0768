@@ -8,6 +8,7 @@
 - pkg:cargo/antfly-embedded@0.3.0-rc.8
 - pkg:cargo/antfly-embedded@0.3.0-rc.9
 - pkg:cargo/antfly-embedded@0.3.1
+- pkg:cargo/antfly-embedded@0.3.10
 - pkg:cargo/antfly-embedded@0.3.2
 - pkg:cargo/antfly-embedded@0.3.4
 - pkg:cargo/antfly-embedded@0.3.5
