@@ -2,3 +2,4 @@
 - pkg:cargo/gob-exec@0.532.0
 - pkg:cargo/gob-exec@0.533.2
 - pkg:cargo/gob-exec@0.533.4
+- pkg:cargo/gob-exec@0.533.6
