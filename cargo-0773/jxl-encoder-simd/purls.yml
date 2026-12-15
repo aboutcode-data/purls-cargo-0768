@@ -7,3 +7,4 @@
 - pkg:cargo/jxl-encoder-simd@0.3.2
 - pkg:cargo/jxl-encoder-simd@0.3.3
 - pkg:cargo/jxl-encoder-simd@0.3.4
+- pkg:cargo/jxl-encoder-simd@0.4.0
