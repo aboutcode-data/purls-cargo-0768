@@ -169,6 +169,8 @@
 - pkg:cargo/hyperlane_resources@24.1.6
 - pkg:cargo/hyperlane_resources@24.1.7
 - pkg:cargo/hyperlane_resources@24.1.8
+- pkg:cargo/hyperlane_resources@24.2.0
+- pkg:cargo/hyperlane_resources@24.3.0
 - pkg:cargo/hyperlane_resources@9.2.10
 - pkg:cargo/hyperlane_resources@9.2.11
 - pkg:cargo/hyperlane_resources@9.2.13
