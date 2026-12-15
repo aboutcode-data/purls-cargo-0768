@@ -22,3 +22,5 @@
 - pkg:cargo/wirm@5.0.1
 - pkg:cargo/wirm@5.1.0
 - pkg:cargo/wirm@5.2.0
+- pkg:cargo/wirm@5.2.1
+- pkg:cargo/wirm@6.0.0
