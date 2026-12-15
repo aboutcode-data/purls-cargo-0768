@@ -30,6 +30,8 @@
 - pkg:cargo/proton-sdk@0.15.0
 - pkg:cargo/proton-sdk@0.15.1
 - pkg:cargo/proton-sdk@0.15.2
+- pkg:cargo/proton-sdk@0.15.3
+- pkg:cargo/proton-sdk@0.15.4
 - pkg:cargo/proton-sdk@0.2.0
 - pkg:cargo/proton-sdk@0.2.1
 - pkg:cargo/proton-sdk@0.2.2
