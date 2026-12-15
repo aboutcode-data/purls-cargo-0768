@@ -3,3 +3,4 @@
 - pkg:cargo/irtt-server@0.5.2
 - pkg:cargo/irtt-server@0.5.3
 - pkg:cargo/irtt-server@0.5.4
+- pkg:cargo/irtt-server@0.6.0
