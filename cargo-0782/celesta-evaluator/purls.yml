@@ -4,3 +4,4 @@
 - pkg:cargo/celesta-evaluator@0.10.0-alpha.3
 - pkg:cargo/celesta-evaluator@0.10.0-alpha.4
 - pkg:cargo/celesta-evaluator@0.11.0
+- pkg:cargo/celesta-evaluator@0.12.0-beta.1
