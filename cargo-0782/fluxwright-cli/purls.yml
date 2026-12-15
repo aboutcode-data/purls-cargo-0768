@@ -2,3 +2,5 @@
 - pkg:cargo/fluxwright-cli@0.15.0
 - pkg:cargo/fluxwright-cli@0.16.0
 - pkg:cargo/fluxwright-cli@0.16.1
+- pkg:cargo/fluxwright-cli@0.16.2
+- pkg:cargo/fluxwright-cli@0.16.3
