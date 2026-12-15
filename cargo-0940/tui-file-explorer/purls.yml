@@ -58,6 +58,7 @@
 - pkg:cargo/tui-file-explorer@0.9.6
 - pkg:cargo/tui-file-explorer@0.9.8
 - pkg:cargo/tui-file-explorer@1.0.2
+- pkg:cargo/tui-file-explorer@1.0.4
 - pkg:cargo/tui-file-explorer@1.0.5
 - pkg:cargo/tui-file-explorer@1.0.6
 - pkg:cargo/tui-file-explorer@1.1.0
@@ -68,6 +69,7 @@
 - pkg:cargo/tui-file-explorer@1.1.4
 - pkg:cargo/tui-file-explorer@1.1.5
 - pkg:cargo/tui-file-explorer@1.1.6
+- pkg:cargo/tui-file-explorer@1.1.7
 - pkg:cargo/tui-file-explorer@1.1.9
 - pkg:cargo/tui-file-explorer@2.0.0
 - pkg:cargo/tui-file-explorer@2.0.2
@@ -80,6 +82,11 @@
 - pkg:cargo/tui-file-explorer@4.0.0
 - pkg:cargo/tui-file-explorer@4.0.1
 - pkg:cargo/tui-file-explorer@4.0.10
+- pkg:cargo/tui-file-explorer@4.0.12
+- pkg:cargo/tui-file-explorer@4.0.13
+- pkg:cargo/tui-file-explorer@4.0.14
+- pkg:cargo/tui-file-explorer@4.0.15
+- pkg:cargo/tui-file-explorer@4.0.16
 - pkg:cargo/tui-file-explorer@4.0.2
 - pkg:cargo/tui-file-explorer@4.0.3
 - pkg:cargo/tui-file-explorer@4.0.5
