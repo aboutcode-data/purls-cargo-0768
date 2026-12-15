@@ -1,1 +1,2 @@
 - pkg:cargo/anydb_valkey_lua@0.1.0
+- pkg:cargo/anydb_valkey_lua@0.1.1
