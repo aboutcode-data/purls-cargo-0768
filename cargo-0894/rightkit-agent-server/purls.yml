@@ -5,7 +5,14 @@
 - pkg:cargo/rightkit-agent-server@0.3.11
 - pkg:cargo/rightkit-agent-server@0.3.12
 - pkg:cargo/rightkit-agent-server@0.3.13
+- pkg:cargo/rightkit-agent-server@0.3.14
+- pkg:cargo/rightkit-agent-server@0.3.15
+- pkg:cargo/rightkit-agent-server@0.3.16
+- pkg:cargo/rightkit-agent-server@0.3.17
+- pkg:cargo/rightkit-agent-server@0.3.18
+- pkg:cargo/rightkit-agent-server@0.3.19
 - pkg:cargo/rightkit-agent-server@0.3.2
+- pkg:cargo/rightkit-agent-server@0.3.20
 - pkg:cargo/rightkit-agent-server@0.3.3
 - pkg:cargo/rightkit-agent-server@0.3.5
 - pkg:cargo/rightkit-agent-server@0.3.6
