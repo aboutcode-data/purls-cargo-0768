@@ -8,4 +8,9 @@
 - pkg:cargo/openehr-cds@0.14.0
 - pkg:cargo/openehr-cds@0.14.1
 - pkg:cargo/openehr-cds@0.14.2
+- pkg:cargo/openehr-cds@0.15.0
+- pkg:cargo/openehr-cds@0.16.0
+- pkg:cargo/openehr-cds@0.17.0
+- pkg:cargo/openehr-cds@0.18.0
+- pkg:cargo/openehr-cds@0.19.0
 - pkg:cargo/openehr-cds@0.9.0
