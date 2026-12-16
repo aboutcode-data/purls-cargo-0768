@@ -87,7 +87,9 @@
 - pkg:cargo/rustylr@1.36.0
 - pkg:cargo/rustylr@1.37.0
 - pkg:cargo/rustylr@1.38.0
+- pkg:cargo/rustylr@1.39.0
 - pkg:cargo/rustylr@1.4.0
+- pkg:cargo/rustylr@1.40.0
 - pkg:cargo/rustylr@1.5.0
 - pkg:cargo/rustylr@1.6.0
 - pkg:cargo/rustylr@1.7.0
