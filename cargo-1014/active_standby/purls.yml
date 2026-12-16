@@ -30,3 +30,4 @@
 - pkg:cargo/active_standby@3.0.0
 - pkg:cargo/active_standby@3.1.0
 - pkg:cargo/active_standby@4.0.0
+- pkg:cargo/active_standby@5.0.0
