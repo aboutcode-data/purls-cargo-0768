@@ -94,3 +94,4 @@
 - pkg:cargo/ruda-tensor@0.21.93
 - pkg:cargo/ruda-tensor@0.21.94
 - pkg:cargo/ruda-tensor@0.21.95
+- pkg:cargo/ruda-tensor@0.21.96

@@ -20,3 +20,4 @@
 - pkg:cargo/ruda-driver-metal@0.2.9
 - pkg:cargo/ruda-driver-metal@0.3.0
 - pkg:cargo/ruda-driver-metal@0.3.1
+- pkg:cargo/ruda-driver-metal@0.3.2

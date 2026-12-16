@@ -11,6 +11,7 @@
 - pkg:cargo/ruviz-web@0.15.0
 - pkg:cargo/ruviz-web@0.15.1
 - pkg:cargo/ruviz-web@0.15.2
+- pkg:cargo/ruviz-web@0.16.0
 - pkg:cargo/ruviz-web@0.2.0
 - pkg:cargo/ruviz-web@0.3.0
 - pkg:cargo/ruviz-web@0.3.1
