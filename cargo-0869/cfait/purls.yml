@@ -54,3 +54,5 @@
 - pkg:cargo/cfait@1.1.9
 - pkg:cargo/cfait@1.2.0
 - pkg:cargo/cfait@1.2.1
+- pkg:cargo/cfait@1.2.2
+- pkg:cargo/cfait@1.2.3
