@@ -2,6 +2,7 @@
 - pkg:cargo/mithril-stm@0.10.5
 - pkg:cargo/mithril-stm@0.12.0
 - pkg:cargo/mithril-stm@0.13.0
+- pkg:cargo/mithril-stm@0.14.4
 - pkg:cargo/mithril-stm@0.2.0
 - pkg:cargo/mithril-stm@0.2.1
 - pkg:cargo/mithril-stm@0.2.10
