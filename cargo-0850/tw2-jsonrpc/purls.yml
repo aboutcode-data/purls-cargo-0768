@@ -5,3 +5,5 @@
 - pkg:cargo/tw2-jsonrpc@1.1.0
 - pkg:cargo/tw2-jsonrpc@1.1.1
 - pkg:cargo/tw2-jsonrpc@1.2.0
+- pkg:cargo/tw2-jsonrpc@2.0.0
+- pkg:cargo/tw2-jsonrpc@3.0.0
