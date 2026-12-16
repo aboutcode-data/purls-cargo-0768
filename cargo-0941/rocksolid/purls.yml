@@ -19,3 +19,4 @@
 - pkg:cargo/rocksolid@3.0.0
 - pkg:cargo/rocksolid@3.1.0
 - pkg:cargo/rocksolid@3.2.0
+- pkg:cargo/rocksolid@3.2.1
