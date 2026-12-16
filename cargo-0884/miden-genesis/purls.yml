@@ -1,3 +1,4 @@
 - pkg:cargo/miden-genesis@0.0.0
 - pkg:cargo/miden-genesis@0.18.3
 - pkg:cargo/miden-genesis@0.18.4
+- pkg:cargo/miden-genesis@0.18.5
