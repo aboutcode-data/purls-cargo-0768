@@ -20,3 +20,4 @@
 - pkg:cargo/hyperlane-plugin-mq@23.6.3
 - pkg:cargo/hyperlane-plugin-mq@23.7.0
 - pkg:cargo/hyperlane-plugin-mq@23.8.0
+- pkg:cargo/hyperlane-plugin-mq@23.9.0

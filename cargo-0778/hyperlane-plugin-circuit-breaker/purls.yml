@@ -15,3 +15,4 @@
 - pkg:cargo/hyperlane-plugin-circuit-breaker@23.6.3
 - pkg:cargo/hyperlane-plugin-circuit-breaker@23.7.0
 - pkg:cargo/hyperlane-plugin-circuit-breaker@23.8.0
+- pkg:cargo/hyperlane-plugin-circuit-breaker@23.9.0
