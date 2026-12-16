@@ -1,1 +1,4 @@
 - pkg:cargo/skipper-macros@1.0.0
+- pkg:cargo/skipper-macros@1.1.0
+- pkg:cargo/skipper-macros@1.2.0
+- pkg:cargo/skipper-macros@1.3.0
