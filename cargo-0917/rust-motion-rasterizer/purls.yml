@@ -1,2 +1,5 @@
 - pkg:cargo/rust-motion-rasterizer@1.0.0
 - pkg:cargo/rust-motion-rasterizer@1.1.0
+- pkg:cargo/rust-motion-rasterizer@1.2.0
+- pkg:cargo/rust-motion-rasterizer@1.2.1
+- pkg:cargo/rust-motion-rasterizer@1.3.0
