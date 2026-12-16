@@ -4,6 +4,8 @@
 - pkg:cargo/rustploy@0.1.100
 - pkg:cargo/rustploy@0.1.101
 - pkg:cargo/rustploy@0.1.102
+- pkg:cargo/rustploy@0.1.103
+- pkg:cargo/rustploy@0.1.104
 - pkg:cargo/rustploy@0.1.11
 - pkg:cargo/rustploy@0.1.12
 - pkg:cargo/rustploy@0.1.13
