@@ -90,4 +90,5 @@
 - pkg:cargo/risc0-zkvm@3.0.6
 - pkg:cargo/risc0-zkvm@3.1.0
 - pkg:cargo/risc0-zkvm@3.1.0-rc.1
+- pkg:cargo/risc0-zkvm@3.2.0
 - pkg:cargo/risc0-zkvm@5.0.0-rc.1
