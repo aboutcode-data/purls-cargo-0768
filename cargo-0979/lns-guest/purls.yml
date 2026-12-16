@@ -13,6 +13,7 @@
 - pkg:cargo/lns-guest@0.131.0
 - pkg:cargo/lns-guest@0.132.0
 - pkg:cargo/lns-guest@0.133.0
+- pkg:cargo/lns-guest@0.134.0
 - pkg:cargo/lns-guest@0.2.0
 - pkg:cargo/lns-guest@0.3.0
 - pkg:cargo/lns-guest@0.4.0

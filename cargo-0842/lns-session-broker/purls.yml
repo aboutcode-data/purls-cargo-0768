@@ -12,6 +12,7 @@
 - pkg:cargo/lns-session-broker@0.131.0
 - pkg:cargo/lns-session-broker@0.132.0
 - pkg:cargo/lns-session-broker@0.133.0
+- pkg:cargo/lns-session-broker@0.134.0
 - pkg:cargo/lns-session-broker@0.2.0
 - pkg:cargo/lns-session-broker@0.3.0
 - pkg:cargo/lns-session-broker@0.4.0
