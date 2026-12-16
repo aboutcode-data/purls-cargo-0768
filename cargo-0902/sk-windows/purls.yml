@@ -1,3 +1,4 @@
 - pkg:cargo/sk-windows@0.10.0
 - pkg:cargo/sk-windows@0.11.0
 - pkg:cargo/sk-windows@0.12.0
+- pkg:cargo/sk-windows@0.13.0
