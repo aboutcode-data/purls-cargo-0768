@@ -25,6 +25,7 @@
 - pkg:cargo/openssh-mux-client@0.16.0
 - pkg:cargo/openssh-mux-client@0.17.0
 - pkg:cargo/openssh-mux-client@0.17.1
+- pkg:cargo/openssh-mux-client@0.17.10
 - pkg:cargo/openssh-mux-client@0.17.2
 - pkg:cargo/openssh-mux-client@0.17.3
 - pkg:cargo/openssh-mux-client@0.17.4
