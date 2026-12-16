@@ -5,3 +5,4 @@
 - pkg:cargo/miden-usdcx@0.17.1
 - pkg:cargo/miden-usdcx@0.18.0
 - pkg:cargo/miden-usdcx@0.19.0
+- pkg:cargo/miden-usdcx@1.0.0-rc.1
