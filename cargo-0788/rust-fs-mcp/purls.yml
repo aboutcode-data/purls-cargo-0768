@@ -25,6 +25,9 @@
 - pkg:cargo/rust-fs-mcp@0.4.10
 - pkg:cargo/rust-fs-mcp@0.4.11
 - pkg:cargo/rust-fs-mcp@0.4.12
+- pkg:cargo/rust-fs-mcp@0.4.14
+- pkg:cargo/rust-fs-mcp@0.4.15
+- pkg:cargo/rust-fs-mcp@0.4.16
 - pkg:cargo/rust-fs-mcp@0.4.2
 - pkg:cargo/rust-fs-mcp@0.4.4
 - pkg:cargo/rust-fs-mcp@0.4.6
