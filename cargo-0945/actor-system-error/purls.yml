@@ -72,3 +72,4 @@
 - pkg:cargo/actor-system-error@1.9.2
 - pkg:cargo/actor-system-error@2.0.0
 - pkg:cargo/actor-system-error@2.0.0-pre.1
+- pkg:cargo/actor-system-error@2.2.1
