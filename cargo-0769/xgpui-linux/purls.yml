@@ -12,3 +12,6 @@
 - pkg:cargo/xgpui-linux@4.0.0
 - pkg:cargo/xgpui-linux@4.1.0
 - pkg:cargo/xgpui-linux@5.0.0
+- pkg:cargo/xgpui-linux@6.0.0
+- pkg:cargo/xgpui-linux@7.0.0
+- pkg:cargo/xgpui-linux@8.0.0
