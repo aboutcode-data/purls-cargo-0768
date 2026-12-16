@@ -12,3 +12,5 @@
 - pkg:cargo/rustbridge-transport@1.0.0
 - pkg:cargo/rustbridge-transport@1.0.1
 - pkg:cargo/rustbridge-transport@2.0.0
+- pkg:cargo/rustbridge-transport@3.0.0
+- pkg:cargo/rustbridge-transport@3.1.0
