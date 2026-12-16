@@ -15,6 +15,7 @@
 - pkg:cargo/rootly@0.2.3
 - pkg:cargo/rootly@0.2.4
 - pkg:cargo/rootly@0.20.0
+- pkg:cargo/rootly@0.21.0
 - pkg:cargo/rootly@0.3.0
 - pkg:cargo/rootly@0.3.1
 - pkg:cargo/rootly@0.4.0
