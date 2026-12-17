@@ -2,6 +2,7 @@
 - pkg:cargo/hyperlane-plugin-idempotency@22.14.1
 - pkg:cargo/hyperlane-plugin-idempotency@23.0.0
 - pkg:cargo/hyperlane-plugin-idempotency@23.1.0
+- pkg:cargo/hyperlane-plugin-idempotency@23.10.0
 - pkg:cargo/hyperlane-plugin-idempotency@23.2.0
 - pkg:cargo/hyperlane-plugin-idempotency@23.3.0
 - pkg:cargo/hyperlane-plugin-idempotency@23.3.1
@@ -16,3 +17,4 @@
 - pkg:cargo/hyperlane-plugin-idempotency@23.7.0
 - pkg:cargo/hyperlane-plugin-idempotency@23.8.0
 - pkg:cargo/hyperlane-plugin-idempotency@23.9.0
+- pkg:cargo/hyperlane-plugin-idempotency@24.0.0
