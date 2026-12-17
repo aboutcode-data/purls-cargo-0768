@@ -3,6 +3,8 @@
 - pkg:cargo/midnight-transient-crypto@2.1.0
 - pkg:cargo/midnight-transient-crypto@2.1.1
 - pkg:cargo/midnight-transient-crypto@2.2.0
+- pkg:cargo/midnight-transient-crypto@2.2.1
 - pkg:cargo/midnight-transient-crypto@3.0.0
 - pkg:cargo/midnight-transient-crypto@3.0.1
 - pkg:cargo/midnight-transient-crypto@3.1.0
+- pkg:cargo/midnight-transient-crypto@3.1.1
