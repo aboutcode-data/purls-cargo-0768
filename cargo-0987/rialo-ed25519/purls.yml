@@ -1,3 +1,4 @@
 - pkg:cargo/rialo-ed25519@0.24.0
 - pkg:cargo/rialo-ed25519@0.26.0
 - pkg:cargo/rialo-ed25519@0.27.0
+- pkg:cargo/rialo-ed25519@0.28.0

@@ -19,3 +19,4 @@
 - pkg:cargo/rialo-venus-build-helper@0.24.0
 - pkg:cargo/rialo-venus-build-helper@0.26.0
 - pkg:cargo/rialo-venus-build-helper@0.27.0
+- pkg:cargo/rialo-venus-build-helper@0.28.0
