@@ -80,6 +80,7 @@
 - pkg:cargo/pixellint-mcp@0.59.20
 - pkg:cargo/pixellint-mcp@0.59.3
 - pkg:cargo/pixellint-mcp@0.6.0
+- pkg:cargo/pixellint-mcp@0.60.0
 - pkg:cargo/pixellint-mcp@0.7.0
 - pkg:cargo/pixellint-mcp@0.8.0
 - pkg:cargo/pixellint-mcp@0.9.0
