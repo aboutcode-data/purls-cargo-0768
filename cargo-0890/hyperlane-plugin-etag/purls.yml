@@ -1,3 +1,4 @@
+- pkg:cargo/hyperlane-plugin-etag@23.10.0
 - pkg:cargo/hyperlane-plugin-etag@23.3.0
 - pkg:cargo/hyperlane-plugin-etag@23.3.1
 - pkg:cargo/hyperlane-plugin-etag@23.3.2
@@ -11,3 +12,4 @@
 - pkg:cargo/hyperlane-plugin-etag@23.7.0
 - pkg:cargo/hyperlane-plugin-etag@23.8.0
 - pkg:cargo/hyperlane-plugin-etag@23.9.0
+- pkg:cargo/hyperlane-plugin-etag@24.0.0
