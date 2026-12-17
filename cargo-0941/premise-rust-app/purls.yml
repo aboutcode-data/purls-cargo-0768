@@ -11,6 +11,7 @@
 - pkg:cargo/premise-rust-app@0.2.2
 - pkg:cargo/premise-rust-app@0.2.2-rc.94
 - pkg:cargo/premise-rust-app@0.2.2-rc.98
+- pkg:cargo/premise-rust-app@0.2.3
 - pkg:cargo/premise-rust-app@0.3.0-rc.100
 - pkg:cargo/premise-rust-app@0.3.0-rc.102
 - pkg:cargo/premise-rust-app@0.3.0-rc.122
