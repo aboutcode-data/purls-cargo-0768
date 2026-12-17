@@ -143,3 +143,6 @@
 - pkg:cargo/feldera-adapterlib@0.393.0
 - pkg:cargo/feldera-adapterlib@0.394.0
 - pkg:cargo/feldera-adapterlib@0.395.0
+- pkg:cargo/feldera-adapterlib@0.396.0
+- pkg:cargo/feldera-adapterlib@0.397.0
+- pkg:cargo/feldera-adapterlib@0.398.0
