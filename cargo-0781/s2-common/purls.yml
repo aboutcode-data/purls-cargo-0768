@@ -79,3 +79,5 @@
 - pkg:cargo/s2-common@0.56.0
 - pkg:cargo/s2-common@0.56.1
 - pkg:cargo/s2-common@0.56.2
+- pkg:cargo/s2-common@0.56.3
+- pkg:cargo/s2-common@0.56.4
