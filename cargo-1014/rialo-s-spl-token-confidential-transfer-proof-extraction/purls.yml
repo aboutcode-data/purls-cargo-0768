@@ -26,6 +26,7 @@
 - pkg:cargo/rialo-s-spl-token-confidential-transfer-proof-extraction@0.24.0
 - pkg:cargo/rialo-s-spl-token-confidential-transfer-proof-extraction@0.26.0
 - pkg:cargo/rialo-s-spl-token-confidential-transfer-proof-extraction@0.27.0
+- pkg:cargo/rialo-s-spl-token-confidential-transfer-proof-extraction@0.28.0
 - pkg:cargo/rialo-s-spl-token-confidential-transfer-proof-extraction@0.3.0
 - pkg:cargo/rialo-s-spl-token-confidential-transfer-proof-extraction@0.3.0-alpha.0
 - pkg:cargo/rialo-s-spl-token-confidential-transfer-proof-extraction@0.4.0-alpha.0
