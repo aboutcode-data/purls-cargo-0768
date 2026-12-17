@@ -82,6 +82,7 @@
 - pkg:cargo/hyperlane-cli@22.9.0
 - pkg:cargo/hyperlane-cli@23.0.0
 - pkg:cargo/hyperlane-cli@23.1.0
+- pkg:cargo/hyperlane-cli@23.10.0
 - pkg:cargo/hyperlane-cli@23.2.0
 - pkg:cargo/hyperlane-cli@23.3.0
 - pkg:cargo/hyperlane-cli@23.3.1
@@ -96,3 +97,4 @@
 - pkg:cargo/hyperlane-cli@23.7.0
 - pkg:cargo/hyperlane-cli@23.8.0
 - pkg:cargo/hyperlane-cli@23.9.0
+- pkg:cargo/hyperlane-cli@24.0.0
