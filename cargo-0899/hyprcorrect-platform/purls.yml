@@ -15,3 +15,4 @@
 - pkg:cargo/hyprcorrect-platform@0.5.0
 - pkg:cargo/hyprcorrect-platform@0.6.0
 - pkg:cargo/hyprcorrect-platform@0.7.0
+- pkg:cargo/hyprcorrect-platform@0.7.1
