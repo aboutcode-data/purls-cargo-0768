@@ -42,3 +42,4 @@
 - pkg:cargo/miden-mobile-prover@0.18.2
 - pkg:cargo/miden-mobile-prover@0.19.0
 - pkg:cargo/miden-mobile-prover@0.19.1
+- pkg:cargo/miden-mobile-prover@0.19.2
