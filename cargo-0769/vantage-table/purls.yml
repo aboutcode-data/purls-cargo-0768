@@ -66,3 +66,5 @@
 - pkg:cargo/vantage-table@5.2.1
 - pkg:cargo/vantage-table@6.0.0
 - pkg:cargo/vantage-table@6.0.1
+- pkg:cargo/vantage-table@6.1.0
+- pkg:cargo/vantage-table@6.2.0
