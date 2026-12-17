@@ -40,3 +40,4 @@
 - pkg:cargo/kcl-syntax@0.2.199
 - pkg:cargo/kcl-syntax@0.2.200
 - pkg:cargo/kcl-syntax@0.2.201
+- pkg:cargo/kcl-syntax@0.2.202
