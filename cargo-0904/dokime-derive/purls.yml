@@ -11,6 +11,7 @@
 - pkg:cargo/dokime-derive@0.1.20
 - pkg:cargo/dokime-derive@0.1.21
 - pkg:cargo/dokime-derive@0.1.22
+- pkg:cargo/dokime-derive@0.1.23
 - pkg:cargo/dokime-derive@0.1.6
 - pkg:cargo/dokime-derive@0.1.7
 - pkg:cargo/dokime-derive@0.1.8
