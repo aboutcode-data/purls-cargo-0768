@@ -4,3 +4,4 @@
 - pkg:cargo/js2rust@0.5.2
 - pkg:cargo/js2rust@0.5.3
 - pkg:cargo/js2rust@0.5.4
+- pkg:cargo/js2rust@0.5.5
