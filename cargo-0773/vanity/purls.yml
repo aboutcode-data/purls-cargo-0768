@@ -1,6 +1,7 @@
 - pkg:cargo/vanity@0.1.0
 - pkg:cargo/vanity@0.10.0
 - pkg:cargo/vanity@0.10.1
+- pkg:cargo/vanity@0.11.0
 - pkg:cargo/vanity@0.2.0
 - pkg:cargo/vanity@0.3.0
 - pkg:cargo/vanity@0.3.1
