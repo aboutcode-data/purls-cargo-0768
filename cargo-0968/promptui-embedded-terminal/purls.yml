@@ -1,1 +1,2 @@
 - pkg:cargo/promptui-embedded-terminal@0.2.0
+- pkg:cargo/promptui-embedded-terminal@0.5.0
