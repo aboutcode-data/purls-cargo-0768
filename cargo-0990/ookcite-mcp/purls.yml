@@ -21,3 +21,5 @@
 - pkg:cargo/ookcite-mcp@0.6.3
 - pkg:cargo/ookcite-mcp@0.6.5
 - pkg:cargo/ookcite-mcp@0.7.0
+- pkg:cargo/ookcite-mcp@0.7.2
+- pkg:cargo/ookcite-mcp@0.8.0
