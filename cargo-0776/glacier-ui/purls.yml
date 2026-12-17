@@ -136,6 +136,8 @@
 - pkg:cargo/glacier-ui@0.184.0
 - pkg:cargo/glacier-ui@0.185.0
 - pkg:cargo/glacier-ui@0.185.1
+- pkg:cargo/glacier-ui@0.185.2
+- pkg:cargo/glacier-ui@0.186.0
 - pkg:cargo/glacier-ui@0.19.0
 - pkg:cargo/glacier-ui@0.2.0
 - pkg:cargo/glacier-ui@0.2.1
