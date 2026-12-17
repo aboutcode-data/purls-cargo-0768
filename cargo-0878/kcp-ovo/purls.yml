@@ -1,4 +1,5 @@
 - pkg:cargo/kcp-ovo@0.1.1
+- pkg:cargo/kcp-ovo@0.10.0
 - pkg:cargo/kcp-ovo@0.2.1
 - pkg:cargo/kcp-ovo@0.2.2
 - pkg:cargo/kcp-ovo@0.3.0
