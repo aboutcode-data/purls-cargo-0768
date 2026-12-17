@@ -10,3 +10,4 @@
 - pkg:cargo/anoma-rm-risc0-gadgets@2.0.0-rc.8.1
 - pkg:cargo/anoma-rm-risc0-gadgets@2.0.0-rc.8.2
 - pkg:cargo/anoma-rm-risc0-gadgets@2.0.0-rc.9
+- pkg:cargo/anoma-rm-risc0-gadgets@2.1.0
