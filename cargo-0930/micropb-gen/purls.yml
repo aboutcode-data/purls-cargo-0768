@@ -8,3 +8,4 @@
 - pkg:cargo/micropb-gen@0.5.1
 - pkg:cargo/micropb-gen@0.6.0
 - pkg:cargo/micropb-gen@0.7.0
+- pkg:cargo/micropb-gen@0.8.0
