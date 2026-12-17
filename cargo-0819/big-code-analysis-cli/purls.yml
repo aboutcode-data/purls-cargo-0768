@@ -8,3 +8,4 @@
 - pkg:cargo/big-code-analysis-cli@2.4.0
 - pkg:cargo/big-code-analysis-cli@2.5.1
 - pkg:cargo/big-code-analysis-cli@2.6.0
+- pkg:cargo/big-code-analysis-cli@2.7.0
