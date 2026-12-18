@@ -1,1 +1,5 @@
 - pkg:cargo/rustxng@0.41.0
+- pkg:cargo/rustxng@0.50.1
+- pkg:cargo/rustxng@0.60.1
+- pkg:cargo/rustxng@0.70.0
+- pkg:cargo/rustxng@0.70.1
