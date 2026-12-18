@@ -97,3 +97,4 @@
 - pkg:cargo/gen-circleci-orb@0.2.5
 - pkg:cargo/gen-circleci-orb@0.2.6
 - pkg:cargo/gen-circleci-orb@0.2.7
+- pkg:cargo/gen-circleci-orb@0.2.8
