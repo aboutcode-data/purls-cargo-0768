@@ -1,0 +1,4 @@
+- pkg:cargo/miden-node-code-registry@0.0.0
+- pkg:cargo/miden-node-code-registry@1.0.0-alpha.1
+- pkg:cargo/miden-node-code-registry@1.0.0-alpha.2
+- pkg:cargo/miden-node-code-registry@1.0.0-alpha.3
