@@ -59,3 +59,5 @@
 - pkg:cargo/rustyphoenixlecture@3.4.0
 - pkg:cargo/rustyphoenixlecture@3.5.0
 - pkg:cargo/rustyphoenixlecture@4.0.0
+- pkg:cargo/rustyphoenixlecture@4.0.1
+- pkg:cargo/rustyphoenixlecture@4.0.2
