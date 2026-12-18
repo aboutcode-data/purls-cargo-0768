@@ -1,1 +1,2 @@
 - pkg:cargo/oliviadb-shm@0.5.2
+- pkg:cargo/oliviadb-shm@0.5.5
