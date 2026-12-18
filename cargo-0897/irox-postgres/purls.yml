@@ -1,1 +1,2 @@
 - pkg:cargo/irox-postgres@0.1.0
+- pkg:cargo/irox-postgres@0.1.1
