@@ -111,6 +111,7 @@
 - pkg:cargo/o2-api-types@0.7.0-rc7
 - pkg:cargo/o2-api-types@0.7.0-rc8
 - pkg:cargo/o2-api-types@0.7.0-rc9
+- pkg:cargo/o2-api-types@0.8.0
 - pkg:cargo/o2-api-types@0.8.0-rc1
 - pkg:cargo/o2-api-types@0.8.0-rc2
 - pkg:cargo/o2-api-types@0.8.0-rc3
