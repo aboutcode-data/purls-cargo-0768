@@ -7,8 +7,10 @@
 - pkg:cargo/aisim-core@0.14.0-dev.202611080000000098
 - pkg:cargo/aisim-core@0.14.0-dev.202611100000000100
 - pkg:cargo/aisim-core@0.14.0-dev.202611120000000103
+- pkg:cargo/aisim-core@0.15.0
 - pkg:cargo/aisim-core@0.15.0-dev.202611130000000104
 - pkg:cargo/aisim-core@0.15.0-dev.202611140000000105
 - pkg:cargo/aisim-core@0.15.0-dev.202611210000000112
 - pkg:cargo/aisim-core@0.15.0-dev.202611230000000114
 - pkg:cargo/aisim-core@0.15.0-dev.202612010000000115
+- pkg:cargo/aisim-core@0.16.0-dev.202612180000000117
