@@ -1,3 +1,4 @@
+- pkg:cargo/skrills-server@0.10.0
 - pkg:cargo/skrills-server@0.4.10
 - pkg:cargo/skrills-server@0.4.11
 - pkg:cargo/skrills-server@0.4.12
@@ -25,3 +26,5 @@
 - pkg:cargo/skrills-server@0.8.0
 - pkg:cargo/skrills-server@0.8.1
 - pkg:cargo/skrills-server@0.8.2
+- pkg:cargo/skrills-server@0.9.0
+- pkg:cargo/skrills-server@0.9.1

@@ -1,3 +1,4 @@
+- pkg:cargo/skrills-state@0.10.0
 - pkg:cargo/skrills-state@0.3.3
 - pkg:cargo/skrills-state@0.3.4
 - pkg:cargo/skrills-state@0.4.0
@@ -31,3 +32,5 @@
 - pkg:cargo/skrills-state@0.8.0
 - pkg:cargo/skrills-state@0.8.1
 - pkg:cargo/skrills-state@0.8.2
+- pkg:cargo/skrills-state@0.9.0
+- pkg:cargo/skrills-state@0.9.1
