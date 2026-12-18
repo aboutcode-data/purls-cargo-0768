@@ -2,3 +2,4 @@
 - pkg:cargo/opi-protocol@0.8.1
 - pkg:cargo/opi-protocol@0.8.3
 - pkg:cargo/opi-protocol@0.8.4
+- pkg:cargo/opi-protocol@0.9.0
