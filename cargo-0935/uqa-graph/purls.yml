@@ -30,3 +30,4 @@
 - pkg:cargo/uqa-graph@0.6.3
 - pkg:cargo/uqa-graph@0.7.0
 - pkg:cargo/uqa-graph@0.7.5
+- pkg:cargo/uqa-graph@0.8.0
