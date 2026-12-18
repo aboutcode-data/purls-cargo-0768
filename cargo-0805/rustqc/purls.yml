@@ -2,3 +2,4 @@
 - pkg:cargo/rustqc@0.1.1
 - pkg:cargo/rustqc@0.2.0
 - pkg:cargo/rustqc@0.2.1
+- pkg:cargo/rustqc@1.0.0
