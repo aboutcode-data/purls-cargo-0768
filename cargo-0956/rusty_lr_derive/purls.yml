@@ -109,3 +109,4 @@
 - pkg:cargo/rusty_lr_derive@2.7.0
 - pkg:cargo/rusty_lr_derive@2.8.0
 - pkg:cargo/rusty_lr_derive@2.9.0
+- pkg:cargo/rusty_lr_derive@3.0.0
