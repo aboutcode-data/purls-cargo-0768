@@ -17,6 +17,7 @@
 - pkg:cargo/lns-microvm-contract@0.135.0
 - pkg:cargo/lns-microvm-contract@0.136.0
 - pkg:cargo/lns-microvm-contract@0.137.0
+- pkg:cargo/lns-microvm-contract@0.138.0
 - pkg:cargo/lns-microvm-contract@0.2.0
 - pkg:cargo/lns-microvm-contract@0.3.0
 - pkg:cargo/lns-microvm-contract@0.4.0
