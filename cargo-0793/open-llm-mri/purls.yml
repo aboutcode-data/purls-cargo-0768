@@ -1,1 +1,5 @@
 - pkg:cargo/open-llm-mri@0.1.0
+- pkg:cargo/open-llm-mri@1.0.5
+- pkg:cargo/open-llm-mri@1.0.6
+- pkg:cargo/open-llm-mri@1.1.0
+- pkg:cargo/open-llm-mri@1.1.1
