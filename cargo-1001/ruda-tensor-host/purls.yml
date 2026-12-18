@@ -92,3 +92,4 @@
 - pkg:cargo/ruda-tensor-host@0.21.91
 - pkg:cargo/ruda-tensor-host@0.21.92
 - pkg:cargo/ruda-tensor-host@0.21.93
+- pkg:cargo/ruda-tensor-host@0.21.94
