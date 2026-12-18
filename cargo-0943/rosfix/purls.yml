@@ -13,3 +13,5 @@
 - pkg:cargo/rosfix@0.2.8
 - pkg:cargo/rosfix@0.2.9
 - pkg:cargo/rosfix@0.3.0
+- pkg:cargo/rosfix@0.3.1
+- pkg:cargo/rosfix@0.3.2
