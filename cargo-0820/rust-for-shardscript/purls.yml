@@ -1,1 +1,2 @@
 - pkg:cargo/rust-for-shardscript@0.2.1
+- pkg:cargo/rust-for-shardscript@0.3.0
