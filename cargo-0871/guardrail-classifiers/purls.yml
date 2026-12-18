@@ -8,3 +8,4 @@
 - pkg:cargo/guardrail-classifiers@0.6.0
 - pkg:cargo/guardrail-classifiers@0.7.0
 - pkg:cargo/guardrail-classifiers@1.0.0
+- pkg:cargo/guardrail-classifiers@1.0.1
