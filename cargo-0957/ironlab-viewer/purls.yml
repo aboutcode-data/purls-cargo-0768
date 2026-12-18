@@ -10,6 +10,7 @@
 - pkg:cargo/ironlab-viewer@0.16.0
 - pkg:cargo/ironlab-viewer@0.17.0
 - pkg:cargo/ironlab-viewer@0.18.0
+- pkg:cargo/ironlab-viewer@0.18.1
 - pkg:cargo/ironlab-viewer@0.5.2
 - pkg:cargo/ironlab-viewer@0.5.3
 - pkg:cargo/ironlab-viewer@0.5.4

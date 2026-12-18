@@ -4,3 +4,4 @@
 - pkg:cargo/ironflowx-codegen@0.7.0
 - pkg:cargo/ironflowx-codegen@0.7.1
 - pkg:cargo/ironflowx-codegen@0.7.2
+- pkg:cargo/ironflowx-codegen@0.7.3
