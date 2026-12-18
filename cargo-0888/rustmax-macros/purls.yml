@@ -3,3 +3,4 @@
 - pkg:cargo/rustmax-macros@0.0.13
 - pkg:cargo/rustmax-macros@0.0.14
 - pkg:cargo/rustmax-macros@0.0.15
+- pkg:cargo/rustmax-macros@0.0.16
