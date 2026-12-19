@@ -1,5 +1,9 @@
 - pkg:cargo/quinjet@0.0.1
 - pkg:cargo/quinjet@0.0.10
+- pkg:cargo/quinjet@0.0.100
+- pkg:cargo/quinjet@0.0.101
+- pkg:cargo/quinjet@0.0.102
+- pkg:cargo/quinjet@0.0.103
 - pkg:cargo/quinjet@0.0.11
 - pkg:cargo/quinjet@0.0.12
 - pkg:cargo/quinjet@0.0.13
