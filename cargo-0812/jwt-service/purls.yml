@@ -54,3 +54,5 @@
 - pkg:cargo/jwt-service@11.8.0
 - pkg:cargo/jwt-service@12.0.0
 - pkg:cargo/jwt-service@12.1.0
+- pkg:cargo/jwt-service@12.2.0
+- pkg:cargo/jwt-service@12.3.0
