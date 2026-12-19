@@ -51,3 +51,4 @@
 - pkg:cargo/quarb-trace@0.76.0
 - pkg:cargo/quarb-trace@0.77.0
 - pkg:cargo/quarb-trace@0.78.0
+- pkg:cargo/quarb-trace@0.79.0
