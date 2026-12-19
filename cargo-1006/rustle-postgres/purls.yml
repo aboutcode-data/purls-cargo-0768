@@ -4,3 +4,4 @@
 - pkg:cargo/rustle-postgres@0.2.3
 - pkg:cargo/rustle-postgres@0.2.4
 - pkg:cargo/rustle-postgres@0.2.5
+- pkg:cargo/rustle-postgres@0.2.6
