@@ -370,6 +370,9 @@
 - pkg:cargo/takumi@2.21.0
 - pkg:cargo/takumi@2.22.0
 - pkg:cargo/takumi@2.22.1
+- pkg:cargo/takumi@2.23.0
+- pkg:cargo/takumi@2.23.1
+- pkg:cargo/takumi@2.23.2
 - pkg:cargo/takumi@2.3.0
 - pkg:cargo/takumi@2.3.1
 - pkg:cargo/takumi@2.3.2
