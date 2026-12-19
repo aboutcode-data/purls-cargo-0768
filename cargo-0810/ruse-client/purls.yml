@@ -6,3 +6,4 @@
 - pkg:cargo/ruse-client@0.2.6
 - pkg:cargo/ruse-client@0.2.7
 - pkg:cargo/ruse-client@0.2.8
+- pkg:cargo/ruse-client@0.2.9
