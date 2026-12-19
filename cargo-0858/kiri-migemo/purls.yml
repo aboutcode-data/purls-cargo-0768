@@ -1,5 +1,7 @@
 - pkg:cargo/kiri-migemo@0.1.1
 - pkg:cargo/kiri-migemo@0.1.2
+- pkg:cargo/kiri-migemo@0.10.0
+- pkg:cargo/kiri-migemo@0.11.0
 - pkg:cargo/kiri-migemo@0.2.0
 - pkg:cargo/kiri-migemo@0.3.0
 - pkg:cargo/kiri-migemo@0.3.1
