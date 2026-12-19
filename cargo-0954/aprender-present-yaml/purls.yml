@@ -40,3 +40,8 @@
 - pkg:cargo/aprender-present-yaml@0.75.4
 - pkg:cargo/aprender-present-yaml@0.76.0
 - pkg:cargo/aprender-present-yaml@0.76.1
+- pkg:cargo/aprender-present-yaml@0.76.2
+- pkg:cargo/aprender-present-yaml@0.77.0
+- pkg:cargo/aprender-present-yaml@0.78.0
+- pkg:cargo/aprender-present-yaml@0.79.1
+- pkg:cargo/aprender-present-yaml@0.80.0

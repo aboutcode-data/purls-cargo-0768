@@ -1,3 +1,4 @@
 - pkg:cargo/api-manifest@0.2.1
 - pkg:cargo/api-manifest@0.3.0
 - pkg:cargo/api-manifest@0.4.0
+- pkg:cargo/api-manifest@0.5.0
