@@ -6,3 +6,5 @@
 - pkg:cargo/osm-katana@0.2.7
 - pkg:cargo/osm-katana@0.2.8
 - pkg:cargo/osm-katana@0.3.0
+- pkg:cargo/osm-katana@0.4.0
+- pkg:cargo/osm-katana@0.4.1
