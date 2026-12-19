@@ -12,6 +12,7 @@
 - pkg:cargo/ironlab-text@0.17.0
 - pkg:cargo/ironlab-text@0.18.0
 - pkg:cargo/ironlab-text@0.18.1
+- pkg:cargo/ironlab-text@0.19.0
 - pkg:cargo/ironlab-text@0.5.2
 - pkg:cargo/ironlab-text@0.5.3
 - pkg:cargo/ironlab-text@0.5.4
