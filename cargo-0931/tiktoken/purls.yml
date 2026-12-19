@@ -42,3 +42,4 @@
 - pkg:cargo/tiktoken@5.8.0
 - pkg:cargo/tiktoken@5.9.0
 - pkg:cargo/tiktoken@5.9.1
+- pkg:cargo/tiktoken@5.9.2
