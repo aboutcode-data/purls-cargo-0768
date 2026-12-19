@@ -16,3 +16,7 @@
 - pkg:cargo/quillmark-docx@0.148.0
 - pkg:cargo/quillmark-docx@0.149.0
 - pkg:cargo/quillmark-docx@0.150.0
+- pkg:cargo/quillmark-docx@1.0.0
+- pkg:cargo/quillmark-docx@1.0.1
+- pkg:cargo/quillmark-docx@1.0.2
+- pkg:cargo/quillmark-docx@1.0.3

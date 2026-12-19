@@ -26,6 +26,10 @@
 - pkg:cargo/qubit-atomic@0.17.7
 - pkg:cargo/qubit-atomic@0.17.8
 - pkg:cargo/qubit-atomic@0.17.9
+- pkg:cargo/qubit-atomic@0.18.0
+- pkg:cargo/qubit-atomic@0.19.0
+- pkg:cargo/qubit-atomic@0.19.1
+- pkg:cargo/qubit-atomic@0.19.2
 - pkg:cargo/qubit-atomic@0.3.0
 - pkg:cargo/qubit-atomic@0.6.0
 - pkg:cargo/qubit-atomic@0.7.0
