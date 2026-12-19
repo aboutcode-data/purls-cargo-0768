@@ -3,6 +3,7 @@
 - pkg:cargo/donk-cli@26.12.12
 - pkg:cargo/donk-cli@26.12.13
 - pkg:cargo/donk-cli@26.12.14
+- pkg:cargo/donk-cli@26.12.15
 - pkg:cargo/donk-cli@26.12.2
 - pkg:cargo/donk-cli@26.12.3
 - pkg:cargo/donk-cli@26.12.4
