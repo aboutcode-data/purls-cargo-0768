@@ -1,1 +1,2 @@
 - pkg:cargo/x448decaf-ffi@0.1.0
+- pkg:cargo/x448decaf-ffi@0.3.0
