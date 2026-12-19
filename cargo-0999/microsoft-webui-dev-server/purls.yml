@@ -33,3 +33,4 @@
 - pkg:cargo/microsoft-webui-dev-server@3.4.0
 - pkg:cargo/microsoft-webui-dev-server@3.5.0
 - pkg:cargo/microsoft-webui-dev-server@3.5.1
+- pkg:cargo/microsoft-webui-dev-server@3.6.0
