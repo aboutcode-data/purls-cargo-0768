@@ -15,6 +15,8 @@
 - pkg:cargo/prax-orm@0.13.3
 - pkg:cargo/prax-orm@0.14.0
 - pkg:cargo/prax-orm@0.15.0
+- pkg:cargo/prax-orm@0.16.0
+- pkg:cargo/prax-orm@0.17.0
 - pkg:cargo/prax-orm@0.3.1
 - pkg:cargo/prax-orm@0.3.2
 - pkg:cargo/prax-orm@0.4.0
