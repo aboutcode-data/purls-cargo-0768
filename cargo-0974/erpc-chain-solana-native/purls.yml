@@ -4,6 +4,7 @@
 - pkg:cargo/erpc-chain-solana-native@0.1.0-rc.12
 - pkg:cargo/erpc-chain-solana-native@0.1.0-rc.13
 - pkg:cargo/erpc-chain-solana-native@0.1.0-rc.15
+- pkg:cargo/erpc-chain-solana-native@0.1.0-rc.17
 - pkg:cargo/erpc-chain-solana-native@0.1.0-rc.3
 - pkg:cargo/erpc-chain-solana-native@0.1.0-rc.4
 - pkg:cargo/erpc-chain-solana-native@0.1.0-rc.5
