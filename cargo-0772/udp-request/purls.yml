@@ -89,3 +89,5 @@
 - pkg:cargo/udp-request@11.8.0
 - pkg:cargo/udp-request@12.0.0
 - pkg:cargo/udp-request@12.1.0
+- pkg:cargo/udp-request@12.2.0
+- pkg:cargo/udp-request@12.3.0
