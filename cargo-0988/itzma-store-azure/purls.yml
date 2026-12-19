@@ -3,3 +3,4 @@
 - pkg:cargo/itzma-store-azure@0.3.0
 - pkg:cargo/itzma-store-azure@0.3.1
 - pkg:cargo/itzma-store-azure@0.4.0
+- pkg:cargo/itzma-store-azure@0.5.0
