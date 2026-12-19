@@ -5,3 +5,5 @@
 - pkg:cargo/tailwind-typed@0.2.2
 - pkg:cargo/tailwind-typed@0.2.3
 - pkg:cargo/tailwind-typed@0.2.4
+- pkg:cargo/tailwind-typed@0.2.5
+- pkg:cargo/tailwind-typed@0.2.6
