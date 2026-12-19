@@ -12,3 +12,4 @@
 - pkg:cargo/quepaxa-ffi@0.7.0
 - pkg:cargo/quepaxa-ffi@0.8.0
 - pkg:cargo/quepaxa-ffi@0.9.0
+- pkg:cargo/quepaxa-ffi@1.0.0-rc.3
