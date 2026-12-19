@@ -7,3 +7,6 @@
 - pkg:cargo/fensu-native@0.31.4
 - pkg:cargo/fensu-native@0.32.0
 - pkg:cargo/fensu-native@0.32.1
+- pkg:cargo/fensu-native@0.33.0
+- pkg:cargo/fensu-native@0.33.1
+- pkg:cargo/fensu-native@0.33.2
