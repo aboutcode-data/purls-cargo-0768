@@ -182,3 +182,4 @@
 - pkg:cargo/vtcode-llm@0.191.0
 - pkg:cargo/vtcode-llm@0.191.1
 - pkg:cargo/vtcode-llm@0.192.0
+- pkg:cargo/vtcode-llm@0.192.1
