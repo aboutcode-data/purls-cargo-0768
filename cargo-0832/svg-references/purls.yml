@@ -9,3 +9,5 @@
 - pkg:cargo/svg-references@0.5.1
 - pkg:cargo/svg-references@0.5.2
 - pkg:cargo/svg-references@0.6.0
+- pkg:cargo/svg-references@0.7.0
+- pkg:cargo/svg-references@0.7.1
