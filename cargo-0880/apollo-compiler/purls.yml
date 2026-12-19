@@ -55,7 +55,11 @@
 - pkg:cargo/apollo-compiler@1.33.0
 - pkg:cargo/apollo-compiler@1.33.1
 - pkg:cargo/apollo-compiler@1.33.2
+- pkg:cargo/apollo-compiler@1.33.3
+- pkg:cargo/apollo-compiler@1.34.0
 - pkg:cargo/apollo-compiler@2.0.0-beta.0
 - pkg:cargo/apollo-compiler@2.0.0-beta.1
 - pkg:cargo/apollo-compiler@2.0.0-beta.2
 - pkg:cargo/apollo-compiler@2.0.0-beta.3
+- pkg:cargo/apollo-compiler@2.0.0-beta.4
+- pkg:cargo/apollo-compiler@2.0.0-beta.5
