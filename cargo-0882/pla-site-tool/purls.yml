@@ -22,6 +22,7 @@
 - pkg:cargo/pla-site-tool@0.5.10
 - pkg:cargo/pla-site-tool@0.5.12
 - pkg:cargo/pla-site-tool@0.5.13
+- pkg:cargo/pla-site-tool@0.5.14
 - pkg:cargo/pla-site-tool@0.5.2
 - pkg:cargo/pla-site-tool@0.5.3
 - pkg:cargo/pla-site-tool@0.5.4
