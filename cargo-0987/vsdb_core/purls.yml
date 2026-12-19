@@ -114,7 +114,9 @@
 - pkg:cargo/vsdb_core@19.0.4
 - pkg:cargo/vsdb_core@19.0.5
 - pkg:cargo/vsdb_core@19.0.8
+- pkg:cargo/vsdb_core@19.0.9
 - pkg:cargo/vsdb_core@2.0.0
+- pkg:cargo/vsdb_core@20.0.2
 - pkg:cargo/vsdb_core@3.0.0
 - pkg:cargo/vsdb_core@3.1.0
 - pkg:cargo/vsdb_core@3.2.0
