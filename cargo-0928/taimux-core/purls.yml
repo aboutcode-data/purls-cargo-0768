@@ -22,3 +22,15 @@
 - pkg:cargo/taimux-core@0.27.0
 - pkg:cargo/taimux-core@0.27.1
 - pkg:cargo/taimux-core@0.27.2
+- pkg:cargo/taimux-core@0.27.3
+- pkg:cargo/taimux-core@0.28.0
+- pkg:cargo/taimux-core@0.28.1
+- pkg:cargo/taimux-core@0.28.2
+- pkg:cargo/taimux-core@0.29.0
+- pkg:cargo/taimux-core@0.30.0
+- pkg:cargo/taimux-core@0.31.0
+- pkg:cargo/taimux-core@0.31.1
+- pkg:cargo/taimux-core@0.31.2
+- pkg:cargo/taimux-core@0.32.0
+- pkg:cargo/taimux-core@0.33.0
+- pkg:cargo/taimux-core@0.33.1
