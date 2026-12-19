@@ -18,3 +18,6 @@
 - pkg:cargo/miden-note-transport@0.18.3
 - pkg:cargo/miden-note-transport@0.18.4
 - pkg:cargo/miden-note-transport@0.18.5
+- pkg:cargo/miden-note-transport@1.0.0-alpha.1
+- pkg:cargo/miden-note-transport@1.0.0-alpha.2
+- pkg:cargo/miden-note-transport@1.0.0-alpha.3
