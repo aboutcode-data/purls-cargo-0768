@@ -39,3 +39,4 @@
 - pkg:cargo/v_htmlescape@0.9.0
 - pkg:cargo/v_htmlescape@0.9.1
 - pkg:cargo/v_htmlescape@1.0.0
+- pkg:cargo/v_htmlescape@1.1.0
