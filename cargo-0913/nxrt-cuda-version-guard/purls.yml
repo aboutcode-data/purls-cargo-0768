@@ -1,1 +1,2 @@
 - pkg:cargo/nxrt-cuda-version-guard@0.1.0-dev.7
+- pkg:cargo/nxrt-cuda-version-guard@0.1.0-dev.8
