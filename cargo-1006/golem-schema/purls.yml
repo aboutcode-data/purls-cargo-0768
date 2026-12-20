@@ -9,3 +9,4 @@
 - pkg:cargo/golem-schema@1.6.2
 - pkg:cargo/golem-schema@1.6.3
 - pkg:cargo/golem-schema@1.6.4
+- pkg:cargo/golem-schema@1.6.5
