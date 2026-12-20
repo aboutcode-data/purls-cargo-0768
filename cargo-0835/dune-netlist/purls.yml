@@ -11,3 +11,5 @@
 - pkg:cargo/dune-netlist@0.8.1
 - pkg:cargo/dune-netlist@0.8.2
 - pkg:cargo/dune-netlist@0.8.3
+- pkg:cargo/dune-netlist@0.9.0
+- pkg:cargo/dune-netlist@0.9.1
