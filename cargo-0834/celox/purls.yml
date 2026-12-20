@@ -5,6 +5,8 @@
 - pkg:cargo/celox@0.13.0
 - pkg:cargo/celox@0.14.0
 - pkg:cargo/celox@0.15.0
+- pkg:cargo/celox@0.16.0
+- pkg:cargo/celox@0.16.1
 - pkg:cargo/celox@0.3.1
 - pkg:cargo/celox@0.4.0
 - pkg:cargo/celox@0.4.1

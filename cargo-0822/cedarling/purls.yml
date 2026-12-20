@@ -90,6 +90,10 @@
 - pkg:cargo/cedarling@0.0.18
 - pkg:cargo/cedarling@0.0.180
 - pkg:cargo/cedarling@0.0.181
+- pkg:cargo/cedarling@0.0.182
+- pkg:cargo/cedarling@0.0.183
+- pkg:cargo/cedarling@0.0.184
+- pkg:cargo/cedarling@0.0.185
 - pkg:cargo/cedarling@0.0.19
 - pkg:cargo/cedarling@0.0.2
 - pkg:cargo/cedarling@0.0.20
