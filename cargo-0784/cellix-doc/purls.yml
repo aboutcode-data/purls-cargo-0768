@@ -60,6 +60,10 @@
 - pkg:cargo/cellix-doc@0.36.0
 - pkg:cargo/cellix-doc@0.37.0
 - pkg:cargo/cellix-doc@0.37.1
+- pkg:cargo/cellix-doc@0.38.0
+- pkg:cargo/cellix-doc@0.38.1
+- pkg:cargo/cellix-doc@0.38.2
+- pkg:cargo/cellix-doc@0.38.3
 - pkg:cargo/cellix-doc@0.4.0
 - pkg:cargo/cellix-doc@0.4.1
 - pkg:cargo/cellix-doc@0.4.2
