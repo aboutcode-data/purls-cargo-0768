@@ -10,3 +10,4 @@
 - pkg:cargo/cell-sheet-tui@0.5.1
 - pkg:cargo/cell-sheet-tui@0.5.2
 - pkg:cargo/cell-sheet-tui@0.5.3
+- pkg:cargo/cell-sheet-tui@0.6.0
