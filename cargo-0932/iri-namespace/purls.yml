@@ -36,6 +36,7 @@
 - pkg:cargo/iri-namespace@0.2.32
 - pkg:cargo/iri-namespace@0.2.33
 - pkg:cargo/iri-namespace@0.2.34
+- pkg:cargo/iri-namespace@0.2.35
 - pkg:cargo/iri-namespace@0.2.4
 - pkg:cargo/iri-namespace@0.2.5
 - pkg:cargo/iri-namespace@0.2.6
