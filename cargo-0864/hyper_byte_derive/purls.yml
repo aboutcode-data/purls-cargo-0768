@@ -1,1 +1,2 @@
 - pkg:cargo/hyper_byte_derive@0.8.0
+- pkg:cargo/hyper_byte_derive@0.9.0
