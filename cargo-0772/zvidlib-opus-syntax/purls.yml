@@ -1,6 +1,8 @@
 - pkg:cargo/zvidlib-opus-syntax@0.4.1
 - pkg:cargo/zvidlib-opus-syntax@0.5.0
 - pkg:cargo/zvidlib-opus-syntax@0.5.1
+- pkg:cargo/zvidlib-opus-syntax@0.5.1000
+- pkg:cargo/zvidlib-opus-syntax@0.5.1001
 - pkg:cargo/zvidlib-opus-syntax@0.5.11
 - pkg:cargo/zvidlib-opus-syntax@0.5.19
 - pkg:cargo/zvidlib-opus-syntax@0.5.2
@@ -28,3 +30,13 @@
 - pkg:cargo/zvidlib-opus-syntax@0.5.967
 - pkg:cargo/zvidlib-opus-syntax@0.5.969
 - pkg:cargo/zvidlib-opus-syntax@0.5.970
+- pkg:cargo/zvidlib-opus-syntax@0.5.984
+- pkg:cargo/zvidlib-opus-syntax@0.5.987
+- pkg:cargo/zvidlib-opus-syntax@0.5.988
+- pkg:cargo/zvidlib-opus-syntax@0.5.991
+- pkg:cargo/zvidlib-opus-syntax@0.5.992
+- pkg:cargo/zvidlib-opus-syntax@0.5.993
+- pkg:cargo/zvidlib-opus-syntax@0.5.995
+- pkg:cargo/zvidlib-opus-syntax@0.5.996
+- pkg:cargo/zvidlib-opus-syntax@0.5.997
+- pkg:cargo/zvidlib-opus-syntax@0.5.998
