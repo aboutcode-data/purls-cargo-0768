@@ -4,4 +4,6 @@
 - pkg:cargo/celesta-react-bridge@0.10.0-alpha.3
 - pkg:cargo/celesta-react-bridge@0.10.0-alpha.4
 - pkg:cargo/celesta-react-bridge@0.11.0
+- pkg:cargo/celesta-react-bridge@0.12.0
 - pkg:cargo/celesta-react-bridge@0.12.0-beta.1
+- pkg:cargo/celesta-react-bridge@0.12.1
