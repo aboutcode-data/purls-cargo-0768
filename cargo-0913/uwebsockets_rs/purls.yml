@@ -10,3 +10,5 @@
 - pkg:cargo/uwebsockets_rs@0.0.8
 - pkg:cargo/uwebsockets_rs@0.0.9
 - pkg:cargo/uwebsockets_rs@0.1.0
+- pkg:cargo/uwebsockets_rs@0.2.0
+- pkg:cargo/uwebsockets_rs@0.2.1
