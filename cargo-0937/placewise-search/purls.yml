@@ -1,1 +1,3 @@
 - pkg:cargo/placewise-search@0.2.0
+- pkg:cargo/placewise-search@0.3.0-rc.1
+- pkg:cargo/placewise-search@0.3.0-rc.2
