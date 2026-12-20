@@ -58,3 +58,5 @@
 - pkg:cargo/coordinode-lsm-tree@7.5.0
 - pkg:cargo/coordinode-lsm-tree@7.6.0
 - pkg:cargo/coordinode-lsm-tree@8.0.0
+- pkg:cargo/coordinode-lsm-tree@8.1.0
+- pkg:cargo/coordinode-lsm-tree@8.1.1
