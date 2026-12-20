@@ -1,3 +1,4 @@
 - pkg:cargo/codewhale-commands@0.10.2
 - pkg:cargo/codewhale-commands@0.10.3
 - pkg:cargo/codewhale-commands@0.10.4
+- pkg:cargo/codewhale-commands@0.10.5
