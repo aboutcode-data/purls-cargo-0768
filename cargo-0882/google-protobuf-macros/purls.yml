@@ -2,4 +2,5 @@
 - pkg:cargo/google-protobuf-macros@0.37.0
 - pkg:cargo/google-protobuf-macros@0.37.0-rc.1
 - pkg:cargo/google-protobuf-macros@0.37.0-rc.3
+- pkg:cargo/google-protobuf-macros@0.37.1
 - pkg:cargo/google-protobuf-macros@0.38.0-rc.1
