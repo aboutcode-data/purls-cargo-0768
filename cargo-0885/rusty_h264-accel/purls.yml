@@ -11,6 +11,8 @@
 - pkg:cargo/rusty_h264-accel@0.17.2
 - pkg:cargo/rusty_h264-accel@0.17.3
 - pkg:cargo/rusty_h264-accel@0.17.4
+- pkg:cargo/rusty_h264-accel@0.17.5
+- pkg:cargo/rusty_h264-accel@0.18.0
 - pkg:cargo/rusty_h264-accel@0.2.0
 - pkg:cargo/rusty_h264-accel@0.2.1
 - pkg:cargo/rusty_h264-accel@0.3.0
