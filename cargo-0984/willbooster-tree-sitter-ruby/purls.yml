@@ -60,6 +60,7 @@
 - pkg:cargo/willbooster-tree-sitter-ruby@3.0.9
 - pkg:cargo/willbooster-tree-sitter-ruby@30.0.0
 - pkg:cargo/willbooster-tree-sitter-ruby@31.0.0
+- pkg:cargo/willbooster-tree-sitter-ruby@32.0.0
 - pkg:cargo/willbooster-tree-sitter-ruby@4.0.0
 - pkg:cargo/willbooster-tree-sitter-ruby@4.0.1
 - pkg:cargo/willbooster-tree-sitter-ruby@4.0.2
