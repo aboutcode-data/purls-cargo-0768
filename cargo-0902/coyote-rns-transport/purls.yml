@@ -10,3 +10,6 @@
 - pkg:cargo/coyote-rns-transport@0.18.3
 - pkg:cargo/coyote-rns-transport@0.18.4
 - pkg:cargo/coyote-rns-transport@0.18.5
+- pkg:cargo/coyote-rns-transport@0.19.0
+- pkg:cargo/coyote-rns-transport@0.19.1
+- pkg:cargo/coyote-rns-transport@0.19.2
