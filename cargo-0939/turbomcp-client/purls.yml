@@ -95,3 +95,5 @@
 - pkg:cargo/turbomcp-client@4.0.0-beta.2
 - pkg:cargo/turbomcp-client@4.0.0-beta.3
 - pkg:cargo/turbomcp-client@4.0.0-beta.4
+- pkg:cargo/turbomcp-client@4.0.0-rc.1
+- pkg:cargo/turbomcp-client@4.0.0-rc.2
