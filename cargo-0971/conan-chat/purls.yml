@@ -1,2 +1,3 @@
 - pkg:cargo/conan-chat@1.0.0
 - pkg:cargo/conan-chat@2.1.0
+- pkg:cargo/conan-chat@2.2.1
