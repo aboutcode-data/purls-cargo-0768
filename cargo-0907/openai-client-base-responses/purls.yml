@@ -1,3 +1,4 @@
 - pkg:cargo/openai-client-base-responses@0.37.0
 - pkg:cargo/openai-client-base-responses@0.37.1%2Bopenai.2.3.0.20261119
 - pkg:cargo/openai-client-base-responses@0.38.0%2Bopenai.2.3.0.20261207
+- pkg:cargo/openai-client-base-responses@0.39.0%2Bopenai.2.3.0.20261219
