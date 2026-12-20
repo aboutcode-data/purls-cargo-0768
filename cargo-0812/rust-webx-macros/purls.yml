@@ -35,6 +35,7 @@
 - pkg:cargo/rust-webx-macros@2.11.2
 - pkg:cargo/rust-webx-macros@2.12.0
 - pkg:cargo/rust-webx-macros@2.13.0
+- pkg:cargo/rust-webx-macros@2.14.0
 - pkg:cargo/rust-webx-macros@2.5.0
 - pkg:cargo/rust-webx-macros@2.6.0
 - pkg:cargo/rust-webx-macros@2.7.0
