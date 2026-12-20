@@ -17,6 +17,7 @@
 - pkg:cargo/tui-slider@0.3.4
 - pkg:cargo/tui-slider@0.4.0
 - pkg:cargo/tui-slider@0.4.10
+- pkg:cargo/tui-slider@0.4.11
 - pkg:cargo/tui-slider@0.4.2
 - pkg:cargo/tui-slider@0.4.3
 - pkg:cargo/tui-slider@0.4.4

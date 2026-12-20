@@ -87,7 +87,11 @@
 - pkg:cargo/tui-file-explorer@4.0.14
 - pkg:cargo/tui-file-explorer@4.0.15
 - pkg:cargo/tui-file-explorer@4.0.16
+- pkg:cargo/tui-file-explorer@4.0.17
+- pkg:cargo/tui-file-explorer@4.0.19
 - pkg:cargo/tui-file-explorer@4.0.2
+- pkg:cargo/tui-file-explorer@4.0.20
+- pkg:cargo/tui-file-explorer@4.0.21
 - pkg:cargo/tui-file-explorer@4.0.3
 - pkg:cargo/tui-file-explorer@4.0.5
 - pkg:cargo/tui-file-explorer@4.0.6
