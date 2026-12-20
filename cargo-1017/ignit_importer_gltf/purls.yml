@@ -4,3 +4,4 @@
 - pkg:cargo/ignit_importer_gltf@1.6.3
 - pkg:cargo/ignit_importer_gltf@1.7.0
 - pkg:cargo/ignit_importer_gltf@1.8.0
+- pkg:cargo/ignit_importer_gltf@1.9.0

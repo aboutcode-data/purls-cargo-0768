@@ -4,3 +4,4 @@
 - pkg:cargo/ignit_macros@1.6.3
 - pkg:cargo/ignit_macros@1.7.0
 - pkg:cargo/ignit_macros@1.8.0
+- pkg:cargo/ignit_macros@1.9.0
