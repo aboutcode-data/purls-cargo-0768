@@ -1,2 +1,3 @@
 - pkg:cargo/codcel-postgresql-engine@0.1.10
 - pkg:cargo/codcel-postgresql-engine@0.1.9
+- pkg:cargo/codcel-postgresql-engine@0.2.0
