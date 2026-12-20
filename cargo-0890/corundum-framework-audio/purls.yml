@@ -4,6 +4,7 @@
 - pkg:cargo/corundum-framework-audio@0.13.0
 - pkg:cargo/corundum-framework-audio@0.13.1
 - pkg:cargo/corundum-framework-audio@0.13.2
+- pkg:cargo/corundum-framework-audio@0.13.3
 - pkg:cargo/corundum-framework-audio@0.8.0
 - pkg:cargo/corundum-framework-audio@0.9.0
 - pkg:cargo/corundum-framework-audio@0.9.1
