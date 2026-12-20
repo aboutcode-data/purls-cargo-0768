@@ -2,6 +2,7 @@
 - pkg:cargo/ccswarm@0.10.0
 - pkg:cargo/ccswarm@0.10.1
 - pkg:cargo/ccswarm@0.10.2
+- pkg:cargo/ccswarm@0.12.0
 - pkg:cargo/ccswarm@0.2.2
 - pkg:cargo/ccswarm@0.4.0
 - pkg:cargo/ccswarm@0.4.1
