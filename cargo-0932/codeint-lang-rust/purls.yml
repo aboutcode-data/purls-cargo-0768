@@ -2,3 +2,12 @@
 - pkg:cargo/codeint-lang-rust@0.10.3
 - pkg:cargo/codeint-lang-rust@0.10.4
 - pkg:cargo/codeint-lang-rust@0.10.5
+- pkg:cargo/codeint-lang-rust@0.10.6
+- pkg:cargo/codeint-lang-rust@0.10.7
+- pkg:cargo/codeint-lang-rust@0.11.0
+- pkg:cargo/codeint-lang-rust@0.12.1
+- pkg:cargo/codeint-lang-rust@0.13.0
+- pkg:cargo/codeint-lang-rust@0.13.1
+- pkg:cargo/codeint-lang-rust@0.13.2
+- pkg:cargo/codeint-lang-rust@0.13.3
+- pkg:cargo/codeint-lang-rust@0.13.4
