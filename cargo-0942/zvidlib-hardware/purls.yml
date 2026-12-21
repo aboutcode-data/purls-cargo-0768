@@ -3,6 +3,12 @@
 - pkg:cargo/zvidlib-hardware@0.5.1
 - pkg:cargo/zvidlib-hardware@0.5.1000
 - pkg:cargo/zvidlib-hardware@0.5.1001
+- pkg:cargo/zvidlib-hardware@0.5.1005
+- pkg:cargo/zvidlib-hardware@0.5.1007
+- pkg:cargo/zvidlib-hardware@0.5.1008
+- pkg:cargo/zvidlib-hardware@0.5.1010
+- pkg:cargo/zvidlib-hardware@0.5.1011
+- pkg:cargo/zvidlib-hardware@0.5.1015
 - pkg:cargo/zvidlib-hardware@0.5.11
 - pkg:cargo/zvidlib-hardware@0.5.19
 - pkg:cargo/zvidlib-hardware@0.5.2
