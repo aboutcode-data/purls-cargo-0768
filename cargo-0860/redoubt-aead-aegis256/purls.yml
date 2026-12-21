@@ -2,3 +2,4 @@
 - pkg:cargo/redoubt-aead-aegis256@0.1.0-rc.23
 - pkg:cargo/redoubt-aead-aegis256@0.1.0-rc.24
 - pkg:cargo/redoubt-aead-aegis256@0.1.0-rc.25
+- pkg:cargo/redoubt-aead-aegis256@0.1.0-rc.26
