@@ -63,3 +63,7 @@
 - pkg:cargo/wicked-estate-memory-core@0.39.0
 - pkg:cargo/wicked-estate-memory-core@0.39.1
 - pkg:cargo/wicked-estate-memory-core@0.39.2
+- pkg:cargo/wicked-estate-memory-core@0.40.0
+- pkg:cargo/wicked-estate-memory-core@0.40.0-rc.1
+- pkg:cargo/wicked-estate-memory-core@0.40.0-rc.2
+- pkg:cargo/wicked-estate-memory-core@0.40.0-rc.3
