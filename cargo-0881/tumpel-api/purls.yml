@@ -150,7 +150,10 @@
 - pkg:cargo/tumpel-api@2.0.0-rc.35
 - pkg:cargo/tumpel-api@2.0.0-rc.36
 - pkg:cargo/tumpel-api@2.0.0-rc.37
+- pkg:cargo/tumpel-api@2.0.0-rc.38
+- pkg:cargo/tumpel-api@2.0.0-rc.39
 - pkg:cargo/tumpel-api@2.0.0-rc.4
+- pkg:cargo/tumpel-api@2.0.0-rc.40
 - pkg:cargo/tumpel-api@2.0.0-rc.5
 - pkg:cargo/tumpel-api@2.0.0-rc.6
 - pkg:cargo/tumpel-api@2.0.0-rc.7
