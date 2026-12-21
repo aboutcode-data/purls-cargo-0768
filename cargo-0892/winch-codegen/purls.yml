@@ -201,4 +201,5 @@
 - pkg:cargo/winch-codegen@51.0.0-rc.1
 - pkg:cargo/winch-codegen@51.0.1
 - pkg:cargo/winch-codegen@51.0.2
+- pkg:cargo/winch-codegen@52.0.0
 - pkg:cargo/winch-codegen@52.0.0-rc.1
