@@ -1,4 +1,5 @@
 - pkg:cargo/vyna-hl7-xml@0.10.0
 - pkg:cargo/vyna-hl7-xml@0.11.0
+- pkg:cargo/vyna-hl7-xml@0.11.3
 - pkg:cargo/vyna-hl7-xml@0.9.0
 - pkg:cargo/vyna-hl7-xml@0.9.1
