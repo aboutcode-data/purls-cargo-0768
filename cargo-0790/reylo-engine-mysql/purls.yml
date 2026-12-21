@@ -1,5 +1,8 @@
 - pkg:cargo/reylo-engine-mysql@0.10.0
 - pkg:cargo/reylo-engine-mysql@0.11.0
+- pkg:cargo/reylo-engine-mysql@0.11.1
+- pkg:cargo/reylo-engine-mysql@0.12.0
+- pkg:cargo/reylo-engine-mysql@0.13.0
 - pkg:cargo/reylo-engine-mysql@0.8.0
 - pkg:cargo/reylo-engine-mysql@0.8.1
 - pkg:cargo/reylo-engine-mysql@0.8.2
