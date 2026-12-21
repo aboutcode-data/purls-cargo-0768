@@ -27,3 +27,7 @@
 - pkg:cargo/rete-core@0.7.7
 - pkg:cargo/rete-core@0.7.8
 - pkg:cargo/rete-core@0.7.9
+- pkg:cargo/rete-core@0.8.0
+- pkg:cargo/rete-core@0.8.1
+- pkg:cargo/rete-core@0.9.0
+- pkg:cargo/rete-core@0.9.1
