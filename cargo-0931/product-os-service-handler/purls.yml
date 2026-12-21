@@ -11,6 +11,9 @@
 - pkg:cargo/product-os-service-handler@0.0.2
 - pkg:cargo/product-os-service-handler@0.0.20
 - pkg:cargo/product-os-service-handler@0.0.21
+- pkg:cargo/product-os-service-handler@0.0.22
+- pkg:cargo/product-os-service-handler@0.0.23
+- pkg:cargo/product-os-service-handler@0.0.24
 - pkg:cargo/product-os-service-handler@0.0.3
 - pkg:cargo/product-os-service-handler@0.0.4
 - pkg:cargo/product-os-service-handler@0.0.6

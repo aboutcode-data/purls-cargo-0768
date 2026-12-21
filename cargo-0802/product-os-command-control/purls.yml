@@ -26,7 +26,10 @@
 - pkg:cargo/product-os-command-control@0.0.36
 - pkg:cargo/product-os-command-control@0.0.37
 - pkg:cargo/product-os-command-control@0.0.38
+- pkg:cargo/product-os-command-control@0.0.39
 - pkg:cargo/product-os-command-control@0.0.4
+- pkg:cargo/product-os-command-control@0.0.40
+- pkg:cargo/product-os-command-control@0.0.41
 - pkg:cargo/product-os-command-control@0.0.5
 - pkg:cargo/product-os-command-control@0.0.6
 - pkg:cargo/product-os-command-control@0.0.7
