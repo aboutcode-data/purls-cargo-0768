@@ -26,6 +26,7 @@
 - pkg:cargo/rpic-cli@0.21.0
 - pkg:cargo/rpic-cli@0.21.1
 - pkg:cargo/rpic-cli@0.21.2
+- pkg:cargo/rpic-cli@0.22.0
 - pkg:cargo/rpic-cli@0.3.0
 - pkg:cargo/rpic-cli@0.4.0
 - pkg:cargo/rpic-cli@0.4.1
