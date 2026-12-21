@@ -2,3 +2,4 @@
 - pkg:cargo/golden-macros@0.1.12
 - pkg:cargo/golden-macros@0.1.13
 - pkg:cargo/golden-macros@0.1.14
+- pkg:cargo/golden-macros@0.2.0
