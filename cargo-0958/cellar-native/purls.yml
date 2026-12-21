@@ -8,3 +8,4 @@
 - pkg:cargo/cellar-native@0.2.4
 - pkg:cargo/cellar-native@0.2.5
 - pkg:cargo/cellar-native@0.2.6
+- pkg:cargo/cellar-native@0.3.0
