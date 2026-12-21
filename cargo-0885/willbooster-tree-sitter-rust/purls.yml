@@ -79,6 +79,8 @@
 - pkg:cargo/willbooster-tree-sitter-rust@28.1.2
 - pkg:cargo/willbooster-tree-sitter-rust@29.0.0
 - pkg:cargo/willbooster-tree-sitter-rust@29.0.1
+- pkg:cargo/willbooster-tree-sitter-rust@29.0.2
+- pkg:cargo/willbooster-tree-sitter-rust@29.0.3
 - pkg:cargo/willbooster-tree-sitter-rust@3.0.0
 - pkg:cargo/willbooster-tree-sitter-rust@3.0.1
 - pkg:cargo/willbooster-tree-sitter-rust@3.0.2

@@ -105,6 +105,8 @@
 - pkg:cargo/willbooster-tree-sitter-typescript@45.2.2
 - pkg:cargo/willbooster-tree-sitter-typescript@46.0.0
 - pkg:cargo/willbooster-tree-sitter-typescript@47.0.0
+- pkg:cargo/willbooster-tree-sitter-typescript@47.1.0
+- pkg:cargo/willbooster-tree-sitter-typescript@47.2.0
 - pkg:cargo/willbooster-tree-sitter-typescript@5.0.0
 - pkg:cargo/willbooster-tree-sitter-typescript@5.0.1
 - pkg:cargo/willbooster-tree-sitter-typescript@6.0.0
