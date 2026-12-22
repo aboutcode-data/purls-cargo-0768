@@ -14,3 +14,4 @@
 - pkg:cargo/otel-arrow-dfe-otap@0.68.0
 - pkg:cargo/otel-arrow-dfe-otap@0.69.0
 - pkg:cargo/otel-arrow-dfe-otap@0.70.0
+- pkg:cargo/otel-arrow-dfe-otap@0.71.0
