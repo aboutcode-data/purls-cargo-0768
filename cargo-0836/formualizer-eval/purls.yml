@@ -9,6 +9,8 @@
 - pkg:cargo/formualizer-eval@0.15.0
 - pkg:cargo/formualizer-eval@0.16.0
 - pkg:cargo/formualizer-eval@0.17.0
+- pkg:cargo/formualizer-eval@0.17.1
+- pkg:cargo/formualizer-eval@0.18.0
 - pkg:cargo/formualizer-eval@0.2.0
 - pkg:cargo/formualizer-eval@0.3.0
 - pkg:cargo/formualizer-eval@0.4.0
