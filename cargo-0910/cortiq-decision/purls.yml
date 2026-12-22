@@ -145,7 +145,13 @@
 - pkg:cargo/cortiq-decision@0.9.52
 - pkg:cargo/cortiq-decision@0.9.53
 - pkg:cargo/cortiq-decision@0.9.54
+- pkg:cargo/cortiq-decision@0.9.55
+- pkg:cargo/cortiq-decision@0.9.56
+- pkg:cargo/cortiq-decision@0.9.57
+- pkg:cargo/cortiq-decision@0.9.58
+- pkg:cargo/cortiq-decision@0.9.59
 - pkg:cargo/cortiq-decision@0.9.6
+- pkg:cargo/cortiq-decision@0.9.60
 - pkg:cargo/cortiq-decision@0.9.7
 - pkg:cargo/cortiq-decision@0.9.8
 - pkg:cargo/cortiq-decision@0.9.9
