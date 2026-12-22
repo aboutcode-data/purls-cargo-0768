@@ -3,3 +3,4 @@
 - pkg:cargo/rcompat-numeric@0.1.2
 - pkg:cargo/rcompat-numeric@0.2.0
 - pkg:cargo/rcompat-numeric@0.3.0
+- pkg:cargo/rcompat-numeric@0.4.0
