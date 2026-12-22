@@ -301,6 +301,7 @@
 - pkg:cargo/feldera-types@0.396.0
 - pkg:cargo/feldera-types@0.397.0
 - pkg:cargo/feldera-types@0.398.0
+- pkg:cargo/feldera-types@0.399.0
 - pkg:cargo/feldera-types@0.40.0
 - pkg:cargo/feldera-types@0.41.0
 - pkg:cargo/feldera-types@0.42.0
