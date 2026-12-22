@@ -8,3 +8,4 @@
 - pkg:cargo/analyzed-ipc@0.5.4
 - pkg:cargo/analyzed-ipc@0.6.0
 - pkg:cargo/analyzed-ipc@0.7.0
+- pkg:cargo/analyzed-ipc@0.7.1

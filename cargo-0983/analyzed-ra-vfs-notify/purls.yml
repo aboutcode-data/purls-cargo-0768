@@ -1,3 +1,4 @@
 - pkg:cargo/analyzed-ra-vfs-notify@0.0.0
 - pkg:cargo/analyzed-ra-vfs-notify@0.6.0
 - pkg:cargo/analyzed-ra-vfs-notify@0.7.0
+- pkg:cargo/analyzed-ra-vfs-notify@0.7.1

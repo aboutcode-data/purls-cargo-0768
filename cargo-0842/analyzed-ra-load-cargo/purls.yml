@@ -8,3 +8,4 @@
 - pkg:cargo/analyzed-ra-load-cargo@0.5.4
 - pkg:cargo/analyzed-ra-load-cargo@0.6.0
 - pkg:cargo/analyzed-ra-load-cargo@0.7.0
+- pkg:cargo/analyzed-ra-load-cargo@0.7.1
