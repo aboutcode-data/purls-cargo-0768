@@ -120,3 +120,8 @@
 - pkg:cargo/cargo-llvm-cov@0.8.5
 - pkg:cargo/cargo-llvm-cov@0.8.6
 - pkg:cargo/cargo-llvm-cov@0.8.7
+- pkg:cargo/cargo-llvm-cov@0.9.0
+- pkg:cargo/cargo-llvm-cov@0.9.1
+- pkg:cargo/cargo-llvm-cov@0.9.2
+- pkg:cargo/cargo-llvm-cov@0.9.3
+- pkg:cargo/cargo-llvm-cov@0.9.4
