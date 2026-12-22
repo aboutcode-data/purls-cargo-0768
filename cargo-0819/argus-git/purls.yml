@@ -19,3 +19,4 @@
 - pkg:cargo/argus-git@0.6.0-pre.7
 - pkg:cargo/argus-git@0.6.0-pre.8
 - pkg:cargo/argus-git@0.6.0-pre.9
+- pkg:cargo/argus-git@0.6.1
