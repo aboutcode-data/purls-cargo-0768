@@ -1,1 +1,5 @@
 - pkg:cargo/candle-transformers-fathomdb@0.10.2
+- pkg:cargo/candle-transformers-fathomdb@0.10.3
+- pkg:cargo/candle-transformers-fathomdb@0.11.0
+- pkg:cargo/candle-transformers-fathomdb@0.12.0
+- pkg:cargo/candle-transformers-fathomdb@0.13.0
