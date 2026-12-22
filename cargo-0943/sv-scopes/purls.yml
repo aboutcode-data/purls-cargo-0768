@@ -3,6 +3,7 @@
 - pkg:cargo/sv-scopes@0.10.2
 - pkg:cargo/sv-scopes@0.10.3
 - pkg:cargo/sv-scopes@0.10.4
+- pkg:cargo/sv-scopes@0.10.5
 - pkg:cargo/sv-scopes@0.5.1
 - pkg:cargo/sv-scopes@0.6.0
 - pkg:cargo/sv-scopes@0.6.2
