@@ -387,3 +387,6 @@
 - pkg:cargo/mit-commit-msg@6.6.1
 - pkg:cargo/mit-commit-msg@6.6.2
 - pkg:cargo/mit-commit-msg@6.6.3
+- pkg:cargo/mit-commit-msg@6.7.0
+- pkg:cargo/mit-commit-msg@6.7.1
+- pkg:cargo/mit-commit-msg@6.7.2
