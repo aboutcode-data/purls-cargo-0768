@@ -2,3 +2,4 @@
 - pkg:cargo/duplex-driver-process@0.3.0
 - pkg:cargo/duplex-driver-process@0.4.0
 - pkg:cargo/duplex-driver-process@0.5.0
+- pkg:cargo/duplex-driver-process@0.5.1
