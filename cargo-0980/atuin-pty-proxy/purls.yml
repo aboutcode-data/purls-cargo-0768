@@ -20,3 +20,6 @@
 - pkg:cargo/atuin-pty-proxy@18.25.0
 - pkg:cargo/atuin-pty-proxy@18.25.1
 - pkg:cargo/atuin-pty-proxy@18.26.0
+- pkg:cargo/atuin-pty-proxy@18.27.0
+- pkg:cargo/atuin-pty-proxy@18.28.0
+- pkg:cargo/atuin-pty-proxy@18.29.0
