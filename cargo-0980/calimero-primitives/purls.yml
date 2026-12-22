@@ -162,6 +162,9 @@
 - pkg:cargo/calimero-primitives@1.0.0-rc.42
 - pkg:cargo/calimero-primitives@1.0.0-rc.43
 - pkg:cargo/calimero-primitives@1.0.0-rc.44
+- pkg:cargo/calimero-primitives@1.0.0-rc.45
+- pkg:cargo/calimero-primitives@1.0.0-rc.46
+- pkg:cargo/calimero-primitives@1.0.0-rc.47
 - pkg:cargo/calimero-primitives@1.0.0-rc.5
 - pkg:cargo/calimero-primitives@1.0.0-rc.6
 - pkg:cargo/calimero-primitives@1.0.0-rc.7
