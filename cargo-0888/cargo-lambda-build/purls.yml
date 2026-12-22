@@ -61,3 +61,4 @@
 - pkg:cargo/cargo-lambda-build@1.8.6
 - pkg:cargo/cargo-lambda-build@1.9.0
 - pkg:cargo/cargo-lambda-build@1.9.1
+- pkg:cargo/cargo-lambda-build@1.9.2

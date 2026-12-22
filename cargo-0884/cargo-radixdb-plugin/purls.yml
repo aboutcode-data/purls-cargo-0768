@@ -1,0 +1,4 @@
+- pkg:cargo/cargo-radixdb-plugin@1.1.0
+- pkg:cargo/cargo-radixdb-plugin@1.2.19
+- pkg:cargo/cargo-radixdb-plugin@1.2.21
+- pkg:cargo/cargo-radixdb-plugin@1.2.25
