@@ -5,3 +5,5 @@
 - pkg:cargo/formanator@5.0.0
 - pkg:cargo/formanator@5.1.0
 - pkg:cargo/formanator@5.2.0
+- pkg:cargo/formanator@5.5.0
+- pkg:cargo/formanator@5.5.1
