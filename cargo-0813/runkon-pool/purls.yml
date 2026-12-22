@@ -2,3 +2,4 @@
 - pkg:cargo/runkon-pool@0.19.0-alpha
 - pkg:cargo/runkon-pool@0.20.0-alpha
 - pkg:cargo/runkon-pool@0.21.0-alpha
+- pkg:cargo/runkon-pool@0.22.0-alpha
