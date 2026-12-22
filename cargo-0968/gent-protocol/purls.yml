@@ -25,6 +25,7 @@
 - pkg:cargo/gent-protocol@0.2.23
 - pkg:cargo/gent-protocol@0.2.24
 - pkg:cargo/gent-protocol@0.2.25
+- pkg:cargo/gent-protocol@0.2.26
 - pkg:cargo/gent-protocol@0.2.3
 - pkg:cargo/gent-protocol@0.2.4
 - pkg:cargo/gent-protocol@0.2.5
