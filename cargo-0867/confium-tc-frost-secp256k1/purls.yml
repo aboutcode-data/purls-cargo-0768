@@ -1,0 +1,3 @@
+- pkg:cargo/confium-tc-frost-secp256k1@0.10.13
+- pkg:cargo/confium-tc-frost-secp256k1@0.10.14
+- pkg:cargo/confium-tc-frost-secp256k1@0.10.15
