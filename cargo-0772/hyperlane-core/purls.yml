@@ -74,3 +74,4 @@
 - pkg:cargo/hyperlane-core@23.9.0
 - pkg:cargo/hyperlane-core@24.0.0
 - pkg:cargo/hyperlane-core@24.0.1
+- pkg:cargo/hyperlane-core@24.0.2
