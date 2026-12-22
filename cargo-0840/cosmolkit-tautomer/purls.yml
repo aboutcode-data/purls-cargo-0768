@@ -32,6 +32,7 @@
 - pkg:cargo/cosmolkit-tautomer@0.6.5
 - pkg:cargo/cosmolkit-tautomer@0.6.5-rc.1
 - pkg:cargo/cosmolkit-tautomer@0.6.5-rc.2
+- pkg:cargo/cosmolkit-tautomer@0.6.6
 - pkg:cargo/cosmolkit-tautomer@0.6.6-rc.1
 - pkg:cargo/cosmolkit-tautomer@0.6.6-rc.2
 - pkg:cargo/cosmolkit-tautomer@0.6.6-rc.3
