@@ -22,3 +22,4 @@
 - pkg:cargo/runmat@0.6.1
 - pkg:cargo/runmat@0.6.2
 - pkg:cargo/runmat@0.7.5
+- pkg:cargo/runmat@0.7.6
