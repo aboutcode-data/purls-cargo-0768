@@ -22,3 +22,4 @@
 - pkg:cargo/apalis-sqlite@1.1.0
 - pkg:cargo/apalis-sqlite@1.1.1
 - pkg:cargo/apalis-sqlite@1.2.0
+- pkg:cargo/apalis-sqlite@1.4.0
