@@ -1,5 +1,6 @@
 - pkg:cargo/foundation_openapi@0.0.1
 - pkg:cargo/foundation_openapi@0.0.10
+- pkg:cargo/foundation_openapi@0.0.11
 - pkg:cargo/foundation_openapi@0.0.2
 - pkg:cargo/foundation_openapi@0.0.3
 - pkg:cargo/foundation_openapi@0.0.6
