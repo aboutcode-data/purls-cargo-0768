@@ -24,3 +24,4 @@
 - pkg:cargo/cavif@1.5.5
 - pkg:cargo/cavif@1.5.6
 - pkg:cargo/cavif@1.6.0
+- pkg:cargo/cavif@1.8.0
