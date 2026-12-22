@@ -11,3 +11,8 @@
 - pkg:cargo/cano-macros@0.14.0
 - pkg:cargo/cano-macros@0.15.0
 - pkg:cargo/cano-macros@0.15.1
+- pkg:cargo/cano-macros@0.15.2
+- pkg:cargo/cano-macros@0.15.3
+- pkg:cargo/cano-macros@0.15.4
+- pkg:cargo/cano-macros@0.16.0
+- pkg:cargo/cano-macros@0.17.0
