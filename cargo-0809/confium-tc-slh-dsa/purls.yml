@@ -2,6 +2,8 @@
 - pkg:cargo/confium-tc-slh-dsa@0.10.11
 - pkg:cargo/confium-tc-slh-dsa@0.10.12
 - pkg:cargo/confium-tc-slh-dsa@0.10.13
+- pkg:cargo/confium-tc-slh-dsa@0.10.14
+- pkg:cargo/confium-tc-slh-dsa@0.10.15
 - pkg:cargo/confium-tc-slh-dsa@0.10.3
 - pkg:cargo/confium-tc-slh-dsa@0.10.4
 - pkg:cargo/confium-tc-slh-dsa@0.10.5
