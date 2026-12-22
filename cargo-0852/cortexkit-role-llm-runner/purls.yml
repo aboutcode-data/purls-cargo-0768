@@ -39,7 +39,14 @@
 - pkg:cargo/cortexkit-role-llm-runner@0.10.44
 - pkg:cargo/cortexkit-role-llm-runner@0.10.45
 - pkg:cargo/cortexkit-role-llm-runner@0.10.46
+- pkg:cargo/cortexkit-role-llm-runner@0.10.47
+- pkg:cargo/cortexkit-role-llm-runner@0.10.48
+- pkg:cargo/cortexkit-role-llm-runner@0.10.49
 - pkg:cargo/cortexkit-role-llm-runner@0.10.5
+- pkg:cargo/cortexkit-role-llm-runner@0.10.51
+- pkg:cargo/cortexkit-role-llm-runner@0.10.52
+- pkg:cargo/cortexkit-role-llm-runner@0.10.53
+- pkg:cargo/cortexkit-role-llm-runner@0.10.54
 - pkg:cargo/cortexkit-role-llm-runner@0.10.6
 - pkg:cargo/cortexkit-role-llm-runner@0.10.7
 - pkg:cargo/cortexkit-role-llm-runner@0.10.8
