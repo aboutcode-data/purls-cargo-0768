@@ -6,3 +6,4 @@
 - pkg:cargo/rustbridge-consumer@2.0.0
 - pkg:cargo/rustbridge-consumer@3.0.0
 - pkg:cargo/rustbridge-consumer@3.1.0
+- pkg:cargo/rustbridge-consumer@3.1.1
