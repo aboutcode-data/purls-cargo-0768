@@ -130,3 +130,4 @@
 - pkg:cargo/forc-client@0.71.3
 - pkg:cargo/forc-client@0.71.5
 - pkg:cargo/forc-client@0.71.6
+- pkg:cargo/forc-client@0.71.7
