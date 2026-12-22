@@ -16,3 +16,4 @@
 - pkg:cargo/qpdf-sys@0.3.6
 - pkg:cargo/qpdf-sys@0.3.7
 - pkg:cargo/qpdf-sys@0.3.8
+- pkg:cargo/qpdf-sys@0.3.9
