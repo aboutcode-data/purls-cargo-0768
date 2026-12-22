@@ -18,3 +18,4 @@
 - pkg:cargo/vantage-rhai@1.6.2
 - pkg:cargo/vantage-rhai@1.6.3
 - pkg:cargo/vantage-rhai@1.7.0
+- pkg:cargo/vantage-rhai@1.8.0
