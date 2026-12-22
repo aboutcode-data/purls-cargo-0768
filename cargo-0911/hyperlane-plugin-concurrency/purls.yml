@@ -19,3 +19,4 @@
 - pkg:cargo/hyperlane-plugin-concurrency@23.9.0
 - pkg:cargo/hyperlane-plugin-concurrency@24.0.0
 - pkg:cargo/hyperlane-plugin-concurrency@24.0.1
+- pkg:cargo/hyperlane-plugin-concurrency@24.0.2
