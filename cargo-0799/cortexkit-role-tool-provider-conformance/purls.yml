@@ -51,6 +51,8 @@
 - pkg:cargo/cortexkit-role-tool-provider-conformance@0.15.41
 - pkg:cargo/cortexkit-role-tool-provider-conformance@0.15.43
 - pkg:cargo/cortexkit-role-tool-provider-conformance@0.15.44
+- pkg:cargo/cortexkit-role-tool-provider-conformance@0.15.45
+- pkg:cargo/cortexkit-role-tool-provider-conformance@0.15.46
 - pkg:cargo/cortexkit-role-tool-provider-conformance@0.15.5
 - pkg:cargo/cortexkit-role-tool-provider-conformance@0.15.6
 - pkg:cargo/cortexkit-role-tool-provider-conformance@0.15.7
