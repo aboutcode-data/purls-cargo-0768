@@ -20,3 +20,5 @@
 - pkg:cargo/airs-cli@9.5.0
 - pkg:cargo/airs-cli@9.6.0
 - pkg:cargo/airs-cli@9.7.0
+- pkg:cargo/airs-cli@9.8.0
+- pkg:cargo/airs-cli@9.8.1
