@@ -48,3 +48,4 @@
 - pkg:cargo/miden-client-sqlite-store@0.19.0
 - pkg:cargo/miden-client-sqlite-store@0.19.1
 - pkg:cargo/miden-client-sqlite-store@0.19.2
+- pkg:cargo/miden-client-sqlite-store@1.0.0-rc.1
