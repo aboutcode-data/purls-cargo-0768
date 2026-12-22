@@ -2,3 +2,4 @@
 - pkg:cargo/bitferret-cli@1.1.0
 - pkg:cargo/bitferret-cli@1.1.1
 - pkg:cargo/bitferret-cli@1.1.2
+- pkg:cargo/bitferret-cli@2.0.0
