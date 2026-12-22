@@ -1,5 +1,7 @@
 - pkg:cargo/cargo@0.0.1
 - pkg:cargo/cargo@0.10.0
+- pkg:cargo/cargo@0.100.0
+- pkg:cargo/cargo@0.101.0
 - pkg:cargo/cargo@0.11.0
 - pkg:cargo/cargo@0.12.0
 - pkg:cargo/cargo@0.13.0
@@ -114,3 +116,4 @@
 - pkg:cargo/cargo@0.97.1
 - pkg:cargo/cargo@0.97.2
 - pkg:cargo/cargo@0.98.0
+- pkg:cargo/cargo@0.99.0
