@@ -32,3 +32,4 @@
 - pkg:cargo/color-log@12.2.0
 - pkg:cargo/color-log@12.3.0
 - pkg:cargo/color-log@13.0.0
+- pkg:cargo/color-log@14.0.0
