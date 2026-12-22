@@ -19,3 +19,4 @@
 - pkg:cargo/ebman@0.48.0
 - pkg:cargo/ebman@0.49.0
 - pkg:cargo/ebman@0.50.0
+- pkg:cargo/ebman@0.50.1
