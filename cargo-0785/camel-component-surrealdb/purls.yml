@@ -56,3 +56,5 @@
 - pkg:cargo/camel-component-surrealdb@0.70.0
 - pkg:cargo/camel-component-surrealdb@0.71.0
 - pkg:cargo/camel-component-surrealdb@0.72.0
+- pkg:cargo/camel-component-surrealdb@0.73.0
+- pkg:cargo/camel-component-surrealdb@0.74.0

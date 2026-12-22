@@ -49,3 +49,5 @@
 - pkg:cargo/camel-language-minijinja@0.70.0
 - pkg:cargo/camel-language-minijinja@0.71.0
 - pkg:cargo/camel-language-minijinja@0.72.0
+- pkg:cargo/camel-language-minijinja@0.73.0
+- pkg:cargo/camel-language-minijinja@0.74.0
