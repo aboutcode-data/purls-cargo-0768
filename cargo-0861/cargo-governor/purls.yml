@@ -12,3 +12,4 @@
 - pkg:cargo/cargo-governor@2.0.0
 - pkg:cargo/cargo-governor@2.0.2
 - pkg:cargo/cargo-governor@2.0.3
+- pkg:cargo/cargo-governor@3.0.0

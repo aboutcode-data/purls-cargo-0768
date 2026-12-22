@@ -1,1 +1,3 @@
+- pkg:cargo/cargo-cgp-driver@0.1.0
 - pkg:cargo/cargo-cgp-driver@0.1.0-alpha
+- pkg:cargo/cargo-cgp-driver@0.1.0-prerelease
