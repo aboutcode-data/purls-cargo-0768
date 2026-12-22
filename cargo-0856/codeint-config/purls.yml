@@ -12,3 +12,4 @@
 - pkg:cargo/codeint-config@0.13.2
 - pkg:cargo/codeint-config@0.13.3
 - pkg:cargo/codeint-config@0.13.4
+- pkg:cargo/codeint-config@0.14.0
