@@ -24,6 +24,11 @@
 - pkg:cargo/atman-proto@1.23.0
 - pkg:cargo/atman-proto@1.24.0
 - pkg:cargo/atman-proto@1.25.1
+- pkg:cargo/atman-proto@1.26.0
+- pkg:cargo/atman-proto@1.27.0
+- pkg:cargo/atman-proto@1.27.1
+- pkg:cargo/atman-proto@1.28.0
+- pkg:cargo/atman-proto@1.29.0
 - pkg:cargo/atman-proto@1.3.0
 - pkg:cargo/atman-proto@1.4.0
 - pkg:cargo/atman-proto@1.5.0
