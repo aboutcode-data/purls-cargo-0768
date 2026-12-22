@@ -8,3 +8,6 @@
 - pkg:cargo/cargo-alias-exec@0.2.3
 - pkg:cargo/cargo-alias-exec@0.2.4
 - pkg:cargo/cargo-alias-exec@0.3.0
+- pkg:cargo/cargo-alias-exec@0.3.1
+- pkg:cargo/cargo-alias-exec@0.3.2
+- pkg:cargo/cargo-alias-exec@0.3.3
