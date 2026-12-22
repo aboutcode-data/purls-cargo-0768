@@ -4,6 +4,7 @@
 - pkg:cargo/fork-tree@12.0.0
 - pkg:cargo/fork-tree@13.0.0
 - pkg:cargo/fork-tree@13.0.1
+- pkg:cargo/fork-tree@14.0.0
 - pkg:cargo/fork-tree@2.0.0
 - pkg:cargo/fork-tree@2.0.0-alpha.2
 - pkg:cargo/fork-tree@2.0.0-alpha.3
