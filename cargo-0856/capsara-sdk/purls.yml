@@ -1,3 +1,4 @@
 - pkg:cargo/capsara-sdk@2.0.1
 - pkg:cargo/capsara-sdk@3.0.0
 - pkg:cargo/capsara-sdk@3.1.0
+- pkg:cargo/capsara-sdk@3.2.0
