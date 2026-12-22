@@ -31,3 +31,4 @@
 - pkg:cargo/miden-confidential-contracts@0.19.1
 - pkg:cargo/miden-confidential-contracts@0.20.0
 - pkg:cargo/miden-confidential-contracts@0.21.0
+- pkg:cargo/miden-confidential-contracts@0.22.0
