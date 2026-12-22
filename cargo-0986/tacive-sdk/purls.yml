@@ -5,3 +5,5 @@
 - pkg:cargo/tacive-sdk@0.1.7
 - pkg:cargo/tacive-sdk@0.1.8
 - pkg:cargo/tacive-sdk@0.1.9
+- pkg:cargo/tacive-sdk@0.2.0
+- pkg:cargo/tacive-sdk@0.2.1
