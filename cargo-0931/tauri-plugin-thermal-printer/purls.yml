@@ -14,3 +14,4 @@
 - pkg:cargo/tauri-plugin-thermal-printer@2.1.4
 - pkg:cargo/tauri-plugin-thermal-printer@2.1.5
 - pkg:cargo/tauri-plugin-thermal-printer@2.1.6
+- pkg:cargo/tauri-plugin-thermal-printer@2.2.0
