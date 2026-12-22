@@ -3,3 +3,4 @@
 - pkg:cargo/nlr-assemble@1.3.2
 - pkg:cargo/nlr-assemble@1.4.0
 - pkg:cargo/nlr-assemble@1.6.0
+- pkg:cargo/nlr-assemble@2.1.0
