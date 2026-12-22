@@ -56,6 +56,7 @@
 - pkg:cargo/unpopped-cpu-c@0.143.12
 - pkg:cargo/unpopped-cpu-c@0.143.7
 - pkg:cargo/unpopped-cpu-c@0.15.0
+- pkg:cargo/unpopped-cpu-c@0.152.1
 - pkg:cargo/unpopped-cpu-c@0.16.0
 - pkg:cargo/unpopped-cpu-c@0.17.1
 - pkg:cargo/unpopped-cpu-c@0.17.3
