@@ -12,3 +12,4 @@
 - pkg:cargo/bumpthis@0.7.0
 - pkg:cargo/bumpthis@0.7.1
 - pkg:cargo/bumpthis@0.8.0
+- pkg:cargo/bumpthis@0.9.0
