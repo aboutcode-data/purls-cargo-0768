@@ -1,1 +1,2 @@
 - pkg:cargo/cargo-orphan-gc@0.1.0
+- pkg:cargo/cargo-orphan-gc@0.8.28
