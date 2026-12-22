@@ -5,3 +5,5 @@
 - pkg:cargo/coordinode-session@0.13.0
 - pkg:cargo/coordinode-session@0.14.0
 - pkg:cargo/coordinode-session@0.15.0
+- pkg:cargo/coordinode-session@0.17.0
+- pkg:cargo/coordinode-session@0.18.0
