@@ -1,4 +1,5 @@
 - pkg:cargo/product-os-log-trace@0.0.1
+- pkg:cargo/product-os-log-trace@0.0.10
 - pkg:cargo/product-os-log-trace@0.0.2
 - pkg:cargo/product-os-log-trace@0.0.5
 - pkg:cargo/product-os-log-trace@0.0.6
