@@ -13,6 +13,7 @@
 - pkg:cargo/skippy-ffi@0.80.14
 - pkg:cargo/skippy-ffi@0.80.16
 - pkg:cargo/skippy-ffi@0.80.17
+- pkg:cargo/skippy-ffi@0.80.18
 - pkg:cargo/skippy-ffi@0.80.3
 - pkg:cargo/skippy-ffi@0.80.4
 - pkg:cargo/skippy-ffi@0.80.5
