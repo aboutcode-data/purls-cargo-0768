@@ -5,3 +5,4 @@
 - pkg:cargo/shared-compute-workspace@1.0.4
 - pkg:cargo/shared-compute-workspace@1.0.5
 - pkg:cargo/shared-compute-workspace@1.0.6
+- pkg:cargo/shared-compute-workspace@1.1.0
