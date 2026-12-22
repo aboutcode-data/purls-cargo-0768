@@ -14,3 +14,4 @@
 - pkg:cargo/rustbridge-cli@2.0.0
 - pkg:cargo/rustbridge-cli@3.0.0
 - pkg:cargo/rustbridge-cli@3.1.0
+- pkg:cargo/rustbridge-cli@3.1.1
