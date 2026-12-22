@@ -5,6 +5,7 @@
 - pkg:cargo/atomic-movegen@2.1.0
 - pkg:cargo/atomic-movegen@2.10.0
 - pkg:cargo/atomic-movegen@2.11.0
+- pkg:cargo/atomic-movegen@2.11.1
 - pkg:cargo/atomic-movegen@2.2.0
 - pkg:cargo/atomic-movegen@2.3.0
 - pkg:cargo/atomic-movegen@2.3.1
