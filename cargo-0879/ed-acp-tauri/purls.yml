@@ -10,3 +10,5 @@
 - pkg:cargo/ed-acp-tauri@1.6.0
 - pkg:cargo/ed-acp-tauri@1.6.1
 - pkg:cargo/ed-acp-tauri@1.7.0
+- pkg:cargo/ed-acp-tauri@1.8.0
+- pkg:cargo/ed-acp-tauri@1.9.0
