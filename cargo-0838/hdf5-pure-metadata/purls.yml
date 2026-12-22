@@ -1,1 +1,2 @@
 - pkg:cargo/hdf5-pure-metadata@0.0.0
+- pkg:cargo/hdf5-pure-metadata@0.49.0-rc.1
