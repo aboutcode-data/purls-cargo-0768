@@ -89,5 +89,6 @@
 - pkg:cargo/snora@0.71.0
 - pkg:cargo/snora@0.72.0
 - pkg:cargo/snora@0.73.0
+- pkg:cargo/snora@0.74.0
 - pkg:cargo/snora@0.8.0
 - pkg:cargo/snora@0.9.0
