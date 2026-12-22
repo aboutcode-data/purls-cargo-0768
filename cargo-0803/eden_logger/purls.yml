@@ -1,3 +1,4 @@
 - pkg:cargo/eden_logger@0.1.0
 - pkg:cargo/eden_logger@0.1.1
 - pkg:cargo/eden_logger@0.1.2
+- pkg:cargo/eden_logger@0.2.0
