@@ -1,3 +1,5 @@
 - pkg:cargo/arm-sysregs-aarch32@0.4.0
 - pkg:cargo/arm-sysregs-aarch32@0.5.1
 - pkg:cargo/arm-sysregs-aarch32@0.5.2
+- pkg:cargo/arm-sysregs-aarch32@0.6.0
+- pkg:cargo/arm-sysregs-aarch32@0.6.1
