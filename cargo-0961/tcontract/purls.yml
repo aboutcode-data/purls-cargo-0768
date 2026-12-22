@@ -15,6 +15,9 @@
 - pkg:cargo/tcontract@0.2.3
 - pkg:cargo/tcontract@0.2.4
 - pkg:cargo/tcontract@0.20.0
+- pkg:cargo/tcontract@0.21.0
+- pkg:cargo/tcontract@0.22.0
+- pkg:cargo/tcontract@0.23.0
 - pkg:cargo/tcontract@0.3.0
 - pkg:cargo/tcontract@0.3.1
 - pkg:cargo/tcontract@0.3.2
