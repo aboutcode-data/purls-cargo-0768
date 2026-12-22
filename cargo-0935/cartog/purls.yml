@@ -67,6 +67,17 @@
 - pkg:cargo/cartog@0.32.0
 - pkg:cargo/cartog@0.32.1
 - pkg:cargo/cartog@0.32.2
+- pkg:cargo/cartog@0.33.0
+- pkg:cargo/cartog@0.34.0
+- pkg:cargo/cartog@0.34.1
+- pkg:cargo/cartog@0.34.2
+- pkg:cargo/cartog@0.35.0
+- pkg:cargo/cartog@0.35.1
+- pkg:cargo/cartog@0.36.0
+- pkg:cargo/cartog@0.36.1
+- pkg:cargo/cartog@0.36.2
+- pkg:cargo/cartog@0.37.0
+- pkg:cargo/cartog@0.38.0
 - pkg:cargo/cartog@0.4.3
 - pkg:cargo/cartog@0.4.4
 - pkg:cargo/cartog@0.4.5
