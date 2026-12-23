@@ -55,3 +55,4 @@
 - pkg:cargo/optris-sdk@12.0.7
 - pkg:cargo/optris-sdk@12.0.8
 - pkg:cargo/optris-sdk@12.0.9
+- pkg:cargo/optris-sdk@12.1.7
