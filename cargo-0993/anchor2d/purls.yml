@@ -2,6 +2,8 @@
 - pkg:cargo/anchor2d@0.1.11
 - pkg:cargo/anchor2d@0.1.12
 - pkg:cargo/anchor2d@0.1.13
+- pkg:cargo/anchor2d@0.1.14
+- pkg:cargo/anchor2d@0.1.15
 - pkg:cargo/anchor2d@0.1.5
 - pkg:cargo/anchor2d@0.1.6
 - pkg:cargo/anchor2d@0.1.7
