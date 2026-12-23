@@ -1,3 +1,4 @@
 - pkg:cargo/runmat-cpu-execution@0.7.1
 - pkg:cargo/runmat-cpu-execution@0.7.5
 - pkg:cargo/runmat-cpu-execution@0.7.6
+- pkg:cargo/runmat-cpu-execution@0.7.7
