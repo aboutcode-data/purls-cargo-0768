@@ -8,3 +8,4 @@
 - pkg:cargo/downbeat-macros@0.6.0
 - pkg:cargo/downbeat-macros@0.6.1
 - pkg:cargo/downbeat-macros@0.6.2
+- pkg:cargo/downbeat-macros@0.7.0
