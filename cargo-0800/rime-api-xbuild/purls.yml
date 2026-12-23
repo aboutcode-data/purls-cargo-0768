@@ -2,3 +2,4 @@
 - pkg:cargo/rime-api-xbuild@0.14.0
 - pkg:cargo/rime-api-xbuild@0.15.0
 - pkg:cargo/rime-api-xbuild@0.15.1
+- pkg:cargo/rime-api-xbuild@0.16.0
