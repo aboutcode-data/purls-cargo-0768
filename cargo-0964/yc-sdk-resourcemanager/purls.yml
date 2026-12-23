@@ -1,3 +1,4 @@
 - pkg:cargo/yc-sdk-resourcemanager@0.1.0
 - pkg:cargo/yc-sdk-resourcemanager@0.1.0-rc.0
 - pkg:cargo/yc-sdk-resourcemanager@0.2.0
+- pkg:cargo/yc-sdk-resourcemanager@0.2.1

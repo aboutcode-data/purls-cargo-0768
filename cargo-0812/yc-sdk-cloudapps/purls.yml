@@ -1,3 +1,4 @@
 - pkg:cargo/yc-sdk-cloudapps@0.1.0
 - pkg:cargo/yc-sdk-cloudapps@0.1.0-rc.0
 - pkg:cargo/yc-sdk-cloudapps@0.2.0
+- pkg:cargo/yc-sdk-cloudapps@0.2.1
