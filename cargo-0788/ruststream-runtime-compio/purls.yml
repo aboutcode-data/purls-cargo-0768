@@ -1,3 +1,4 @@
+- pkg:cargo/ruststream-runtime-compio@0.8.0
 - pkg:cargo/ruststream-runtime-compio@0.8.0-rc.1
 - pkg:cargo/ruststream-runtime-compio@0.8.0-rc.2
 - pkg:cargo/ruststream-runtime-compio@0.8.0-rc.3
