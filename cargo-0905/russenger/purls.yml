@@ -11,6 +11,7 @@
 - pkg:cargo/russenger@0.3.0-rc
 - pkg:cargo/russenger@0.3.1
 - pkg:cargo/russenger@0.3.1-rc
+- pkg:cargo/russenger@0.3.2
 - pkg:cargo/russenger@0.3.2-rc
 - pkg:cargo/russenger@0.3.3-rc
 - pkg:cargo/russenger@0.3.4-rc

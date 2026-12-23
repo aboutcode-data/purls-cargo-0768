@@ -56,3 +56,4 @@
 - pkg:cargo/russell_tensor@5.8.1
 - pkg:cargo/russell_tensor@6.0.0
 - pkg:cargo/russell_tensor@6.1.0
+- pkg:cargo/russell_tensor@6.2.0
