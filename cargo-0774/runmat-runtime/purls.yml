@@ -26,3 +26,4 @@
 - pkg:cargo/runmat-runtime@0.6.2
 - pkg:cargo/runmat-runtime@0.7.5
 - pkg:cargo/runmat-runtime@0.7.6
+- pkg:cargo/runmat-runtime@0.7.7
