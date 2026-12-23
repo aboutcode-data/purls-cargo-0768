@@ -1,1 +1,2 @@
 - pkg:cargo/mzd-boot-kexec@0.4.0
+- pkg:cargo/mzd-boot-kexec@0.4.1
