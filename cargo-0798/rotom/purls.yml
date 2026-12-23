@@ -27,6 +27,7 @@
 - pkg:cargo/rotom@1.5.20
 - pkg:cargo/rotom@1.5.21
 - pkg:cargo/rotom@1.5.26
+- pkg:cargo/rotom@1.5.27
 - pkg:cargo/rotom@1.5.3
 - pkg:cargo/rotom@1.5.4
 - pkg:cargo/rotom@1.5.5
