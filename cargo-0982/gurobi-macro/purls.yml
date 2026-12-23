@@ -1,3 +1,4 @@
 - pkg:cargo/gurobi-macro@1.0.0
 - pkg:cargo/gurobi-macro@1.1.0
 - pkg:cargo/gurobi-macro@1.2.0
+- pkg:cargo/gurobi-macro@2.0.0
