@@ -10,3 +10,4 @@
 - pkg:cargo/lmflow@0.5.1
 - pkg:cargo/lmflow@0.7.0
 - pkg:cargo/lmflow@0.8.0
+- pkg:cargo/lmflow@0.9.0
