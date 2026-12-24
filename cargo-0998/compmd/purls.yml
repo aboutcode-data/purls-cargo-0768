@@ -27,3 +27,4 @@
 - pkg:cargo/compmd@1.2.1
 - pkg:cargo/compmd@1.3.0
 - pkg:cargo/compmd@1.4.0
+- pkg:cargo/compmd@1.5.0
