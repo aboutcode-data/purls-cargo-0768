@@ -1,1 +1,2 @@
 - pkg:cargo/ergo-aeron@0.1.0%2Baeron.1.54.4
+- pkg:cargo/ergo-aeron@0.1.1%2Baeron.1.54.4
