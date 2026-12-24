@@ -66,3 +66,4 @@
 - pkg:cargo/cosmolkit-core@0.6.6-rc.4
 - pkg:cargo/cosmolkit-core@0.6.6-rc.5
 - pkg:cargo/cosmolkit-core@0.6.6-rc.6
+- pkg:cargo/cosmolkit-core@0.6.7-rc.1
