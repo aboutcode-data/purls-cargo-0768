@@ -3,3 +3,4 @@
 - pkg:cargo/artemis-axum@0.1.0-alpha.3
 - pkg:cargo/artemis-axum@0.1.0-alpha.4
 - pkg:cargo/artemis-axum@0.1.0-beta.1
+- pkg:cargo/artemis-axum@0.1.0-rc.1
