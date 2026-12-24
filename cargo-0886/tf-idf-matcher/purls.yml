@@ -12,3 +12,6 @@
 - pkg:cargo/tf-idf-matcher@0.2.8
 - pkg:cargo/tf-idf-matcher@0.2.9
 - pkg:cargo/tf-idf-matcher@0.3.0
+- pkg:cargo/tf-idf-matcher@0.4.0
+- pkg:cargo/tf-idf-matcher@0.4.1
+- pkg:cargo/tf-idf-matcher@0.4.2
