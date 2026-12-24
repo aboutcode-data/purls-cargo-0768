@@ -40,3 +40,5 @@
 - pkg:cargo/cortexkit-role-compaction@0.5.2
 - pkg:cargo/cortexkit-role-compaction@0.5.3
 - pkg:cargo/cortexkit-role-compaction@0.5.4
+- pkg:cargo/cortexkit-role-compaction@0.5.5
+- pkg:cargo/cortexkit-role-compaction@0.5.6
