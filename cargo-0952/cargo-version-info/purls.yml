@@ -78,6 +78,9 @@
 - pkg:cargo/cargo-version-info@1.0.65
 - pkg:cargo/cargo-version-info@1.0.66
 - pkg:cargo/cargo-version-info@1.0.67
+- pkg:cargo/cargo-version-info@1.0.68
+- pkg:cargo/cargo-version-info@1.0.69
 - pkg:cargo/cargo-version-info@1.0.7
+- pkg:cargo/cargo-version-info@1.0.70
 - pkg:cargo/cargo-version-info@1.0.8
 - pkg:cargo/cargo-version-info@1.0.9
