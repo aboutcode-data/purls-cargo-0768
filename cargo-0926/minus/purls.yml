@@ -62,3 +62,4 @@
 - pkg:cargo/minus@5.7.2
 - pkg:cargo/minus@5.8.0
 - pkg:cargo/minus@5.9.0
+- pkg:cargo/minus@6.0.0
