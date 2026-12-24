@@ -5,3 +5,4 @@
 - pkg:cargo/zbus-secret-service-keyring-store@0.3.0
 - pkg:cargo/zbus-secret-service-keyring-store@1.0.0
 - pkg:cargo/zbus-secret-service-keyring-store@1.0.1
+- pkg:cargo/zbus-secret-service-keyring-store@2.0.0
