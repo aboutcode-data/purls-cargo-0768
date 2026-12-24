@@ -1,1 +1,2 @@
 - pkg:cargo/const-args-derive@0.0.3
+- pkg:cargo/const-args-derive@0.0.4
