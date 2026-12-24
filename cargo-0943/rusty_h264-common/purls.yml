@@ -25,3 +25,4 @@
 - pkg:cargo/rusty_h264-common@0.8.0
 - pkg:cargo/rusty_h264-common@0.9.0
 - pkg:cargo/rusty_h264-common@0.9.1
+- pkg:cargo/rusty_h264-common@1.0.0
