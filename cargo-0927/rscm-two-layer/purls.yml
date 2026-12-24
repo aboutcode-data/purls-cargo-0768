@@ -1,3 +1,11 @@
+- pkg:cargo/rscm-two-layer@0.10.0
+- pkg:cargo/rscm-two-layer@0.11.0
 - pkg:cargo/rscm-two-layer@0.4.0
 - pkg:cargo/rscm-two-layer@0.4.1
 - pkg:cargo/rscm-two-layer@0.5.0
+- pkg:cargo/rscm-two-layer@0.6.0
+- pkg:cargo/rscm-two-layer@0.6.1
+- pkg:cargo/rscm-two-layer@0.7.0
+- pkg:cargo/rscm-two-layer@0.8.0
+- pkg:cargo/rscm-two-layer@0.9.0
+- pkg:cargo/rscm-two-layer@0.9.1
