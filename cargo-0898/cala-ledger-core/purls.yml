@@ -8,3 +8,6 @@
 - pkg:cargo/cala-ledger-core@0.40.1
 - pkg:cargo/cala-ledger-core@0.40.2
 - pkg:cargo/cala-ledger-core@0.40.3
+- pkg:cargo/cala-ledger-core@0.40.4
+- pkg:cargo/cala-ledger-core@0.40.5
+- pkg:cargo/cala-ledger-core@0.40.6
