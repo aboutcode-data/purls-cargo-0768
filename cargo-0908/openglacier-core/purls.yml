@@ -7,6 +7,7 @@
 - pkg:cargo/openglacier-core@2.0.0
 - pkg:cargo/openglacier-core@2.0.1
 - pkg:cargo/openglacier-core@2.0.11
+- pkg:cargo/openglacier-core@2.0.12
 - pkg:cargo/openglacier-core@2.0.2
 - pkg:cargo/openglacier-core@2.0.3
 - pkg:cargo/openglacier-core@2.0.4
