@@ -1,1 +1,4 @@
 - pkg:cargo/dune-draw@0.11.0
+- pkg:cargo/dune-draw@0.11.1
+- pkg:cargo/dune-draw@0.12.0
+- pkg:cargo/dune-draw@0.12.1
