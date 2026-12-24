@@ -1,2 +1,3 @@
 - pkg:cargo/olang-ext-macros@1.1.2
 - pkg:cargo/olang-ext-macros@1.1.3
+- pkg:cargo/olang-ext-macros@1.2.0
