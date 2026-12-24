@@ -5,3 +5,4 @@
 - pkg:cargo/flashraw-cli@0.5.3
 - pkg:cargo/flashraw-cli@0.6.0
 - pkg:cargo/flashraw-cli@0.7.0
+- pkg:cargo/flashraw-cli@0.7.1
