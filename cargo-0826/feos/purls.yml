@@ -6,6 +6,8 @@
 - pkg:cargo/feos@0.10.4
 - pkg:cargo/feos@0.10.5
 - pkg:cargo/feos@0.11.0
+- pkg:cargo/feos@0.11.1
+- pkg:cargo/feos@0.12.0
 - pkg:cargo/feos@0.3.0
 - pkg:cargo/feos@0.4.0
 - pkg:cargo/feos@0.4.1
