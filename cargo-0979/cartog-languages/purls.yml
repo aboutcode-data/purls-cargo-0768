@@ -65,5 +65,7 @@
 - pkg:cargo/cartog-languages@0.36.2
 - pkg:cargo/cartog-languages@0.37.0
 - pkg:cargo/cartog-languages@0.38.0
+- pkg:cargo/cartog-languages@0.39.0
+- pkg:cargo/cartog-languages@0.40.0
 - pkg:cargo/cartog-languages@0.9.3
 - pkg:cargo/cartog-languages@0.9.4
