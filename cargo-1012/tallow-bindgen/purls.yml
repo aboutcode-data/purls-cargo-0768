@@ -1,1 +1,2 @@
 - pkg:cargo/tallow-bindgen@0.1.0
+- pkg:cargo/tallow-bindgen@0.1.1
