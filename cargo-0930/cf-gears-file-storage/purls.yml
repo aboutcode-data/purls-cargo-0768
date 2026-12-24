@@ -21,3 +21,4 @@
 - pkg:cargo/cf-gears-file-storage@0.5.1
 - pkg:cargo/cf-gears-file-storage@0.5.2
 - pkg:cargo/cf-gears-file-storage@0.5.3
+- pkg:cargo/cf-gears-file-storage@0.5.4
