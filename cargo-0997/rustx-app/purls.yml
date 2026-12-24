@@ -9,3 +9,5 @@
 - pkg:cargo/rustx-app@0.5.3
 - pkg:cargo/rustx-app@0.6.0
 - pkg:cargo/rustx-app@0.6.1
+- pkg:cargo/rustx-app@0.7.0
+- pkg:cargo/rustx-app@0.7.1
