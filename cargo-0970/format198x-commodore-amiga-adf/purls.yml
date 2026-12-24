@@ -2,6 +2,11 @@
 - pkg:cargo/format198x-commodore-amiga-adf@0.2.3
 - pkg:cargo/format198x-commodore-amiga-adf@0.3.0
 - pkg:cargo/format198x-commodore-amiga-adf@0.3.1
+- pkg:cargo/format198x-commodore-amiga-adf@0.3.10
+- pkg:cargo/format198x-commodore-amiga-adf@0.3.11
+- pkg:cargo/format198x-commodore-amiga-adf@0.3.12
+- pkg:cargo/format198x-commodore-amiga-adf@0.3.13
+- pkg:cargo/format198x-commodore-amiga-adf@0.3.14
 - pkg:cargo/format198x-commodore-amiga-adf@0.3.2
 - pkg:cargo/format198x-commodore-amiga-adf@0.3.3
 - pkg:cargo/format198x-commodore-amiga-adf@0.3.4
@@ -9,3 +14,4 @@
 - pkg:cargo/format198x-commodore-amiga-adf@0.3.6
 - pkg:cargo/format198x-commodore-amiga-adf@0.3.7
 - pkg:cargo/format198x-commodore-amiga-adf@0.3.8
+- pkg:cargo/format198x-commodore-amiga-adf@0.3.9
