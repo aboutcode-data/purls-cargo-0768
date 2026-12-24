@@ -19,3 +19,5 @@
 - pkg:cargo/tam-daemon@0.7.2
 - pkg:cargo/tam-daemon@0.7.3
 - pkg:cargo/tam-daemon@0.7.4
+- pkg:cargo/tam-daemon@0.8.0
+- pkg:cargo/tam-daemon@0.9.0
