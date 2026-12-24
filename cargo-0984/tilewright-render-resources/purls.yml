@@ -3,6 +3,14 @@
 - pkg:cargo/tilewright-render-resources@0.15.0
 - pkg:cargo/tilewright-render-resources@0.16.0
 - pkg:cargo/tilewright-render-resources@0.21.0
+- pkg:cargo/tilewright-render-resources@0.22.0
+- pkg:cargo/tilewright-render-resources@0.22.1
+- pkg:cargo/tilewright-render-resources@0.22.2
+- pkg:cargo/tilewright-render-resources@0.23.0
+- pkg:cargo/tilewright-render-resources@0.24.0
+- pkg:cargo/tilewright-render-resources@0.25.0
+- pkg:cargo/tilewright-render-resources@0.25.1
+- pkg:cargo/tilewright-render-resources@0.26.0
 - pkg:cargo/tilewright-render-resources@0.5.1
 - pkg:cargo/tilewright-render-resources@0.6.0
 - pkg:cargo/tilewright-render-resources@0.6.1
