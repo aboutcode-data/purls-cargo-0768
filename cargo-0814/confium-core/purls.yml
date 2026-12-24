@@ -6,6 +6,10 @@
 - pkg:cargo/confium-core@0.10.13
 - pkg:cargo/confium-core@0.10.14
 - pkg:cargo/confium-core@0.10.15
+- pkg:cargo/confium-core@0.10.16
+- pkg:cargo/confium-core@0.10.17
+- pkg:cargo/confium-core@0.10.18
+- pkg:cargo/confium-core@0.10.19
 - pkg:cargo/confium-core@0.10.2
 - pkg:cargo/confium-core@0.10.3
 - pkg:cargo/confium-core@0.10.4
