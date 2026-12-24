@@ -21,6 +21,7 @@
 - pkg:cargo/quip-solver-core@0.0.17
 - pkg:cargo/quip-solver-core@0.0.17-rc1
 - pkg:cargo/quip-solver-core@0.0.17-rc2
+- pkg:cargo/quip-solver-core@0.0.18
 - pkg:cargo/quip-solver-core@0.0.18-rc2
 - pkg:cargo/quip-solver-core@0.0.2
 - pkg:cargo/quip-solver-core@0.0.2-rc1
