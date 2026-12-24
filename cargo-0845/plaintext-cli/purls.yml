@@ -3,4 +3,5 @@
 - pkg:cargo/plaintext-cli@0.1.12
 - pkg:cargo/plaintext-cli@0.1.13
 - pkg:cargo/plaintext-cli@0.1.15
+- pkg:cargo/plaintext-cli@0.1.16
 - pkg:cargo/plaintext-cli@0.1.8
