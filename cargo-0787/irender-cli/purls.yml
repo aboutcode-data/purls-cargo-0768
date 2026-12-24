@@ -15,6 +15,8 @@
 - pkg:cargo/irender-cli@0.18.0
 - pkg:cargo/irender-cli@0.19.0
 - pkg:cargo/irender-cli@0.2.0
+- pkg:cargo/irender-cli@0.20.0
+- pkg:cargo/irender-cli@0.20.1
 - pkg:cargo/irender-cli@0.3.0
 - pkg:cargo/irender-cli@0.4.0
 - pkg:cargo/irender-cli@0.5.0
