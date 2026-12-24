@@ -37,6 +37,11 @@
 - pkg:cargo/cachey@0.16.0
 - pkg:cargo/cachey@0.17.0
 - pkg:cargo/cachey@0.18.0
+- pkg:cargo/cachey@0.19.0
+- pkg:cargo/cachey@0.20.0
+- pkg:cargo/cachey@0.20.1
+- pkg:cargo/cachey@0.21.0
+- pkg:cargo/cachey@0.22.0
 - pkg:cargo/cachey@0.8.4
 - pkg:cargo/cachey@0.9.0
 - pkg:cargo/cachey@0.9.1
