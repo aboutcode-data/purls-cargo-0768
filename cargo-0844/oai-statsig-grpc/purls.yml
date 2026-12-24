@@ -328,3 +328,4 @@
 - pkg:cargo/oai-statsig-grpc@0.47.0
 - pkg:cargo/oai-statsig-grpc@0.48.0
 - pkg:cargo/oai-statsig-grpc@0.50.0
+- pkg:cargo/oai-statsig-grpc@0.51.1
