@@ -9,3 +9,4 @@
 - pkg:cargo/quickjs-jit@0.15.0
 - pkg:cargo/quickjs-jit@0.15.1
 - pkg:cargo/quickjs-jit@0.15.2
+- pkg:cargo/quickjs-jit@0.15.3
