@@ -21,6 +21,8 @@
 - pkg:cargo/plut-cli@2.2.0
 - pkg:cargo/plut-cli@2.20.0
 - pkg:cargo/plut-cli@2.21.0
+- pkg:cargo/plut-cli@2.22.0
+- pkg:cargo/plut-cli@2.22.1
 - pkg:cargo/plut-cli@2.3.0
 - pkg:cargo/plut-cli@2.4.0
 - pkg:cargo/plut-cli@2.5.0
