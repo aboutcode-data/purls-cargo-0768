@@ -43,7 +43,13 @@
 - pkg:cargo/camunda-orchestration-api-client@11.0.0-alpha.35
 - pkg:cargo/camunda-orchestration-api-client@11.0.0-alpha.36
 - pkg:cargo/camunda-orchestration-api-client@11.0.0-alpha.37
+- pkg:cargo/camunda-orchestration-api-client@11.0.0-alpha.38
+- pkg:cargo/camunda-orchestration-api-client@11.0.0-alpha.39
 - pkg:cargo/camunda-orchestration-api-client@11.0.0-alpha.4
+- pkg:cargo/camunda-orchestration-api-client@11.0.0-alpha.40
+- pkg:cargo/camunda-orchestration-api-client@11.0.0-alpha.41
+- pkg:cargo/camunda-orchestration-api-client@11.0.0-alpha.42
+- pkg:cargo/camunda-orchestration-api-client@11.0.0-alpha.43
 - pkg:cargo/camunda-orchestration-api-client@11.0.0-alpha.5
 - pkg:cargo/camunda-orchestration-api-client@11.0.0-alpha.6
 - pkg:cargo/camunda-orchestration-api-client@11.0.0-alpha.7
