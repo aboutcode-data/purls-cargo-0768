@@ -1,1 +1,2 @@
 - pkg:cargo/commonware-cryptography-blake3@0.0.1
+- pkg:cargo/commonware-cryptography-blake3@2026.12.0
