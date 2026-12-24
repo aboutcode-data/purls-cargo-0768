@@ -30,3 +30,4 @@
 - pkg:cargo/runmat-gc-api@0.7.5
 - pkg:cargo/runmat-gc-api@0.7.6
 - pkg:cargo/runmat-gc-api@0.7.7
+- pkg:cargo/runmat-gc-api@0.7.8
