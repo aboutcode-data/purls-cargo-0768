@@ -83,6 +83,15 @@
 - pkg:cargo/quickjs-capi@0.29.0
 - pkg:cargo/quickjs-capi@0.29.1
 - pkg:cargo/quickjs-capi@0.29.10
+- pkg:cargo/quickjs-capi@0.29.11
+- pkg:cargo/quickjs-capi@0.29.12
+- pkg:cargo/quickjs-capi@0.29.13
+- pkg:cargo/quickjs-capi@0.29.14
+- pkg:cargo/quickjs-capi@0.29.15
+- pkg:cargo/quickjs-capi@0.29.16
+- pkg:cargo/quickjs-capi@0.29.17
+- pkg:cargo/quickjs-capi@0.29.18
+- pkg:cargo/quickjs-capi@0.29.19
 - pkg:cargo/quickjs-capi@0.29.2
 - pkg:cargo/quickjs-capi@0.29.3
 - pkg:cargo/quickjs-capi@0.29.4
@@ -91,3 +100,5 @@
 - pkg:cargo/quickjs-capi@0.29.7
 - pkg:cargo/quickjs-capi@0.29.8
 - pkg:cargo/quickjs-capi@0.29.9
+- pkg:cargo/quickjs-capi@1.0.0
+- pkg:cargo/quickjs-capi@1.0.1
