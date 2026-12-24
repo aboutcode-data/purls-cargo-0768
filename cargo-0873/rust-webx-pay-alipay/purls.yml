@@ -5,6 +5,7 @@
 - pkg:cargo/rust-webx-pay-alipay@2.12.0
 - pkg:cargo/rust-webx-pay-alipay@2.13.0
 - pkg:cargo/rust-webx-pay-alipay@2.14.0
+- pkg:cargo/rust-webx-pay-alipay@2.15.0
 - pkg:cargo/rust-webx-pay-alipay@2.7.0
 - pkg:cargo/rust-webx-pay-alipay@2.9.0
 - pkg:cargo/rust-webx-pay-alipay@2.9.1
