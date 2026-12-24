@@ -11,6 +11,15 @@
 - pkg:cargo/rsigma-runtime@0.20.0
 - pkg:cargo/rsigma-runtime@0.21.0
 - pkg:cargo/rsigma-runtime@0.22.0
+- pkg:cargo/rsigma-runtime@0.23.0
+- pkg:cargo/rsigma-runtime@0.24.0
+- pkg:cargo/rsigma-runtime@0.25.0
+- pkg:cargo/rsigma-runtime@0.26.0
+- pkg:cargo/rsigma-runtime@0.27.0
+- pkg:cargo/rsigma-runtime@0.28.0
+- pkg:cargo/rsigma-runtime@0.29.0
+- pkg:cargo/rsigma-runtime@0.30.0
+- pkg:cargo/rsigma-runtime@0.31.0
 - pkg:cargo/rsigma-runtime@0.7.0
 - pkg:cargo/rsigma-runtime@0.8.0
 - pkg:cargo/rsigma-runtime@0.8.1
