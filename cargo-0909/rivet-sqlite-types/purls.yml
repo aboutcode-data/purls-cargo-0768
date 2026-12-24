@@ -35,3 +35,4 @@
 - pkg:cargo/rivet-sqlite-types@3.1.3-rc.1
 - pkg:cargo/rivet-sqlite-types@3.1.4
 - pkg:cargo/rivet-sqlite-types@3.1.4-rc.1
+- pkg:cargo/rivet-sqlite-types@3.1.5
