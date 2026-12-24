@@ -1,3 +1,4 @@
 - pkg:cargo/catchlight-project-file@0.0.0
 - pkg:cargo/catchlight-project-file@0.13.0
 - pkg:cargo/catchlight-project-file@0.14.0
+- pkg:cargo/catchlight-project-file@0.15.0
