@@ -29,3 +29,4 @@
 - pkg:cargo/min_http11_parser@0.4.6
 - pkg:cargo/min_http11_parser@0.4.7
 - pkg:cargo/min_http11_parser@0.4.8
+- pkg:cargo/min_http11_parser@0.4.9
