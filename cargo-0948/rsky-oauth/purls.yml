@@ -1,1 +1,4 @@
 - pkg:cargo/rsky-oauth@0.3.2
+- pkg:cargo/rsky-oauth@1.1.0
+- pkg:cargo/rsky-oauth@2.2.0
+- pkg:cargo/rsky-oauth@2.3.0
