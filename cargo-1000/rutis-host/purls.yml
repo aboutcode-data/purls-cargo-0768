@@ -22,6 +22,7 @@
 - pkg:cargo/rutis-host@0.25.0
 - pkg:cargo/rutis-host@0.25.1
 - pkg:cargo/rutis-host@0.25.2
+- pkg:cargo/rutis-host@0.26.0
 - pkg:cargo/rutis-host@0.7.0
 - pkg:cargo/rutis-host@0.8.0
 - pkg:cargo/rutis-host@0.9.0
