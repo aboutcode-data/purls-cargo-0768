@@ -16,3 +16,4 @@
 - pkg:cargo/cosmic-pim-core@6.0.0
 - pkg:cargo/cosmic-pim-core@7.0.0
 - pkg:cargo/cosmic-pim-core@8.0.0
+- pkg:cargo/cosmic-pim-core@8.0.1
