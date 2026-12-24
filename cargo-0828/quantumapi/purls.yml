@@ -8,3 +8,4 @@
 - pkg:cargo/quantumapi@0.26.0
 - pkg:cargo/quantumapi@0.27.0
 - pkg:cargo/quantumapi@0.28.0
+- pkg:cargo/quantumapi@1.0.0-rc.3
