@@ -4,3 +4,4 @@
 - pkg:cargo/tape-peer-tls@0.4.7
 - pkg:cargo/tape-peer-tls@0.5.0
 - pkg:cargo/tape-peer-tls@0.5.7
+- pkg:cargo/tape-peer-tls@0.7.0
