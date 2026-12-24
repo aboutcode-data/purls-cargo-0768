@@ -3,4 +3,8 @@
 - pkg:cargo/compio-dst-driver@0.12.6-dst.3
 - pkg:cargo/compio-dst-driver@0.12.6-dst.4
 - pkg:cargo/compio-dst-driver@0.12.6-dst.5
+- pkg:cargo/compio-dst-driver@0.12.6-dst.5.1
+- pkg:cargo/compio-dst-driver@0.12.6-dst.5.2
+- pkg:cargo/compio-dst-driver@0.12.6-dst.5.3
+- pkg:cargo/compio-dst-driver@0.12.6-dst.6
 - pkg:cargo/compio-dst-driver@0.13.0-beta.2-dst.1

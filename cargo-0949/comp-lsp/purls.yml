@@ -2,3 +2,4 @@
 - pkg:cargo/comp-lsp@0.4.1
 - pkg:cargo/comp-lsp@0.5.5
 - pkg:cargo/comp-lsp@0.5.6
+- pkg:cargo/comp-lsp@0.5.7
