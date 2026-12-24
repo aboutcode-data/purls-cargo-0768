@@ -67,6 +67,7 @@
 - pkg:cargo/ethcli@0.30.21
 - pkg:cargo/ethcli@0.30.22
 - pkg:cargo/ethcli@0.30.23
+- pkg:cargo/ethcli@0.30.24
 - pkg:cargo/ethcli@0.30.3
 - pkg:cargo/ethcli@0.30.4
 - pkg:cargo/ethcli@0.30.5
