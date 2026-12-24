@@ -58,6 +58,7 @@
 - pkg:cargo/unpopped-vocab@0.143.7
 - pkg:cargo/unpopped-vocab@0.15.0
 - pkg:cargo/unpopped-vocab@0.152.1
+- pkg:cargo/unpopped-vocab@0.157.1
 - pkg:cargo/unpopped-vocab@0.16.0
 - pkg:cargo/unpopped-vocab@0.17.1
 - pkg:cargo/unpopped-vocab@0.17.3
