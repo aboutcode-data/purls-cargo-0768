@@ -2,3 +2,4 @@
 - pkg:cargo/snapfire_typecheck@0.2.0
 - pkg:cargo/snapfire_typecheck@0.2.1
 - pkg:cargo/snapfire_typecheck@0.2.2
+- pkg:cargo/snapfire_typecheck@0.2.3
