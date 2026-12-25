@@ -41,6 +41,7 @@
 - pkg:cargo/product-os-browser@0.0.49
 - pkg:cargo/product-os-browser@0.0.50
 - pkg:cargo/product-os-browser@0.0.51
+- pkg:cargo/product-os-browser@0.0.52
 - pkg:cargo/product-os-browser@0.0.6
 - pkg:cargo/product-os-browser@0.0.7
 - pkg:cargo/product-os-browser@0.0.8
