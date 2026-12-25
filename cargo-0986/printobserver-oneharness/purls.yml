@@ -36,6 +36,7 @@
 - pkg:cargo/printobserver-oneharness@0.22.0
 - pkg:cargo/printobserver-oneharness@0.23.0
 - pkg:cargo/printobserver-oneharness@0.23.1
+- pkg:cargo/printobserver-oneharness@0.24.0
 - pkg:cargo/printobserver-oneharness@0.3.0
 - pkg:cargo/printobserver-oneharness@0.4.0
 - pkg:cargo/printobserver-oneharness@0.4.1
