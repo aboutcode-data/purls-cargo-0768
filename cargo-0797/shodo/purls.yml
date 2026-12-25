@@ -52,6 +52,8 @@
 - pkg:cargo/shodo@0.0.55
 - pkg:cargo/shodo@0.0.56
 - pkg:cargo/shodo@0.0.57
+- pkg:cargo/shodo@0.0.58
+- pkg:cargo/shodo@0.0.59
 - pkg:cargo/shodo@0.0.6
 - pkg:cargo/shodo@0.0.7
 - pkg:cargo/shodo@0.0.8
