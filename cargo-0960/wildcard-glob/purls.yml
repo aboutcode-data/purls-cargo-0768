@@ -14,3 +14,7 @@
 - pkg:cargo/wildcard-glob@12.3.0
 - pkg:cargo/wildcard-glob@13.0.0
 - pkg:cargo/wildcard-glob@14.0.0
+- pkg:cargo/wildcard-glob@15.0.0
+- pkg:cargo/wildcard-glob@16.0.0
+- pkg:cargo/wildcard-glob@17.0.0
+- pkg:cargo/wildcard-glob@17.1.0
