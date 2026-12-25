@@ -12,6 +12,7 @@
 - pkg:cargo/retex-synctex@2.10.8
 - pkg:cargo/retex-synctex@2.10.9
 - pkg:cargo/retex-synctex@2.11.0
+- pkg:cargo/retex-synctex@2.11.1
 - pkg:cargo/retex-synctex@2.2.0
 - pkg:cargo/retex-synctex@2.3.0
 - pkg:cargo/retex-synctex@2.4.0
