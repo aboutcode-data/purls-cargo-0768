@@ -1,5 +1,7 @@
 - pkg:cargo/vyna-hl7-http@0.10.0
 - pkg:cargo/vyna-hl7-http@0.11.0
 - pkg:cargo/vyna-hl7-http@0.11.3
+- pkg:cargo/vyna-hl7-http@0.12.0
+- pkg:cargo/vyna-hl7-http@0.13.0
 - pkg:cargo/vyna-hl7-http@0.9.0
 - pkg:cargo/vyna-hl7-http@0.9.1

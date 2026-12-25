@@ -3,5 +3,7 @@
 - pkg:cargo/vyna-hl7-core@0.11.1
 - pkg:cargo/vyna-hl7-core@0.11.2
 - pkg:cargo/vyna-hl7-core@0.11.3
+- pkg:cargo/vyna-hl7-core@0.12.0
+- pkg:cargo/vyna-hl7-core@0.13.0
 - pkg:cargo/vyna-hl7-core@0.9.0
 - pkg:cargo/vyna-hl7-core@0.9.1
