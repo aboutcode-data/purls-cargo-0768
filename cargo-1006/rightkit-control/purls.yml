@@ -18,6 +18,7 @@
 - pkg:cargo/rightkit-control@0.6.10
 - pkg:cargo/rightkit-control@0.6.11
 - pkg:cargo/rightkit-control@0.6.12
+- pkg:cargo/rightkit-control@0.6.13
 - pkg:cargo/rightkit-control@0.6.2
 - pkg:cargo/rightkit-control@0.6.3
 - pkg:cargo/rightkit-control@0.6.4
