@@ -32,3 +32,4 @@
 - pkg:cargo/repl-cli@2.0.1
 - pkg:cargo/repl-cli@3.0.0
 - pkg:cargo/repl-cli@3.0.1
+- pkg:cargo/repl-cli@3.0.2
