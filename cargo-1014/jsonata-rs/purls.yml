@@ -31,6 +31,7 @@
 - pkg:cargo/jsonata-rs@0.15.2
 - pkg:cargo/jsonata-rs@0.15.3
 - pkg:cargo/jsonata-rs@0.16.0
+- pkg:cargo/jsonata-rs@0.16.1
 - pkg:cargo/jsonata-rs@0.2.0
 - pkg:cargo/jsonata-rs@0.3.0
 - pkg:cargo/jsonata-rs@0.3.1
