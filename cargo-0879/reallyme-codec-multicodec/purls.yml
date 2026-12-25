@@ -20,3 +20,7 @@
 - pkg:cargo/reallyme-codec-multicodec@0.4.6
 - pkg:cargo/reallyme-codec-multicodec@0.4.7
 - pkg:cargo/reallyme-codec-multicodec@0.4.8
+- pkg:cargo/reallyme-codec-multicodec@0.4.9
+- pkg:cargo/reallyme-codec-multicodec@0.5.0
+- pkg:cargo/reallyme-codec-multicodec@0.5.1
+- pkg:cargo/reallyme-codec-multicodec@0.5.2

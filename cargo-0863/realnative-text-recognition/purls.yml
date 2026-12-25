@@ -1,4 +1,8 @@
 - pkg:cargo/realnative-text-recognition@0.1.0-alpha.1
+- pkg:cargo/realnative-text-recognition@0.1.0-alpha.10
+- pkg:cargo/realnative-text-recognition@0.1.0-alpha.11
+- pkg:cargo/realnative-text-recognition@0.1.0-alpha.12
+- pkg:cargo/realnative-text-recognition@0.1.0-alpha.13
 - pkg:cargo/realnative-text-recognition@0.1.0-alpha.2
 - pkg:cargo/realnative-text-recognition@0.1.0-alpha.3
 - pkg:cargo/realnative-text-recognition@0.1.0-alpha.4
