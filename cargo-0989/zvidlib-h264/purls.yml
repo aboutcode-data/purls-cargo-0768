@@ -6,6 +6,7 @@
 - pkg:cargo/zvidlib-h264@0.5.1010
 - pkg:cargo/zvidlib-h264@0.5.1011
 - pkg:cargo/zvidlib-h264@0.5.1015
+- pkg:cargo/zvidlib-h264@0.5.1016
 - pkg:cargo/zvidlib-h264@0.5.30
 - pkg:cargo/zvidlib-h264@0.5.40
 - pkg:cargo/zvidlib-h264@0.5.61
