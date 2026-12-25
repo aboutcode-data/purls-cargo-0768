@@ -238,6 +238,7 @@
 - pkg:cargo/wiggle@51.0.2
 - pkg:cargo/wiggle@52.0.0
 - pkg:cargo/wiggle@52.0.0-rc.1
+- pkg:cargo/wiggle@52.0.1
 - pkg:cargo/wiggle@6.0.0
 - pkg:cargo/wiggle@6.0.1
 - pkg:cargo/wiggle@6.0.2
