@@ -86,6 +86,7 @@
 - pkg:cargo/turbomcp-cli@3.7.1
 - pkg:cargo/turbomcp-cli@3.7.2
 - pkg:cargo/turbomcp-cli@3.7.3
+- pkg:cargo/turbomcp-cli@4.0.0
 - pkg:cargo/turbomcp-cli@4.0.0-alpha.6
 - pkg:cargo/turbomcp-cli@4.0.0-beta.1
 - pkg:cargo/turbomcp-cli@4.0.0-beta.2
