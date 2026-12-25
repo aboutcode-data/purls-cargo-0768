@@ -2,3 +2,4 @@
 - pkg:cargo/twinr-tls@0.1.1
 - pkg:cargo/twinr-tls@0.1.2
 - pkg:cargo/twinr-tls@0.2.0
+- pkg:cargo/twinr-tls@0.4.0
