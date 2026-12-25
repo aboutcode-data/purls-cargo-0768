@@ -3,3 +3,4 @@
 - pkg:cargo/pkl-runtime@0.32.1
 - pkg:cargo/pkl-runtime@0.33.0
 - pkg:cargo/pkl-runtime@0.33.1
+- pkg:cargo/pkl-runtime@0.33.2
