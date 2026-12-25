@@ -1,4 +1,5 @@
 - pkg:cargo/bigquery-adbc@0.0.1
 - pkg:cargo/bigquery-adbc@0.10.0
+- pkg:cargo/bigquery-adbc@0.11.0
 - pkg:cargo/bigquery-adbc@0.8.0
 - pkg:cargo/bigquery-adbc@0.9.0
