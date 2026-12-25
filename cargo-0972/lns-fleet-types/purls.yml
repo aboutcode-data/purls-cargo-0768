@@ -48,6 +48,7 @@
 - pkg:cargo/lns-fleet-types@0.142.0
 - pkg:cargo/lns-fleet-types@0.143.0
 - pkg:cargo/lns-fleet-types@0.144.0
+- pkg:cargo/lns-fleet-types@0.145.0
 - pkg:cargo/lns-fleet-types@0.15.0
 - pkg:cargo/lns-fleet-types@0.17.0
 - pkg:cargo/lns-fleet-types@0.19.0
