@@ -136,6 +136,14 @@
 - pkg:cargo/reddb-io-mcu@1.62.16
 - pkg:cargo/reddb-io-mcu@1.62.17
 - pkg:cargo/reddb-io-mcu@1.62.18
+- pkg:cargo/reddb-io-mcu@1.62.19
+- pkg:cargo/reddb-io-mcu@1.62.20
+- pkg:cargo/reddb-io-mcu@1.62.22
+- pkg:cargo/reddb-io-mcu@1.62.23
+- pkg:cargo/reddb-io-mcu@1.62.24
+- pkg:cargo/reddb-io-mcu@1.62.25
+- pkg:cargo/reddb-io-mcu@1.62.26
+- pkg:cargo/reddb-io-mcu@1.62.27
 - pkg:cargo/reddb-io-mcu@1.62.4
 - pkg:cargo/reddb-io-mcu@1.62.5
 - pkg:cargo/reddb-io-mcu@1.62.6
