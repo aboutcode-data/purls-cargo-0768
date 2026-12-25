@@ -1,4 +1,5 @@
 - pkg:cargo/prsh@0.10.0
+- pkg:cargo/prsh@0.11.0
 - pkg:cargo/prsh@0.2.0
 - pkg:cargo/prsh@0.2.1
 - pkg:cargo/prsh@0.3.0
