@@ -105,3 +105,4 @@
 - pkg:cargo/s2n-quic-core@0.91.0
 - pkg:cargo/s2n-quic-core@0.92.0
 - pkg:cargo/s2n-quic-core@0.93.0
+- pkg:cargo/s2n-quic-core@0.94.0
