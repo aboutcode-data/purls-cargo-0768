@@ -33,3 +33,5 @@
 - pkg:cargo/wikid@4.0.0
 - pkg:cargo/wikid@4.0.1
 - pkg:cargo/wikid@4.1.0
+- pkg:cargo/wikid@4.1.1
+- pkg:cargo/wikid@4.2.0
