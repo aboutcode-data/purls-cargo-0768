@@ -53,3 +53,4 @@
 - pkg:cargo/golem-rust@3.0.3
 - pkg:cargo/golem-rust@3.0.4
 - pkg:cargo/golem-rust@3.0.5
+- pkg:cargo/golem-rust@3.0.6
