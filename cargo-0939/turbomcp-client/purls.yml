@@ -86,6 +86,7 @@
 - pkg:cargo/turbomcp-client@3.7.1
 - pkg:cargo/turbomcp-client@3.7.2
 - pkg:cargo/turbomcp-client@3.7.3
+- pkg:cargo/turbomcp-client@4.0.0
 - pkg:cargo/turbomcp-client@4.0.0-alpha.1
 - pkg:cargo/turbomcp-client@4.0.0-alpha.2
 - pkg:cargo/turbomcp-client@4.0.0-alpha.4
