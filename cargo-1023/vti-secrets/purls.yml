@@ -108,6 +108,7 @@
 - pkg:cargo/vti-secrets@0.64.0
 - pkg:cargo/vti-secrets@0.65.0
 - pkg:cargo/vti-secrets@0.66.0
+- pkg:cargo/vti-secrets@0.67.0
 - pkg:cargo/vti-secrets@0.7.0
 - pkg:cargo/vti-secrets@0.8.0
 - pkg:cargo/vti-secrets@0.9.0
