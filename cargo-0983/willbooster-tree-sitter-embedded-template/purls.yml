@@ -20,6 +20,8 @@
 - pkg:cargo/willbooster-tree-sitter-embedded-template@16.0.0
 - pkg:cargo/willbooster-tree-sitter-embedded-template@16.1.0
 - pkg:cargo/willbooster-tree-sitter-embedded-template@16.2.0
+- pkg:cargo/willbooster-tree-sitter-embedded-template@17.0.0
+- pkg:cargo/willbooster-tree-sitter-embedded-template@17.0.1
 - pkg:cargo/willbooster-tree-sitter-embedded-template@2.0.0
 - pkg:cargo/willbooster-tree-sitter-embedded-template@3.0.0
 - pkg:cargo/willbooster-tree-sitter-embedded-template@3.1.0

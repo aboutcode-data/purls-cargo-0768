@@ -98,6 +98,16 @@
 - pkg:cargo/willbooster-tree-sitter-rust@3.1.8
 - pkg:cargo/willbooster-tree-sitter-rust@3.1.9
 - pkg:cargo/willbooster-tree-sitter-rust@3.2.0
+- pkg:cargo/willbooster-tree-sitter-rust@30.0.0
+- pkg:cargo/willbooster-tree-sitter-rust@31.0.0
+- pkg:cargo/willbooster-tree-sitter-rust@31.0.1
+- pkg:cargo/willbooster-tree-sitter-rust@32.0.0
+- pkg:cargo/willbooster-tree-sitter-rust@33.0.0
+- pkg:cargo/willbooster-tree-sitter-rust@34.0.0
+- pkg:cargo/willbooster-tree-sitter-rust@35.0.0
+- pkg:cargo/willbooster-tree-sitter-rust@36.0.0
+- pkg:cargo/willbooster-tree-sitter-rust@37.0.0
+- pkg:cargo/willbooster-tree-sitter-rust@38.0.0
 - pkg:cargo/willbooster-tree-sitter-rust@4.0.0
 - pkg:cargo/willbooster-tree-sitter-rust@4.0.1
 - pkg:cargo/willbooster-tree-sitter-rust@5.0.0

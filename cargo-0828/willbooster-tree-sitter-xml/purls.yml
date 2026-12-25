@@ -40,6 +40,12 @@
 - pkg:cargo/willbooster-tree-sitter-xml@3.0.0
 - pkg:cargo/willbooster-tree-sitter-xml@3.0.1
 - pkg:cargo/willbooster-tree-sitter-xml@3.0.2
+- pkg:cargo/willbooster-tree-sitter-xml@30.0.0
+- pkg:cargo/willbooster-tree-sitter-xml@31.0.0
+- pkg:cargo/willbooster-tree-sitter-xml@32.0.0
+- pkg:cargo/willbooster-tree-sitter-xml@33.0.0
+- pkg:cargo/willbooster-tree-sitter-xml@34.0.0
+- pkg:cargo/willbooster-tree-sitter-xml@34.0.1
 - pkg:cargo/willbooster-tree-sitter-xml@4.0.0
 - pkg:cargo/willbooster-tree-sitter-xml@4.0.1
 - pkg:cargo/willbooster-tree-sitter-xml@5.0.0
