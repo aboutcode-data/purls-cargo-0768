@@ -78,7 +78,10 @@
 - pkg:cargo/guth@0.2.325
 - pkg:cargo/guth@0.2.326
 - pkg:cargo/guth@0.2.327
+- pkg:cargo/guth@0.2.328
+- pkg:cargo/guth@0.2.329
 - pkg:cargo/guth@0.2.33
+- pkg:cargo/guth@0.2.330
 - pkg:cargo/guth@0.2.34
 - pkg:cargo/guth@0.2.35
 - pkg:cargo/guth@0.2.36
