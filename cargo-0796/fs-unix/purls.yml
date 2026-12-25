@@ -11,3 +11,4 @@
 - pkg:cargo/fs-unix@0.3.4
 - pkg:cargo/fs-unix@0.3.5
 - pkg:cargo/fs-unix@0.3.6
+- pkg:cargo/fs-unix@0.3.7
