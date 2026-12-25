@@ -100,3 +100,6 @@
 - pkg:cargo/hyperlane-cli@24.0.0
 - pkg:cargo/hyperlane-cli@24.0.1
 - pkg:cargo/hyperlane-cli@24.0.2
+- pkg:cargo/hyperlane-cli@24.1.0
+- pkg:cargo/hyperlane-cli@24.2.0
+- pkg:cargo/hyperlane-cli@24.3.0
