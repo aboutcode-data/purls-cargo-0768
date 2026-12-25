@@ -14,6 +14,8 @@
 - pkg:cargo/json-light@0.1.21
 - pkg:cargo/json-light@0.1.22
 - pkg:cargo/json-light@0.1.23
+- pkg:cargo/json-light@0.1.24
+- pkg:cargo/json-light@0.1.25
 - pkg:cargo/json-light@0.1.3
 - pkg:cargo/json-light@0.1.4
 - pkg:cargo/json-light@0.1.5
@@ -21,3 +23,5 @@
 - pkg:cargo/json-light@0.1.7
 - pkg:cargo/json-light@0.1.8
 - pkg:cargo/json-light@0.1.9
+- pkg:cargo/json-light@0.2.0
+- pkg:cargo/json-light@0.2.1
