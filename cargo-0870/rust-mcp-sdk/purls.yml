@@ -49,3 +49,4 @@
 - pkg:cargo/rust-mcp-sdk@2.1.1
 - pkg:cargo/rust-mcp-sdk@2.1.2
 - pkg:cargo/rust-mcp-sdk@2.2.0
+- pkg:cargo/rust-mcp-sdk@2.3.0
