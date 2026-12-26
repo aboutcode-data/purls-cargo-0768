@@ -62,3 +62,4 @@
 - pkg:cargo/jwt-service@16.0.0
 - pkg:cargo/jwt-service@17.0.0
 - pkg:cargo/jwt-service@17.1.0
+- pkg:cargo/jwt-service@17.2.0
