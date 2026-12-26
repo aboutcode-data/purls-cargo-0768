@@ -11,3 +11,4 @@
 - pkg:cargo/rustx-os@0.6.1
 - pkg:cargo/rustx-os@0.7.0
 - pkg:cargo/rustx-os@0.7.1
+- pkg:cargo/rustx-os@0.7.2
