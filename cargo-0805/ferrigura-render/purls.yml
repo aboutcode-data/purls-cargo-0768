@@ -8,6 +8,7 @@
 - pkg:cargo/ferrigura-render@0.16.1
 - pkg:cargo/ferrigura-render@0.17.0
 - pkg:cargo/ferrigura-render@0.17.1
+- pkg:cargo/ferrigura-render@0.18.0
 - pkg:cargo/ferrigura-render@0.2.0
 - pkg:cargo/ferrigura-render@0.2.1
 - pkg:cargo/ferrigura-render@0.2.2
