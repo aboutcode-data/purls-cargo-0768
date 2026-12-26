@@ -1,1 +1,2 @@
 - pkg:cargo/rinko-rust-analyzer-ide-db@0.373.0
+- pkg:cargo/rinko-rust-analyzer-ide-db@0.373.1
