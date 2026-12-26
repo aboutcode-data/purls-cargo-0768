@@ -66,6 +66,7 @@
 - pkg:cargo/atom_set@0.0.42-canary.62c143ae1c
 - pkg:cargo/atom_set@0.0.42-canary.d92b0cecac
 - pkg:cargo/atom_set@0.0.43
+- pkg:cargo/atom_set@0.0.44
 - pkg:cargo/atom_set@0.0.44-canary.202611300321
 - pkg:cargo/atom_set@0.0.44-canary.202612010321
 - pkg:cargo/atom_set@0.0.44-canary.202612020320
@@ -76,3 +77,4 @@
 - pkg:cargo/atom_set@0.0.44-canary.202612210316
 - pkg:cargo/atom_set@0.0.44-canary.202612220314
 - pkg:cargo/atom_set@0.0.44-canary.202612230314
+- pkg:cargo/atom_set@0.0.45-canary.202612260313
