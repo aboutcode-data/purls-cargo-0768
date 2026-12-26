@@ -4,3 +4,4 @@
 - pkg:cargo/vm-primitives@0.4.1
 - pkg:cargo/vm-primitives@0.4.2
 - pkg:cargo/vm-primitives@0.4.4
+- pkg:cargo/vm-primitives@0.5.0
