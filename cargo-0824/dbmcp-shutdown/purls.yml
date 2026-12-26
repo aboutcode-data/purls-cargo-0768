@@ -2,3 +2,4 @@
 - pkg:cargo/dbmcp-shutdown@0.24.0
 - pkg:cargo/dbmcp-shutdown@0.25.0
 - pkg:cargo/dbmcp-shutdown@0.26.0
+- pkg:cargo/dbmcp-shutdown@0.27.0
