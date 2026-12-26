@@ -6,3 +6,4 @@
 - pkg:cargo/pi_append_log@0.5.2
 - pkg:cargo/pi_append_log@0.5.3
 - pkg:cargo/pi_append_log@0.6.0
+- pkg:cargo/pi_append_log@0.7.0
