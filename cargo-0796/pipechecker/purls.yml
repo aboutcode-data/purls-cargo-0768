@@ -37,3 +37,4 @@
 - pkg:cargo/pipechecker@0.7.1
 - pkg:cargo/pipechecker@0.7.2
 - pkg:cargo/pipechecker@0.7.3
+- pkg:cargo/pipechecker@0.7.4
