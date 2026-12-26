@@ -1,3 +1,4 @@
 - pkg:cargo/aigrep@1.0.0
 - pkg:cargo/aigrep@1.0.1
 - pkg:cargo/aigrep@1.0.2
+- pkg:cargo/aigrep@1.1.0
