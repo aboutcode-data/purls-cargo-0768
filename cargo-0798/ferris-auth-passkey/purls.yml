@@ -1,0 +1,4 @@
+- pkg:cargo/ferris-auth-passkey@1.7.32-rust.10
+- pkg:cargo/ferris-auth-passkey@1.7.32-rust.11
+- pkg:cargo/ferris-auth-passkey@1.7.32-rust.12
+- pkg:cargo/ferris-auth-passkey@1.7.32-rust.9
