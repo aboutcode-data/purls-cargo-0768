@@ -15,6 +15,7 @@
 - pkg:cargo/mirajazz@0.16.3
 - pkg:cargo/mirajazz@0.17.0
 - pkg:cargo/mirajazz@0.18.0
+- pkg:cargo/mirajazz@0.19.0
 - pkg:cargo/mirajazz@0.2.0
 - pkg:cargo/mirajazz@0.2.1
 - pkg:cargo/mirajazz@0.3.0
