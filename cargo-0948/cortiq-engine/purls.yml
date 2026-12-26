@@ -286,6 +286,10 @@
 - pkg:cargo/cortiq-engine@0.9.64
 - pkg:cargo/cortiq-engine@0.9.65
 - pkg:cargo/cortiq-engine@0.9.66
+- pkg:cargo/cortiq-engine@0.9.67
+- pkg:cargo/cortiq-engine@0.9.68
+- pkg:cargo/cortiq-engine@0.9.69
 - pkg:cargo/cortiq-engine@0.9.7
+- pkg:cargo/cortiq-engine@0.9.70
 - pkg:cargo/cortiq-engine@0.9.8
 - pkg:cargo/cortiq-engine@0.9.9
