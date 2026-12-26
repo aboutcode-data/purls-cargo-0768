@@ -207,3 +207,4 @@
 - pkg:cargo/feldera-observability@0.398.0
 - pkg:cargo/feldera-observability@0.399.0
 - pkg:cargo/feldera-observability@0.400.0
+- pkg:cargo/feldera-observability@0.401.0
