@@ -27,6 +27,7 @@
 - pkg:cargo/appcui_proc_macro@0.3.14
 - pkg:cargo/appcui_proc_macro@0.3.15
 - pkg:cargo/appcui_proc_macro@0.3.16
+- pkg:cargo/appcui_proc_macro@0.3.17
 - pkg:cargo/appcui_proc_macro@0.3.2
 - pkg:cargo/appcui_proc_macro@0.3.3
 - pkg:cargo/appcui_proc_macro@0.3.4
