@@ -5,3 +5,5 @@
 - pkg:cargo/const-util@2.2.0
 - pkg:cargo/const-util@2.2.1
 - pkg:cargo/const-util@2.3.0
+- pkg:cargo/const-util@2.4.0
+- pkg:cargo/const-util@2.4.1
