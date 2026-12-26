@@ -31,3 +31,4 @@
 - pkg:cargo/minsync@0.7.9
 - pkg:cargo/minsync@0.8.0
 - pkg:cargo/minsync@0.8.2
+- pkg:cargo/minsync@0.8.3
