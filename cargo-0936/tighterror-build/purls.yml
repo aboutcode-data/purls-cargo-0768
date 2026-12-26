@@ -22,3 +22,7 @@
 - pkg:cargo/tighterror-build@0.0.7
 - pkg:cargo/tighterror-build@0.0.8
 - pkg:cargo/tighterror-build@0.0.9
+- pkg:cargo/tighterror-build@0.1.0
+- pkg:cargo/tighterror-build@0.1.1
+- pkg:cargo/tighterror-build@0.1.2
+- pkg:cargo/tighterror-build@0.1.3
