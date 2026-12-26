@@ -8,6 +8,9 @@
 - pkg:cargo/confium-hybrid-kem@0.10.17
 - pkg:cargo/confium-hybrid-kem@0.10.18
 - pkg:cargo/confium-hybrid-kem@0.10.19
+- pkg:cargo/confium-hybrid-kem@0.10.20
+- pkg:cargo/confium-hybrid-kem@0.10.21
+- pkg:cargo/confium-hybrid-kem@0.10.22
 - pkg:cargo/confium-hybrid-kem@0.10.4
 - pkg:cargo/confium-hybrid-kem@0.10.5
 - pkg:cargo/confium-hybrid-kem@0.10.6
