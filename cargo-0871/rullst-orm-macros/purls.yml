@@ -15,7 +15,9 @@
 - pkg:cargo/rullst-orm-macros@13.0.0-alpha.6
 - pkg:cargo/rullst-orm-macros@13.0.0-rc.1
 - pkg:cargo/rullst-orm-macros@13.0.0-rc.2
+- pkg:cargo/rullst-orm-macros@13.1.0
 - pkg:cargo/rullst-orm-macros@13.1.0-rc.1
+- pkg:cargo/rullst-orm-macros@13.1.0-rc.2
 - pkg:cargo/rullst-orm-macros@2.0.0
 - pkg:cargo/rullst-orm-macros@3.0.0
 - pkg:cargo/rullst-orm-macros@3.0.1
