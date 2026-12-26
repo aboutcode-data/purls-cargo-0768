@@ -9,3 +9,4 @@
 - pkg:cargo/privatecrates-common@0.2.8
 - pkg:cargo/privatecrates-common@0.2.9
 - pkg:cargo/privatecrates-common@0.3.0
+- pkg:cargo/privatecrates-common@0.4.0
