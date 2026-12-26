@@ -6,6 +6,8 @@
 - pkg:cargo/osdk-cli@0.0.15
 - pkg:cargo/osdk-cli@0.0.16
 - pkg:cargo/osdk-cli@0.0.17
+- pkg:cargo/osdk-cli@0.0.18
+- pkg:cargo/osdk-cli@0.0.19
 - pkg:cargo/osdk-cli@0.0.2
 - pkg:cargo/osdk-cli@0.0.3
 - pkg:cargo/osdk-cli@0.0.4
