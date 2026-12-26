@@ -102,3 +102,4 @@
 - pkg:cargo/quickjs-capi@0.29.9
 - pkg:cargo/quickjs-capi@1.0.0
 - pkg:cargo/quickjs-capi@1.0.1
+- pkg:cargo/quickjs-capi@1.0.2
