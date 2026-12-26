@@ -32,3 +32,4 @@
 - pkg:cargo/cpp-linter@2.0.0-rc8
 - pkg:cargo/cpp-linter@2.0.0-rc9
 - pkg:cargo/cpp-linter@2.0.1
+- pkg:cargo/cpp-linter@2.0.2
