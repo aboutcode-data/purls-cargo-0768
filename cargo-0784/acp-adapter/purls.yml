@@ -17,6 +17,7 @@
 - pkg:cargo/acp-adapter@0.20.1
 - pkg:cargo/acp-adapter@0.21.0
 - pkg:cargo/acp-adapter@0.22.0
+- pkg:cargo/acp-adapter@0.22.1
 - pkg:cargo/acp-adapter@0.3.0
 - pkg:cargo/acp-adapter@0.3.1
 - pkg:cargo/acp-adapter@0.4.0
