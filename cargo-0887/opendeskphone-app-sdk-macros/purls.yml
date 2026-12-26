@@ -7,3 +7,4 @@
 - pkg:cargo/opendeskphone-app-sdk-macros@3.4.2
 - pkg:cargo/opendeskphone-app-sdk-macros@3.4.3
 - pkg:cargo/opendeskphone-app-sdk-macros@3.4.4
+- pkg:cargo/opendeskphone-app-sdk-macros@3.5.0
