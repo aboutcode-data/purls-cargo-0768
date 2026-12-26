@@ -33,3 +33,4 @@
 - pkg:cargo/flowscripter_io_plugin_filesystem_native@1.5.1
 - pkg:cargo/flowscripter_io_plugin_filesystem_native@1.5.2
 - pkg:cargo/flowscripter_io_plugin_filesystem_native@1.5.3
+- pkg:cargo/flowscripter_io_plugin_filesystem_native@1.5.4
