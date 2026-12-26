@@ -1,3 +1,4 @@
 - pkg:cargo/atlas-partition@26.0.1-a
 - pkg:cargo/atlas-partition@26.0.2-a
 - pkg:cargo/atlas-partition@26.1.1-a
+- pkg:cargo/atlas-partition@26.2.0-a
