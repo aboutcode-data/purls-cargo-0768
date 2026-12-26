@@ -1,1 +1,2 @@
 - pkg:cargo/duckdb-hyperspace@4.2.0
+- pkg:cargo/duckdb-hyperspace@4.3.0
