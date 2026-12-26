@@ -11,3 +11,4 @@
 - pkg:cargo/rustx-dom@0.6.1
 - pkg:cargo/rustx-dom@0.7.0
 - pkg:cargo/rustx-dom@0.7.1
+- pkg:cargo/rustx-dom@0.7.2
