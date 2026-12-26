@@ -56,3 +56,4 @@
 - pkg:cargo/quarb-text-docx@0.77.0
 - pkg:cargo/quarb-text-docx@0.78.0
 - pkg:cargo/quarb-text-docx@0.79.0
+- pkg:cargo/quarb-text-docx@0.80.0
