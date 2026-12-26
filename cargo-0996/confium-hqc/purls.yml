@@ -4,3 +4,6 @@
 - pkg:cargo/confium-hqc@0.10.17
 - pkg:cargo/confium-hqc@0.10.18
 - pkg:cargo/confium-hqc@0.10.19
+- pkg:cargo/confium-hqc@0.10.20
+- pkg:cargo/confium-hqc@0.10.21
+- pkg:cargo/confium-hqc@0.10.22

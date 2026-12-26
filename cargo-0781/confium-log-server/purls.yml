@@ -11,6 +11,9 @@
 - pkg:cargo/confium-log-server@0.10.18
 - pkg:cargo/confium-log-server@0.10.19
 - pkg:cargo/confium-log-server@0.10.2
+- pkg:cargo/confium-log-server@0.10.20
+- pkg:cargo/confium-log-server@0.10.21
+- pkg:cargo/confium-log-server@0.10.22
 - pkg:cargo/confium-log-server@0.10.3
 - pkg:cargo/confium-log-server@0.10.4
 - pkg:cargo/confium-log-server@0.10.5
