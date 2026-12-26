@@ -6,3 +6,4 @@
 - pkg:cargo/rime-api-xbuild@0.16.1
 - pkg:cargo/rime-api-xbuild@0.16.2
 - pkg:cargo/rime-api-xbuild@0.16.3
+- pkg:cargo/rime-api-xbuild@0.17.0
