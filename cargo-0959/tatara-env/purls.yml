@@ -72,6 +72,7 @@
 - pkg:cargo/tatara-env@0.4.30
 - pkg:cargo/tatara-env@0.4.31
 - pkg:cargo/tatara-env@0.4.32
+- pkg:cargo/tatara-env@0.4.33
 - pkg:cargo/tatara-env@0.4.4
 - pkg:cargo/tatara-env@0.4.5
 - pkg:cargo/tatara-env@0.4.6
