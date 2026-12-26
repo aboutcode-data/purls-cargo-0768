@@ -24,6 +24,7 @@
 - pkg:cargo/cf-gears-toolkit-db@0.19.1
 - pkg:cargo/cf-gears-toolkit-db@0.19.2
 - pkg:cargo/cf-gears-toolkit-db@0.20.0
+- pkg:cargo/cf-gears-toolkit-db@0.20.1
 - pkg:cargo/cf-gears-toolkit-db@0.8.2
 - pkg:cargo/cf-gears-toolkit-db@0.8.3
 - pkg:cargo/cf-gears-toolkit-db@0.8.4
