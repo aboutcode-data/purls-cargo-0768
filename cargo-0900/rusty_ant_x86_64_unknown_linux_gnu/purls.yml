@@ -1,1 +1,2 @@
 - pkg:cargo/rusty_ant_x86_64_unknown_linux_gnu@18.0.0%2B41a64890
+- pkg:cargo/rusty_ant_x86_64_unknown_linux_gnu@18.1.0%2B7218add4
