@@ -20,3 +20,4 @@
 - pkg:cargo/rootpass-server@0.6.2
 - pkg:cargo/rootpass-server@0.6.3
 - pkg:cargo/rootpass-server@0.7.0
+- pkg:cargo/rootpass-server@0.8.0
