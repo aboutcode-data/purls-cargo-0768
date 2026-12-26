@@ -1,5 +1,6 @@
 - pkg:cargo/aad-runtime@0.0.1
 - pkg:cargo/aad-runtime@0.0.10
+- pkg:cargo/aad-runtime@0.0.12
 - pkg:cargo/aad-runtime@0.0.2
 - pkg:cargo/aad-runtime@0.0.3
 - pkg:cargo/aad-runtime@0.0.4
