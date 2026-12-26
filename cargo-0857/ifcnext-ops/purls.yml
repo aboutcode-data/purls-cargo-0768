@@ -3,3 +3,5 @@
 - pkg:cargo/ifcnext-ops@0.2.2
 - pkg:cargo/ifcnext-ops@0.3.0
 - pkg:cargo/ifcnext-ops@0.6.0
+- pkg:cargo/ifcnext-ops@0.7.0
+- pkg:cargo/ifcnext-ops@0.8.0

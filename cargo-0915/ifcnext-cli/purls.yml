@@ -3,3 +3,5 @@
 - pkg:cargo/ifcnext-cli@0.2.2
 - pkg:cargo/ifcnext-cli@0.3.0
 - pkg:cargo/ifcnext-cli@0.6.0
+- pkg:cargo/ifcnext-cli@0.7.0
+- pkg:cargo/ifcnext-cli@0.8.0
