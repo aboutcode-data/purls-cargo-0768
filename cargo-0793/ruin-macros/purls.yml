@@ -6,3 +6,7 @@
 - pkg:cargo/ruin-macros@0.189.0
 - pkg:cargo/ruin-macros@0.190.0
 - pkg:cargo/ruin-macros@0.191.0
+- pkg:cargo/ruin-macros@0.216.0
+- pkg:cargo/ruin-macros@0.217.0
+- pkg:cargo/ruin-macros@0.218.0
+- pkg:cargo/ruin-macros@0.218.1
