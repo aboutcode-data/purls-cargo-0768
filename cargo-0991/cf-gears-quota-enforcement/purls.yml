@@ -9,3 +9,4 @@
 - pkg:cargo/cf-gears-quota-enforcement@0.6.2
 - pkg:cargo/cf-gears-quota-enforcement@0.6.3
 - pkg:cargo/cf-gears-quota-enforcement@0.7.0
+- pkg:cargo/cf-gears-quota-enforcement@0.7.1

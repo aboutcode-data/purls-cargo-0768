@@ -31,3 +31,4 @@
 - pkg:cargo/cf-gears-authn-resolver-sdk@0.3.46
 - pkg:cargo/cf-gears-authn-resolver-sdk@0.3.47
 - pkg:cargo/cf-gears-authn-resolver-sdk@0.4.0
+- pkg:cargo/cf-gears-authn-resolver-sdk@0.4.1

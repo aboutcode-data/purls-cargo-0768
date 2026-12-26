@@ -2,6 +2,7 @@
 - pkg:cargo/cf-gears-oagw@0.10.1
 - pkg:cargo/cf-gears-oagw@0.10.2
 - pkg:cargo/cf-gears-oagw@0.11.0
+- pkg:cargo/cf-gears-oagw@0.11.1
 - pkg:cargo/cf-gears-oagw@0.2.25
 - pkg:cargo/cf-gears-oagw@0.2.26
 - pkg:cargo/cf-gears-oagw@0.2.27
