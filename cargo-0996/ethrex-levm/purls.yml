@@ -18,3 +18,4 @@
 - pkg:cargo/ethrex-levm@32.0.0
 - pkg:cargo/ethrex-levm@33.0.0
 - pkg:cargo/ethrex-levm@34.0.0
+- pkg:cargo/ethrex-levm@35.0.0
