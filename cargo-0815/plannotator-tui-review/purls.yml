@@ -26,3 +26,5 @@
 - pkg:cargo/plannotator-tui-review@0.22.0
 - pkg:cargo/plannotator-tui-review@0.23.0
 - pkg:cargo/plannotator-tui-review@0.24.0
+- pkg:cargo/plannotator-tui-review@0.24.1
+- pkg:cargo/plannotator-tui-review@0.25.0
