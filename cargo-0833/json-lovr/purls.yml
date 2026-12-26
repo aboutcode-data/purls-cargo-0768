@@ -1,1 +1,3 @@
 - pkg:cargo/json-lovr@0.10.2
+- pkg:cargo/json-lovr@0.10.3
+- pkg:cargo/json-lovr@0.10.4
