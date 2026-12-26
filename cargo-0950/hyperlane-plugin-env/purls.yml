@@ -18,3 +18,9 @@
 - pkg:cargo/hyperlane-plugin-env@24.1.0
 - pkg:cargo/hyperlane-plugin-env@24.2.0
 - pkg:cargo/hyperlane-plugin-env@24.3.0
+- pkg:cargo/hyperlane-plugin-env@24.4.0
+- pkg:cargo/hyperlane-plugin-env@24.5.0
+- pkg:cargo/hyperlane-plugin-env@24.6.0
+- pkg:cargo/hyperlane-plugin-env@24.7.0
+- pkg:cargo/hyperlane-plugin-env@24.8.0
+- pkg:cargo/hyperlane-plugin-env@24.9.0
