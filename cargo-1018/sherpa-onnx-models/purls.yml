@@ -16,3 +16,5 @@
 - pkg:cargo/sherpa-onnx-models@1.5.4
 - pkg:cargo/sherpa-onnx-models@1.5.5
 - pkg:cargo/sherpa-onnx-models@1.5.6
+- pkg:cargo/sherpa-onnx-models@1.5.7
+- pkg:cargo/sherpa-onnx-models@1.5.8
