@@ -1,0 +1,4 @@
+- pkg:cargo/hyperlane-plugin-acme@24.47.0
+- pkg:cargo/hyperlane-plugin-acme@24.57.0
+- pkg:cargo/hyperlane-plugin-acme@24.69.0
+- pkg:cargo/hyperlane-plugin-acme@24.77.0
