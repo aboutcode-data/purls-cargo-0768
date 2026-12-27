@@ -1,1 +1,11 @@
+- pkg:cargo/hyperlane-plugin-validation@24.10.0
+- pkg:cargo/hyperlane-plugin-validation@24.11.0
+- pkg:cargo/hyperlane-plugin-validation@24.12.0
+- pkg:cargo/hyperlane-plugin-validation@24.13.0
+- pkg:cargo/hyperlane-plugin-validation@24.14.0
+- pkg:cargo/hyperlane-plugin-validation@24.15.0
+- pkg:cargo/hyperlane-plugin-validation@24.16.0
+- pkg:cargo/hyperlane-plugin-validation@24.20.0
+- pkg:cargo/hyperlane-plugin-validation@24.25.0
 - pkg:cargo/hyperlane-plugin-validation@24.8.0
+- pkg:cargo/hyperlane-plugin-validation@24.9.0
