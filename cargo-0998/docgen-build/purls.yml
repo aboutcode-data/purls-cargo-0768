@@ -1,6 +1,8 @@
 - pkg:cargo/docgen-build@0.1.0
 - pkg:cargo/docgen-build@0.1.1
 - pkg:cargo/docgen-build@0.10.0
+- pkg:cargo/docgen-build@0.10.1
+- pkg:cargo/docgen-build@0.10.2
 - pkg:cargo/docgen-build@0.2.0
 - pkg:cargo/docgen-build@0.3.0
 - pkg:cargo/docgen-build@0.3.1
