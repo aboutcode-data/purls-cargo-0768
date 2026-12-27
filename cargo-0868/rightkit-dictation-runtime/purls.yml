@@ -13,3 +13,5 @@
 - pkg:cargo/rightkit-dictation-runtime@0.3.2
 - pkg:cargo/rightkit-dictation-runtime@0.4.2
 - pkg:cargo/rightkit-dictation-runtime@0.4.4
+- pkg:cargo/rightkit-dictation-runtime@0.4.5
+- pkg:cargo/rightkit-dictation-runtime@0.4.6
