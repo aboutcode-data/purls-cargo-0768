@@ -8,6 +8,7 @@
 - pkg:cargo/cntryl-midge-storage@0.11.6
 - pkg:cargo/cntryl-midge-storage@0.11.7
 - pkg:cargo/cntryl-midge-storage@0.11.8
+- pkg:cargo/cntryl-midge-storage@0.11.9
 - pkg:cargo/cntryl-midge-storage@0.6.1
 - pkg:cargo/cntryl-midge-storage@0.6.2
 - pkg:cargo/cntryl-midge-storage@0.7.0
