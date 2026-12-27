@@ -19,3 +19,4 @@
 - pkg:cargo/flowrs-airflow@0.15.3
 - pkg:cargo/flowrs-airflow@0.16.0
 - pkg:cargo/flowrs-airflow@0.17.0
+- pkg:cargo/flowrs-airflow@0.17.1
