@@ -1,4 +1,5 @@
 - pkg:cargo/cpclib-basic@0.10.0
+- pkg:cargo/cpclib-basic@0.12.0
 - pkg:cargo/cpclib-basic@0.4.0-alpha
 - pkg:cargo/cpclib-basic@0.4.1-alpha
 - pkg:cargo/cpclib-basic@0.4.2-alpha
