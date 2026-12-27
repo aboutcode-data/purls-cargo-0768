@@ -1,0 +1,5 @@
+- pkg:cargo/hyperlane-plugin-http-digest@24.40.0
+- pkg:cargo/hyperlane-plugin-http-digest@24.47.0
+- pkg:cargo/hyperlane-plugin-http-digest@24.57.0
+- pkg:cargo/hyperlane-plugin-http-digest@24.69.0
+- pkg:cargo/hyperlane-plugin-http-digest@24.77.0
