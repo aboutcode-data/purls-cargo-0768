@@ -103,3 +103,4 @@
 - pkg:cargo/aft-tokenizer@0.75.0
 - pkg:cargo/aft-tokenizer@0.76.0
 - pkg:cargo/aft-tokenizer@0.77.0
+- pkg:cargo/aft-tokenizer@0.77.1
