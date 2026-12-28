@@ -18,3 +18,4 @@
 - pkg:cargo/ironmonitor@7.0.9
 - pkg:cargo/ironmonitor@7.1.0
 - pkg:cargo/ironmonitor@7.5.0
+- pkg:cargo/ironmonitor@8.0.0
