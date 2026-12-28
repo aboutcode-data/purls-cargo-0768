@@ -63,7 +63,12 @@
 - pkg:cargo/jwt-service@17.0.0
 - pkg:cargo/jwt-service@17.1.0
 - pkg:cargo/jwt-service@17.10.0
+- pkg:cargo/jwt-service@17.101.0
+- pkg:cargo/jwt-service@17.105.0
 - pkg:cargo/jwt-service@17.11.0
+- pkg:cargo/jwt-service@17.110.0
+- pkg:cargo/jwt-service@17.112.0
+- pkg:cargo/jwt-service@17.114.0
 - pkg:cargo/jwt-service@17.15.0
 - pkg:cargo/jwt-service@17.17.0
 - pkg:cargo/jwt-service@17.2.0
@@ -89,4 +94,8 @@
 - pkg:cargo/jwt-service@17.73.0
 - pkg:cargo/jwt-service@17.8.0
 - pkg:cargo/jwt-service@17.81.0
+- pkg:cargo/jwt-service@17.89.0
 - pkg:cargo/jwt-service@17.9.0
+- pkg:cargo/jwt-service@17.92.0
+- pkg:cargo/jwt-service@17.96.0
+- pkg:cargo/jwt-service@17.99.0
