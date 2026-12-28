@@ -8,6 +8,8 @@
 - pkg:cargo/djogi-cli@0.1.0-alpha.2
 - pkg:cargo/djogi-cli@0.1.0-alpha.21
 - pkg:cargo/djogi-cli@0.1.0-alpha.24
+- pkg:cargo/djogi-cli@0.1.0-alpha.25
+- pkg:cargo/djogi-cli@0.1.0-alpha.26
 - pkg:cargo/djogi-cli@0.1.0-alpha.3
 - pkg:cargo/djogi-cli@0.1.0-alpha.4
 - pkg:cargo/djogi-cli@0.1.0-alpha.5
