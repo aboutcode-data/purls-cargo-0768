@@ -59,4 +59,5 @@
 - pkg:cargo/rocket@0.5.2
 - pkg:cargo/rocket@0.5.3
 - pkg:cargo/rocket@0.5.4
+- pkg:cargo/rocket@0.5.5
 - pkg:cargo/rocket@0.6.0-rc.1
