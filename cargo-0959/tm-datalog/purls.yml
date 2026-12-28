@@ -5,3 +5,4 @@
 - pkg:cargo/tm-datalog@0.14.0
 - pkg:cargo/tm-datalog@0.15.0
 - pkg:cargo/tm-datalog@0.15.1
+- pkg:cargo/tm-datalog@0.16.0
