@@ -1,2 +1,4 @@
 - pkg:cargo/playact2-runtime-xml@0.0.10
 - pkg:cargo/playact2-runtime-xml@0.0.11
+- pkg:cargo/playact2-runtime-xml@0.0.12
+- pkg:cargo/playact2-runtime-xml@0.0.13
