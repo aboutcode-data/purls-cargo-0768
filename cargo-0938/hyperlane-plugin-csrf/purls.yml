@@ -1,4 +1,5 @@
 - pkg:cargo/hyperlane-plugin-csrf@24.10.0
+- pkg:cargo/hyperlane-plugin-csrf@24.102.0
 - pkg:cargo/hyperlane-plugin-csrf@24.11.0
 - pkg:cargo/hyperlane-plugin-csrf@24.12.0
 - pkg:cargo/hyperlane-plugin-csrf@24.13.0
@@ -19,4 +20,5 @@
 - pkg:cargo/hyperlane-plugin-csrf@24.7.0
 - pkg:cargo/hyperlane-plugin-csrf@24.77.0
 - pkg:cargo/hyperlane-plugin-csrf@24.8.0
+- pkg:cargo/hyperlane-plugin-csrf@24.89.0
 - pkg:cargo/hyperlane-plugin-csrf@24.9.0
