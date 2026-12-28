@@ -16,6 +16,7 @@
 - pkg:cargo/rustvello-macros@0.16.3
 - pkg:cargo/rustvello-macros@0.17.0
 - pkg:cargo/rustvello-macros@0.18.0
+- pkg:cargo/rustvello-macros@0.19.0
 - pkg:cargo/rustvello-macros@0.3.1
 - pkg:cargo/rustvello-macros@0.4.0
 - pkg:cargo/rustvello-macros@0.5.1
