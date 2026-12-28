@@ -4,3 +4,5 @@
 - pkg:cargo/hyperlane-plugin-tus@24.47.0
 - pkg:cargo/hyperlane-plugin-tus@24.57.0
 - pkg:cargo/hyperlane-plugin-tus@24.69.0
+- pkg:cargo/hyperlane-plugin-tus@24.77.0
+- pkg:cargo/hyperlane-plugin-tus@24.89.0
