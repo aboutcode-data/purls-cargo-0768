@@ -1,1 +1,2 @@
 - pkg:cargo/ann-search-simd@0.15.0
+- pkg:cargo/ann-search-simd@0.15.1
