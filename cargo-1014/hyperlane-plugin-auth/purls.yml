@@ -28,6 +28,7 @@
 - pkg:cargo/hyperlane-plugin-auth@24.10.0
 - pkg:cargo/hyperlane-plugin-auth@24.102.0
 - pkg:cargo/hyperlane-plugin-auth@24.11.0
+- pkg:cargo/hyperlane-plugin-auth@24.117.0
 - pkg:cargo/hyperlane-plugin-auth@24.12.0
 - pkg:cargo/hyperlane-plugin-auth@24.13.0
 - pkg:cargo/hyperlane-plugin-auth@24.14.0

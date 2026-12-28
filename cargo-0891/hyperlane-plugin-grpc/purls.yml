@@ -29,6 +29,7 @@
 - pkg:cargo/hyperlane-plugin-grpc@24.10.0
 - pkg:cargo/hyperlane-plugin-grpc@24.102.0
 - pkg:cargo/hyperlane-plugin-grpc@24.11.0
+- pkg:cargo/hyperlane-plugin-grpc@24.117.0
 - pkg:cargo/hyperlane-plugin-grpc@24.12.0
 - pkg:cargo/hyperlane-plugin-grpc@24.13.0
 - pkg:cargo/hyperlane-plugin-grpc@24.14.0
