@@ -37,3 +37,5 @@
 - pkg:cargo/rustuya@0.4.6
 - pkg:cargo/rustuya@0.4.7
 - pkg:cargo/rustuya@0.4.8-rc.1
+- pkg:cargo/rustuya@0.4.8-rc.2
+- pkg:cargo/rustuya@0.4.8-rc.3
