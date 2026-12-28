@@ -1,6 +1,9 @@
 - pkg:cargo/lmflow@0.1.0
 - pkg:cargo/lmflow@0.1.1
 - pkg:cargo/lmflow@0.10.0
+- pkg:cargo/lmflow@0.11.0
+- pkg:cargo/lmflow@0.11.0-rc.1
+- pkg:cargo/lmflow@0.11.0-rc.2
 - pkg:cargo/lmflow@0.2.0
 - pkg:cargo/lmflow@0.3.0
 - pkg:cargo/lmflow@0.3.1
