@@ -45,5 +45,7 @@
 - pkg:cargo/hyperlane-plugin-tracing@24.6.0
 - pkg:cargo/hyperlane-plugin-tracing@24.69.0
 - pkg:cargo/hyperlane-plugin-tracing@24.7.0
+- pkg:cargo/hyperlane-plugin-tracing@24.77.0
 - pkg:cargo/hyperlane-plugin-tracing@24.8.0
+- pkg:cargo/hyperlane-plugin-tracing@24.89.0
 - pkg:cargo/hyperlane-plugin-tracing@24.9.0
