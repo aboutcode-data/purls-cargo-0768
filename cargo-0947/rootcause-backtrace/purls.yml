@@ -2,4 +2,7 @@
 - pkg:cargo/rootcause-backtrace@0.11.1
 - pkg:cargo/rootcause-backtrace@0.12.0
 - pkg:cargo/rootcause-backtrace@0.12.1
+- pkg:cargo/rootcause-backtrace@0.12.2
 - pkg:cargo/rootcause-backtrace@0.13.0
+- pkg:cargo/rootcause-backtrace@0.13.1
+- pkg:cargo/rootcause-backtrace@1.0.0
