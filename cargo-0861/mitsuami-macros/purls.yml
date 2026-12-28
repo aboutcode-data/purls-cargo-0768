@@ -22,3 +22,4 @@
 - pkg:cargo/mitsuami-macros@2.5.3
 - pkg:cargo/mitsuami-macros@2.5.4
 - pkg:cargo/mitsuami-macros@2.6.0
+- pkg:cargo/mitsuami-macros@2.7.0
