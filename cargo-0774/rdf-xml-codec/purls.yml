@@ -45,6 +45,8 @@
 - pkg:cargo/rdf-xml-codec@0.0.5
 - pkg:cargo/rdf-xml-codec@0.0.50
 - pkg:cargo/rdf-xml-codec@0.0.51
+- pkg:cargo/rdf-xml-codec@0.0.52
+- pkg:cargo/rdf-xml-codec@0.0.53
 - pkg:cargo/rdf-xml-codec@0.0.6
 - pkg:cargo/rdf-xml-codec@0.0.7
 - pkg:cargo/rdf-xml-codec@0.0.8
