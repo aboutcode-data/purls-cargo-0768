@@ -6,6 +6,8 @@
 - pkg:cargo/duckscript@0.1.6
 - pkg:cargo/duckscript@0.1.7
 - pkg:cargo/duckscript@0.10.0
+- pkg:cargo/duckscript@0.10.1
+- pkg:cargo/duckscript@0.10.2
 - pkg:cargo/duckscript@0.2.0
 - pkg:cargo/duckscript@0.2.1
 - pkg:cargo/duckscript@0.3.0
