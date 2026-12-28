@@ -1,3 +1,5 @@
+- pkg:cargo/hyperlane-plugin-hsts@24.102.0
+- pkg:cargo/hyperlane-plugin-hsts@24.117.0
 - pkg:cargo/hyperlane-plugin-hsts@24.34.0
 - pkg:cargo/hyperlane-plugin-hsts@24.40.0
 - pkg:cargo/hyperlane-plugin-hsts@24.47.0
