@@ -26,3 +26,4 @@
 - pkg:cargo/ferogram-mtproto@0.6.7-b2
 - pkg:cargo/ferogram-mtproto@0.6.8
 - pkg:cargo/ferogram-mtproto@0.6.9
+- pkg:cargo/ferogram-mtproto@0.7.0-rc1
