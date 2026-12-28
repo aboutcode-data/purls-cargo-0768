@@ -1,3 +1,4 @@
+- pkg:cargo/hyperlane-plugin-chaos@24.102.0
 - pkg:cargo/hyperlane-plugin-chaos@24.16.0
 - pkg:cargo/hyperlane-plugin-chaos@24.20.0
 - pkg:cargo/hyperlane-plugin-chaos@24.25.0
@@ -7,3 +8,4 @@
 - pkg:cargo/hyperlane-plugin-chaos@24.57.0
 - pkg:cargo/hyperlane-plugin-chaos@24.69.0
 - pkg:cargo/hyperlane-plugin-chaos@24.77.0
+- pkg:cargo/hyperlane-plugin-chaos@24.89.0

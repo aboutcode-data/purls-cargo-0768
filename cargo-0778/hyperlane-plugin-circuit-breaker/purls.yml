@@ -22,6 +22,7 @@
 - pkg:cargo/hyperlane-plugin-circuit-breaker@24.0.2
 - pkg:cargo/hyperlane-plugin-circuit-breaker@24.1.0
 - pkg:cargo/hyperlane-plugin-circuit-breaker@24.10.0
+- pkg:cargo/hyperlane-plugin-circuit-breaker@24.102.0
 - pkg:cargo/hyperlane-plugin-circuit-breaker@24.11.0
 - pkg:cargo/hyperlane-plugin-circuit-breaker@24.12.0
 - pkg:cargo/hyperlane-plugin-circuit-breaker@24.13.0
@@ -43,4 +44,5 @@
 - pkg:cargo/hyperlane-plugin-circuit-breaker@24.7.0
 - pkg:cargo/hyperlane-plugin-circuit-breaker@24.77.0
 - pkg:cargo/hyperlane-plugin-circuit-breaker@24.8.0
+- pkg:cargo/hyperlane-plugin-circuit-breaker@24.89.0
 - pkg:cargo/hyperlane-plugin-circuit-breaker@24.9.0

@@ -12,5 +12,7 @@
 - pkg:cargo/hyperlane-plugin-validation@24.47.0
 - pkg:cargo/hyperlane-plugin-validation@24.57.0
 - pkg:cargo/hyperlane-plugin-validation@24.69.0
+- pkg:cargo/hyperlane-plugin-validation@24.77.0
 - pkg:cargo/hyperlane-plugin-validation@24.8.0
+- pkg:cargo/hyperlane-plugin-validation@24.89.0
 - pkg:cargo/hyperlane-plugin-validation@24.9.0
