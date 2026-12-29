@@ -22,3 +22,5 @@
 - pkg:cargo/aft-secret-rules@0.76.0
 - pkg:cargo/aft-secret-rules@0.77.0
 - pkg:cargo/aft-secret-rules@0.77.1
+- pkg:cargo/aft-secret-rules@0.77.2
+- pkg:cargo/aft-secret-rules@0.77.3
