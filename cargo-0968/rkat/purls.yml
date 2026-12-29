@@ -165,6 +165,9 @@
 - pkg:cargo/rkat@0.9.32
 - pkg:cargo/rkat@0.9.33
 - pkg:cargo/rkat@0.9.34
+- pkg:cargo/rkat@0.9.35
+- pkg:cargo/rkat@0.9.36
+- pkg:cargo/rkat@0.9.37
 - pkg:cargo/rkat@0.9.4
 - pkg:cargo/rkat@0.9.5
 - pkg:cargo/rkat@0.9.6
