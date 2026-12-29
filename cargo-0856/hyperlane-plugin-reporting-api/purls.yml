@@ -1,5 +1,6 @@
 - pkg:cargo/hyperlane-plugin-reporting-api@24.102.0
 - pkg:cargo/hyperlane-plugin-reporting-api@24.117.0
+- pkg:cargo/hyperlane-plugin-reporting-api@24.134.0
 - pkg:cargo/hyperlane-plugin-reporting-api@24.40.0
 - pkg:cargo/hyperlane-plugin-reporting-api@24.47.0
 - pkg:cargo/hyperlane-plugin-reporting-api@24.57.0
