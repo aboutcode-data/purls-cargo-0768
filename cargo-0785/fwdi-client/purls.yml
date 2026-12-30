@@ -1,2 +1,5 @@
 - pkg:cargo/fwdi-client@0.2.2
 - pkg:cargo/fwdi-client@0.2.3
+- pkg:cargo/fwdi-client@0.3.1
+- pkg:cargo/fwdi-client@0.3.2
+- pkg:cargo/fwdi-client@0.3.3
