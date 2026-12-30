@@ -8,3 +8,4 @@
 - pkg:cargo/tw2-jsonrpc-macros@2.0.0
 - pkg:cargo/tw2-jsonrpc-macros@3.0.0
 - pkg:cargo/tw2-jsonrpc-macros@3.0.1
+- pkg:cargo/tw2-jsonrpc-macros@3.2.0
