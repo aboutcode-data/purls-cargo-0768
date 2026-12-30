@@ -1,0 +1,4 @@
+- pkg:cargo/hyperlane-plugin-query-limit-guard@24.134.0
+- pkg:cargo/hyperlane-plugin-query-limit-guard@24.135.0
+- pkg:cargo/hyperlane-plugin-query-limit-guard@24.136.0
+- pkg:cargo/hyperlane-plugin-query-limit-guard@24.137.0
