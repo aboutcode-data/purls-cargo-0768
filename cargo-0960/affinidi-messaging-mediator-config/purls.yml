@@ -48,3 +48,4 @@
 - pkg:cargo/affinidi-messaging-mediator-config@0.71.0
 - pkg:cargo/affinidi-messaging-mediator-config@0.71.1
 - pkg:cargo/affinidi-messaging-mediator-config@0.72.0
+- pkg:cargo/affinidi-messaging-mediator-config@0.73.0
