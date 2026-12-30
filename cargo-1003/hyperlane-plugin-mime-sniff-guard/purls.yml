@@ -1,3 +1,8 @@
 - pkg:cargo/hyperlane-plugin-mime-sniff-guard@24.102.0
 - pkg:cargo/hyperlane-plugin-mime-sniff-guard@24.117.0
+- pkg:cargo/hyperlane-plugin-mime-sniff-guard@24.133.0
+- pkg:cargo/hyperlane-plugin-mime-sniff-guard@24.134.0
+- pkg:cargo/hyperlane-plugin-mime-sniff-guard@24.135.0
+- pkg:cargo/hyperlane-plugin-mime-sniff-guard@24.136.0
+- pkg:cargo/hyperlane-plugin-mime-sniff-guard@24.137.0
 - pkg:cargo/hyperlane-plugin-mime-sniff-guard@24.89.0
