@@ -13,3 +13,4 @@
 - pkg:cargo/oliviadb-ops@0.6.8
 - pkg:cargo/oliviadb-ops@0.6.9
 - pkg:cargo/oliviadb-ops@0.7.0
+- pkg:cargo/oliviadb-ops@0.7.1
