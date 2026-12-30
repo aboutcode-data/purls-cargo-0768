@@ -7,3 +7,7 @@
 - pkg:cargo/guardvet@0.4.6
 - pkg:cargo/guardvet@0.5.0
 - pkg:cargo/guardvet@0.5.1
+- pkg:cargo/guardvet@0.5.2
+- pkg:cargo/guardvet@0.5.3
+- pkg:cargo/guardvet@0.5.4
+- pkg:cargo/guardvet@0.5.5
