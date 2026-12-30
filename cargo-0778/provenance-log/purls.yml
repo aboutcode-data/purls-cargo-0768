@@ -1,4 +1,5 @@
 - pkg:cargo/provenance-log@10.0.0
+- pkg:cargo/provenance-log@11.0.0
 - pkg:cargo/provenance-log@7.0.0
 - pkg:cargo/provenance-log@8.0.0
 - pkg:cargo/provenance-log@9.0.0
