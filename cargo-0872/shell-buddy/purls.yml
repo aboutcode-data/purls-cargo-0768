@@ -7,6 +7,9 @@
 - pkg:cargo/shell-buddy@0.13.0
 - pkg:cargo/shell-buddy@0.14.0
 - pkg:cargo/shell-buddy@0.14.1
+- pkg:cargo/shell-buddy@0.14.2
+- pkg:cargo/shell-buddy@0.14.3
+- pkg:cargo/shell-buddy@0.15.0
 - pkg:cargo/shell-buddy@0.6.15
 - pkg:cargo/shell-buddy@0.6.19
 - pkg:cargo/shell-buddy@0.7.0
