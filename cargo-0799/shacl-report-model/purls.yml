@@ -1,5 +1,8 @@
 - pkg:cargo/shacl-report-model@0.0.1
 - pkg:cargo/shacl-report-model@0.0.10
+- pkg:cargo/shacl-report-model@0.0.11
+- pkg:cargo/shacl-report-model@0.0.12
+- pkg:cargo/shacl-report-model@0.0.13
 - pkg:cargo/shacl-report-model@0.0.2
 - pkg:cargo/shacl-report-model@0.0.3
 - pkg:cargo/shacl-report-model@0.0.4

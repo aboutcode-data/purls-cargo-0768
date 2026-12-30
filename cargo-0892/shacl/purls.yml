@@ -44,6 +44,11 @@
 - pkg:cargo/shacl@0.3.49
 - pkg:cargo/shacl@0.3.5
 - pkg:cargo/shacl@0.3.50
+- pkg:cargo/shacl@0.3.52
+- pkg:cargo/shacl@0.3.53
+- pkg:cargo/shacl@0.3.54
+- pkg:cargo/shacl@0.3.55
+- pkg:cargo/shacl@0.3.56
 - pkg:cargo/shacl@0.3.6
 - pkg:cargo/shacl@0.3.7
 - pkg:cargo/shacl@0.3.8
