@@ -25,3 +25,4 @@
 - pkg:cargo/hya-net@0.6.4
 - pkg:cargo/hya-net@0.7.1
 - pkg:cargo/hya-net@0.7.2
+- pkg:cargo/hya-net@0.8.0
