@@ -15,6 +15,7 @@
 - pkg:cargo/rdocx-pdf@0.16.4
 - pkg:cargo/rdocx-pdf@0.17.0
 - pkg:cargo/rdocx-pdf@0.18.0
+- pkg:cargo/rdocx-pdf@0.19.0
 - pkg:cargo/rdocx-pdf@0.2.0
 - pkg:cargo/rdocx-pdf@0.3.0
 - pkg:cargo/rdocx-pdf@0.4.0
