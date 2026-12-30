@@ -2,6 +2,7 @@
 - pkg:cargo/hx-warnings@0.10.0
 - pkg:cargo/hx-warnings@0.10.1
 - pkg:cargo/hx-warnings@0.11.0
+- pkg:cargo/hx-warnings@0.12.0
 - pkg:cargo/hx-warnings@0.3.5
 - pkg:cargo/hx-warnings@0.3.6
 - pkg:cargo/hx-warnings@0.4.3
