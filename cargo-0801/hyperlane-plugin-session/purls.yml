@@ -32,6 +32,9 @@
 - pkg:cargo/hyperlane-plugin-session@24.12.0
 - pkg:cargo/hyperlane-plugin-session@24.13.0
 - pkg:cargo/hyperlane-plugin-session@24.134.0
+- pkg:cargo/hyperlane-plugin-session@24.135.0
+- pkg:cargo/hyperlane-plugin-session@24.136.0
+- pkg:cargo/hyperlane-plugin-session@24.137.0
 - pkg:cargo/hyperlane-plugin-session@24.14.0
 - pkg:cargo/hyperlane-plugin-session@24.15.0
 - pkg:cargo/hyperlane-plugin-session@24.16.0

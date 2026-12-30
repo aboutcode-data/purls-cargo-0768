@@ -1,3 +1,8 @@
 - pkg:cargo/hyperlane-plugin-graceful-drain@24.102.0
 - pkg:cargo/hyperlane-plugin-graceful-drain@24.117.0
+- pkg:cargo/hyperlane-plugin-graceful-drain@24.133.0
+- pkg:cargo/hyperlane-plugin-graceful-drain@24.134.0
+- pkg:cargo/hyperlane-plugin-graceful-drain@24.135.0
+- pkg:cargo/hyperlane-plugin-graceful-drain@24.136.0
+- pkg:cargo/hyperlane-plugin-graceful-drain@24.137.0
 - pkg:cargo/hyperlane-plugin-graceful-drain@24.89.0
