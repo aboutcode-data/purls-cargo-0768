@@ -13,3 +13,4 @@
 - pkg:cargo/wl-nl80211@0.9.0
 - pkg:cargo/wl-nl80211@1.0.0-rc1
 - pkg:cargo/wl-nl80211@1.0.0-rc2
+- pkg:cargo/wl-nl80211@1.0.0-rc3
