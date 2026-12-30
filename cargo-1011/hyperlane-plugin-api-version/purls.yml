@@ -1,5 +1,10 @@
 - pkg:cargo/hyperlane-plugin-api-version@24.102.0
 - pkg:cargo/hyperlane-plugin-api-version@24.117.0
+- pkg:cargo/hyperlane-plugin-api-version@24.133.0
+- pkg:cargo/hyperlane-plugin-api-version@24.134.0
+- pkg:cargo/hyperlane-plugin-api-version@24.135.0
+- pkg:cargo/hyperlane-plugin-api-version@24.136.0
+- pkg:cargo/hyperlane-plugin-api-version@24.137.0
 - pkg:cargo/hyperlane-plugin-api-version@24.25.0
 - pkg:cargo/hyperlane-plugin-api-version@24.34.0
 - pkg:cargo/hyperlane-plugin-api-version@24.40.0
