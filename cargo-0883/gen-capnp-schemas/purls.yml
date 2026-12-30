@@ -13,3 +13,4 @@
 - pkg:cargo/gen-capnp-schemas@0.5.2
 - pkg:cargo/gen-capnp-schemas@0.5.3
 - pkg:cargo/gen-capnp-schemas@0.5.4
+- pkg:cargo/gen-capnp-schemas@0.6.0
