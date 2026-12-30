@@ -9,3 +9,5 @@
 - pkg:cargo/jxr-native@0.5.1
 - pkg:cargo/jxr-native@0.5.2
 - pkg:cargo/jxr-native@0.5.3
+- pkg:cargo/jxr-native@0.6.0
+- pkg:cargo/jxr-native@0.6.1
