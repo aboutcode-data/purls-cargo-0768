@@ -15,3 +15,4 @@
 - pkg:cargo/tsafe@4.0.0
 - pkg:cargo/tsafe@4.1.0
 - pkg:cargo/tsafe@4.2.0
+- pkg:cargo/tsafe@4.3.3
