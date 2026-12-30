@@ -9,3 +9,4 @@
 - pkg:cargo/zincio-hyper@0.2.29
 - pkg:cargo/zincio-hyper@0.2.30
 - pkg:cargo/zincio-hyper@0.2.31
+- pkg:cargo/zincio-hyper@0.2.32
