@@ -4,3 +4,4 @@
 - pkg:cargo/erallm-tokenizer@0.1.4
 - pkg:cargo/erallm-tokenizer@0.1.5
 - pkg:cargo/erallm-tokenizer@0.2.0
+- pkg:cargo/erallm-tokenizer@0.3.0
