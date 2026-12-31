@@ -17,6 +17,9 @@
 - pkg:cargo/irender-markdown-kit@0.2.0
 - pkg:cargo/irender-markdown-kit@0.20.0
 - pkg:cargo/irender-markdown-kit@0.20.1
+- pkg:cargo/irender-markdown-kit@0.21.0
+- pkg:cargo/irender-markdown-kit@0.22.0
+- pkg:cargo/irender-markdown-kit@0.22.1
 - pkg:cargo/irender-markdown-kit@0.3.0
 - pkg:cargo/irender-markdown-kit@0.4.0
 - pkg:cargo/irender-markdown-kit@0.5.0
