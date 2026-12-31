@@ -1,3 +1,7 @@
+- pkg:cargo/ferrikit@0.10.0
+- pkg:cargo/ferrikit@0.11.0
 - pkg:cargo/ferrikit@0.5.1
 - pkg:cargo/ferrikit@0.6.0
 - pkg:cargo/ferrikit@0.7.0
+- pkg:cargo/ferrikit@0.8.0
+- pkg:cargo/ferrikit@0.9.0
