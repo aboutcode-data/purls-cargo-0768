@@ -13,3 +13,4 @@
 - pkg:cargo/skaidb-auth@0.347.0
 - pkg:cargo/skaidb-auth@0.348.0
 - pkg:cargo/skaidb-auth@0.349.0
+- pkg:cargo/skaidb-auth@0.369.4
