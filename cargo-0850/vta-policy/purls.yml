@@ -110,5 +110,7 @@
 - pkg:cargo/vta-policy@0.7.0
 - pkg:cargo/vta-policy@0.70.0
 - pkg:cargo/vta-policy@0.71.0
+- pkg:cargo/vta-policy@0.72.0
+- pkg:cargo/vta-policy@0.73.0
 - pkg:cargo/vta-policy@0.8.0
 - pkg:cargo/vta-policy@0.9.0
