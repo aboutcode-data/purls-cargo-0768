@@ -5,3 +5,5 @@
 - pkg:cargo/cpp_toolchain@0.7.0
 - pkg:cargo/cpp_toolchain@0.7.1
 - pkg:cargo/cpp_toolchain@0.7.2
+- pkg:cargo/cpp_toolchain@0.7.3
+- pkg:cargo/cpp_toolchain@0.7.4
