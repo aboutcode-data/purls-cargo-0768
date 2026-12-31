@@ -38,3 +38,4 @@
 - pkg:cargo/bunsen-firehose@0.46.0
 - pkg:cargo/bunsen-firehose@0.47.0
 - pkg:cargo/bunsen-firehose@0.48.0
+- pkg:cargo/bunsen-firehose@0.49.0
