@@ -1,2 +1,3 @@
 - pkg:cargo/buttplug_server_hwmgr_sdl_gamepad@12.0.0
 - pkg:cargo/buttplug_server_hwmgr_sdl_gamepad@12.0.1
+- pkg:cargo/buttplug_server_hwmgr_sdl_gamepad@13.0.0
