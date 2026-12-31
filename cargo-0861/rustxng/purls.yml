@@ -16,3 +16,6 @@
 - pkg:cargo/rustxng@1.6.0
 - pkg:cargo/rustxng@1.6.1
 - pkg:cargo/rustxng@1.7.0
+- pkg:cargo/rustxng@1.8.0
+- pkg:cargo/rustxng@1.9.0
+- pkg:cargo/rustxng@1.9.1
