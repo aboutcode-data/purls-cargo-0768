@@ -32,6 +32,7 @@
 - pkg:cargo/minip2p-identity@0.17.1
 - pkg:cargo/minip2p-identity@0.18.0
 - pkg:cargo/minip2p-identity@0.18.1
+- pkg:cargo/minip2p-identity@0.18.2
 - pkg:cargo/minip2p-identity@0.2.0
 - pkg:cargo/minip2p-identity@0.3.0
 - pkg:cargo/minip2p-identity@0.3.1
