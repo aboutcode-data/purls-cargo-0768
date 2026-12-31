@@ -6,6 +6,7 @@
 - pkg:cargo/zigbee2mqtt-rs-zigbee@0.11.0
 - pkg:cargo/zigbee2mqtt-rs-zigbee@0.12.0
 - pkg:cargo/zigbee2mqtt-rs-zigbee@0.13.0
+- pkg:cargo/zigbee2mqtt-rs-zigbee@0.13.1
 - pkg:cargo/zigbee2mqtt-rs-zigbee@0.2.0
 - pkg:cargo/zigbee2mqtt-rs-zigbee@0.3.0
 - pkg:cargo/zigbee2mqtt-rs-zigbee@0.4.0
