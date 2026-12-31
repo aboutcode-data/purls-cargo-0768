@@ -68,6 +68,9 @@
 - pkg:cargo/rust-template-foundation-derive@0.16.0
 - pkg:cargo/rust-template-foundation-derive@0.160.0
 - pkg:cargo/rust-template-foundation-derive@0.161.0
+- pkg:cargo/rust-template-foundation-derive@0.162.0
+- pkg:cargo/rust-template-foundation-derive@0.163.0
+- pkg:cargo/rust-template-foundation-derive@0.164.0
 - pkg:cargo/rust-template-foundation-derive@0.17.0
 - pkg:cargo/rust-template-foundation-derive@0.18.0
 - pkg:cargo/rust-template-foundation-derive@0.19.0
