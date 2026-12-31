@@ -27,6 +27,7 @@
 - pkg:cargo/rustploy@0.1.121
 - pkg:cargo/rustploy@0.1.122
 - pkg:cargo/rustploy@0.1.123
+- pkg:cargo/rustploy@0.1.124
 - pkg:cargo/rustploy@0.1.13
 - pkg:cargo/rustploy@0.1.14
 - pkg:cargo/rustploy@0.1.15

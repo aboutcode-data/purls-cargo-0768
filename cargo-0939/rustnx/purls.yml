@@ -7,6 +7,7 @@
 - pkg:cargo/rustnx@0.14.1
 - pkg:cargo/rustnx@0.15.0
 - pkg:cargo/rustnx@0.15.1
+- pkg:cargo/rustnx@0.15.2
 - pkg:cargo/rustnx@0.6.2
 - pkg:cargo/rustnx@0.7.0
 - pkg:cargo/rustnx@0.8.0
