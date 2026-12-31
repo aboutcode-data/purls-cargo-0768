@@ -1,1 +1,7 @@
 - pkg:cargo/euv-binding@0.78.0
+- pkg:cargo/euv-binding@0.78.1
+- pkg:cargo/euv-binding@0.78.3
+- pkg:cargo/euv-binding@0.78.4
+- pkg:cargo/euv-binding@0.78.5
+- pkg:cargo/euv-binding@0.78.6
+- pkg:cargo/euv-binding@0.78.7
