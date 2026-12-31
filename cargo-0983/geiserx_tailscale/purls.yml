@@ -147,6 +147,7 @@
 - pkg:cargo/geiserx_tailscale@0.71.1
 - pkg:cargo/geiserx_tailscale@0.72.0
 - pkg:cargo/geiserx_tailscale@0.72.1
+- pkg:cargo/geiserx_tailscale@0.73.0
 - pkg:cargo/geiserx_tailscale@0.8.0
 - pkg:cargo/geiserx_tailscale@0.8.1
 - pkg:cargo/geiserx_tailscale@0.9.0
