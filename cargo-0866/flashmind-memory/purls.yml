@@ -6,3 +6,5 @@
 - pkg:cargo/flashmind-memory@0.6.0
 - pkg:cargo/flashmind-memory@0.6.1
 - pkg:cargo/flashmind-memory@0.7.0
+- pkg:cargo/flashmind-memory@0.7.1
+- pkg:cargo/flashmind-memory@0.8.0
