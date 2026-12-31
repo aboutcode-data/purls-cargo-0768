@@ -83,3 +83,4 @@
 - pkg:cargo/acorde-cli@3.4.0
 - pkg:cargo/acorde-cli@3.5.0
 - pkg:cargo/acorde-cli@3.6.0
+- pkg:cargo/acorde-cli@3.7.0
