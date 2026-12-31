@@ -28,6 +28,7 @@
 - pkg:cargo/lns-guest@0.146.0
 - pkg:cargo/lns-guest@0.147.0
 - pkg:cargo/lns-guest@0.148.0
+- pkg:cargo/lns-guest@0.149.0
 - pkg:cargo/lns-guest@0.2.0
 - pkg:cargo/lns-guest@0.3.0
 - pkg:cargo/lns-guest@0.4.0
