@@ -2,3 +2,6 @@
 - pkg:cargo/shulid@0.2.0
 - pkg:cargo/shulid@0.3.0
 - pkg:cargo/shulid@0.5.0
+- pkg:cargo/shulid@0.6.0
+- pkg:cargo/shulid@0.6.1
+- pkg:cargo/shulid@0.6.2
