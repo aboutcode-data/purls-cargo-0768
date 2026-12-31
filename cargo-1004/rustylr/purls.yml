@@ -98,3 +98,4 @@
 - pkg:cargo/rustylr@1.9.0
 - pkg:cargo/rustylr@2.0.0
 - pkg:cargo/rustylr@2.1.0
+- pkg:cargo/rustylr@2.2.0
