@@ -5,6 +5,7 @@
 - pkg:cargo/ptymini@0.0.14
 - pkg:cargo/ptymini@0.0.15
 - pkg:cargo/ptymini@0.0.16
+- pkg:cargo/ptymini@0.0.17
 - pkg:cargo/ptymini@0.0.3
 - pkg:cargo/ptymini@0.0.4
 - pkg:cargo/ptymini@0.0.5
