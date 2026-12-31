@@ -10,3 +10,5 @@
 - pkg:cargo/midi-daemon@0.9.3
 - pkg:cargo/midi-daemon@0.9.5
 - pkg:cargo/midi-daemon@0.9.6
+- pkg:cargo/midi-daemon@0.9.8
+- pkg:cargo/midi-daemon@0.9.9
