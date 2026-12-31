@@ -8,3 +8,4 @@
 - pkg:cargo/mzd-boot-kexec@0.4.7
 - pkg:cargo/mzd-boot-kexec@0.4.8
 - pkg:cargo/mzd-boot-kexec@0.4.9
+- pkg:cargo/mzd-boot-kexec@0.5.0
