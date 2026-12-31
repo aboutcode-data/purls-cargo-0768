@@ -1,2 +1,3 @@
 - pkg:cargo/robin-sparkless-jdbc@4.19.0
 - pkg:cargo/robin-sparkless-jdbc@4.20.0
+- pkg:cargo/robin-sparkless-jdbc@4.20.1
