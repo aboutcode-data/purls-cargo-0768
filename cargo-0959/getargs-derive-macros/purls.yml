@@ -2,3 +2,4 @@
 - pkg:cargo/getargs-derive-macros@0.1.1
 - pkg:cargo/getargs-derive-macros@0.1.2
 - pkg:cargo/getargs-derive-macros@0.2.0
+- pkg:cargo/getargs-derive-macros@0.2.1
