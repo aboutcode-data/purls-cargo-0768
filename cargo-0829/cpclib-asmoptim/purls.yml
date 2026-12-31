@@ -2,3 +2,4 @@
 - pkg:cargo/cpclib-asmoptim@0.12.1
 - pkg:cargo/cpclib-asmoptim@0.12.2
 - pkg:cargo/cpclib-asmoptim@0.13.1
+- pkg:cargo/cpclib-asmoptim@0.13.2
