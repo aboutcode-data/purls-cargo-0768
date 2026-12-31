@@ -23,3 +23,5 @@
 - pkg:cargo/aft-subc@0.81.0
 - pkg:cargo/aft-subc@0.82.0
 - pkg:cargo/aft-subc@0.83.0
+- pkg:cargo/aft-subc@0.84.0
+- pkg:cargo/aft-subc@0.85.0
