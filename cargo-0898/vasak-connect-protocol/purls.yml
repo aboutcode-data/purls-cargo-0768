@@ -14,6 +14,8 @@
 - pkg:cargo/vasak-connect-protocol@0.15.3
 - pkg:cargo/vasak-connect-protocol@0.15.4
 - pkg:cargo/vasak-connect-protocol@0.15.5
+- pkg:cargo/vasak-connect-protocol@0.15.6
+- pkg:cargo/vasak-connect-protocol@0.16.0
 - pkg:cargo/vasak-connect-protocol@0.3.4
 - pkg:cargo/vasak-connect-protocol@0.4.0
 - pkg:cargo/vasak-connect-protocol@0.5.0
