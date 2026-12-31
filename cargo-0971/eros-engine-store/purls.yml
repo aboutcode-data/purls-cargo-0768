@@ -135,3 +135,5 @@
 - pkg:cargo/eros-engine-store@3.4.0
 - pkg:cargo/eros-engine-store@3.4.1
 - pkg:cargo/eros-engine-store@3.4.2
+- pkg:cargo/eros-engine-store@3.5.0
+- pkg:cargo/eros-engine-store@3.5.1
