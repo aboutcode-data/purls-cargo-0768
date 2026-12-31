@@ -8,3 +8,5 @@
 - pkg:cargo/rightkit-vault-provider-ffi@0.5.0
 - pkg:cargo/rightkit-vault-provider-ffi@0.6.0
 - pkg:cargo/rightkit-vault-provider-ffi@0.6.1
+- pkg:cargo/rightkit-vault-provider-ffi@0.6.2
+- pkg:cargo/rightkit-vault-provider-ffi@0.6.3
