@@ -152,6 +152,7 @@
 - pkg:cargo/geiserx_ts_bart@0.72.0
 - pkg:cargo/geiserx_ts_bart@0.72.1
 - pkg:cargo/geiserx_ts_bart@0.73.0
+- pkg:cargo/geiserx_ts_bart@0.74.0
 - pkg:cargo/geiserx_ts_bart@0.8.0
 - pkg:cargo/geiserx_ts_bart@0.8.1
 - pkg:cargo/geiserx_ts_bart@0.9.0
