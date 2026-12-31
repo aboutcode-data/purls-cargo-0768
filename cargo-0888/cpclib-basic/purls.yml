@@ -4,6 +4,7 @@
 - pkg:cargo/cpclib-basic@0.12.2
 - pkg:cargo/cpclib-basic@0.13.1
 - pkg:cargo/cpclib-basic@0.13.2
+- pkg:cargo/cpclib-basic@0.14.0
 - pkg:cargo/cpclib-basic@0.4.0-alpha
 - pkg:cargo/cpclib-basic@0.4.1-alpha
 - pkg:cargo/cpclib-basic@0.4.2-alpha
