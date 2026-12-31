@@ -2,6 +2,7 @@
 - pkg:cargo/cpclib-wasm@0.12.1
 - pkg:cargo/cpclib-wasm@0.12.2
 - pkg:cargo/cpclib-wasm@0.13.1
+- pkg:cargo/cpclib-wasm@0.13.2
 - pkg:cargo/cpclib-wasm@0.2.0
 - pkg:cargo/cpclib-wasm@0.3.0
 - pkg:cargo/cpclib-wasm@0.4.0
