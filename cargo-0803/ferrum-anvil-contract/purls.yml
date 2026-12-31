@@ -1,3 +1,5 @@
 - pkg:cargo/ferrum-anvil-contract@1.1.0
 - pkg:cargo/ferrum-anvil-contract@1.2.0
 - pkg:cargo/ferrum-anvil-contract@1.4.0
+- pkg:cargo/ferrum-anvil-contract@1.5.0
+- pkg:cargo/ferrum-anvil-contract@1.6.0
