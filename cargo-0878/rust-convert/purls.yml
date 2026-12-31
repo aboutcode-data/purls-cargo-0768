@@ -1,1 +1,2 @@
 - pkg:cargo/rust-convert@1.1.0
+- pkg:cargo/rust-convert@1.1.1
