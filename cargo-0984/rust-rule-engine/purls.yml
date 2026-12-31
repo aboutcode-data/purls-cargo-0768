@@ -78,6 +78,7 @@
 - pkg:cargo/rust-rule-engine@1.21.0
 - pkg:cargo/rust-rule-engine@1.21.1
 - pkg:cargo/rust-rule-engine@1.21.10
+- pkg:cargo/rust-rule-engine@1.21.11
 - pkg:cargo/rust-rule-engine@1.21.3
 - pkg:cargo/rust-rule-engine@1.21.4
 - pkg:cargo/rust-rule-engine@1.21.5
