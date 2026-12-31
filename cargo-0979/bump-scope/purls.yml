@@ -96,3 +96,4 @@
 - pkg:cargo/bump-scope@3.0.3
 - pkg:cargo/bump-scope@3.0.4
 - pkg:cargo/bump-scope@3.1.0
+- pkg:cargo/bump-scope@3.1.1
