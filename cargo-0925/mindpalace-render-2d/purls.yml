@@ -1,2 +1,6 @@
 - pkg:cargo/mindpalace-render-2d@0.16.0
 - pkg:cargo/mindpalace-render-2d@0.17.0
+- pkg:cargo/mindpalace-render-2d@0.18.0
+- pkg:cargo/mindpalace-render-2d@0.19.0
+- pkg:cargo/mindpalace-render-2d@0.20.0
+- pkg:cargo/mindpalace-render-2d@0.21.0
