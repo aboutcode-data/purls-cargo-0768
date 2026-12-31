@@ -52,3 +52,4 @@
 - pkg:cargo/dd-sensitive-data-scanner@0.1.0-20261207-4d188dee24c9
 - pkg:cargo/dd-sensitive-data-scanner@0.1.0-20261211-01c4163759b7
 - pkg:cargo/dd-sensitive-data-scanner@0.1.0-20261211-9c53d289bb36
+- pkg:cargo/dd-sensitive-data-scanner@0.1.0-20261231-be2a88ea12ac
