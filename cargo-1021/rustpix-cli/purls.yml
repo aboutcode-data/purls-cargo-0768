@@ -14,3 +14,4 @@
 - pkg:cargo/rustpix-cli@1.4.0
 - pkg:cargo/rustpix-cli@1.4.1
 - pkg:cargo/rustpix-cli@1.4.2
+- pkg:cargo/rustpix-cli@1.4.3
