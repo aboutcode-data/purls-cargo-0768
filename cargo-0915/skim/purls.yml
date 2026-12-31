@@ -158,3 +158,4 @@
 - pkg:cargo/skim@5.7.4
 - pkg:cargo/skim@5.8.0
 - pkg:cargo/skim@5.9.0
+- pkg:cargo/skim@6.0.0
