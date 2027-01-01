@@ -60,3 +60,4 @@
 - pkg:cargo/windows-capture@2.0.0-alpha.6
 - pkg:cargo/windows-capture@2.0.0-alpha.7
 - pkg:cargo/windows-capture@2.0.1
+- pkg:cargo/windows-capture@2.1.0
