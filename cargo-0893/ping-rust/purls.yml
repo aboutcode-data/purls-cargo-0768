@@ -24,3 +24,4 @@
 - pkg:cargo/ping-rust@0.3.4
 - pkg:cargo/ping-rust@0.3.5
 - pkg:cargo/ping-rust@0.3.7
+- pkg:cargo/ping-rust@0.3.8
