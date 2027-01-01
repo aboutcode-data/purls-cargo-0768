@@ -35,8 +35,17 @@
 - pkg:cargo/willbooster-tree-sitter-zig@24.0.0
 - pkg:cargo/willbooster-tree-sitter-zig@25.0.0
 - pkg:cargo/willbooster-tree-sitter-zig@25.0.1
+- pkg:cargo/willbooster-tree-sitter-zig@25.0.2
+- pkg:cargo/willbooster-tree-sitter-zig@26.0.0
+- pkg:cargo/willbooster-tree-sitter-zig@27.0.0
+- pkg:cargo/willbooster-tree-sitter-zig@27.0.1
+- pkg:cargo/willbooster-tree-sitter-zig@28.0.0
+- pkg:cargo/willbooster-tree-sitter-zig@29.0.0
 - pkg:cargo/willbooster-tree-sitter-zig@3.0.0
 - pkg:cargo/willbooster-tree-sitter-zig@3.0.1
+- pkg:cargo/willbooster-tree-sitter-zig@30.0.0
+- pkg:cargo/willbooster-tree-sitter-zig@31.0.0
+- pkg:cargo/willbooster-tree-sitter-zig@32.0.0
 - pkg:cargo/willbooster-tree-sitter-zig@4.0.0
 - pkg:cargo/willbooster-tree-sitter-zig@4.1.0
 - pkg:cargo/willbooster-tree-sitter-zig@5.0.0
