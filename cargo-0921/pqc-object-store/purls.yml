@@ -4,3 +4,4 @@
 - pkg:cargo/pqc-object-store@0.2.3
 - pkg:cargo/pqc-object-store@0.2.4
 - pkg:cargo/pqc-object-store@0.2.5
+- pkg:cargo/pqc-object-store@0.2.7
