@@ -14,3 +14,7 @@
 - pkg:cargo/shlesha@0.5.5
 - pkg:cargo/shlesha@0.5.6
 - pkg:cargo/shlesha@0.5.7
+- pkg:cargo/shlesha@0.6.0
+- pkg:cargo/shlesha@0.6.1
+- pkg:cargo/shlesha@0.7.0
+- pkg:cargo/shlesha@0.7.1
