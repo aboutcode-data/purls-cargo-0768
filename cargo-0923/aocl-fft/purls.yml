@@ -1,4 +1,5 @@
 - pkg:cargo/aocl-fft@0.1.0
+- pkg:cargo/aocl-fft@0.10.3
 - pkg:cargo/aocl-fft@0.2.40
 - pkg:cargo/aocl-fft@0.2.43
 - pkg:cargo/aocl-fft@0.2.46

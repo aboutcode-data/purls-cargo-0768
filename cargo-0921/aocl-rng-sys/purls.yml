@@ -1,4 +1,5 @@
 - pkg:cargo/aocl-rng-sys@0.1.0
+- pkg:cargo/aocl-rng-sys@0.10.3
 - pkg:cargo/aocl-rng-sys@0.2.11
 - pkg:cargo/aocl-rng-sys@0.2.13
 - pkg:cargo/aocl-rng-sys@0.2.40
