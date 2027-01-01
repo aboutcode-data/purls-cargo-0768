@@ -25,6 +25,7 @@
 - pkg:cargo/tubetui@0.13.24
 - pkg:cargo/tubetui@0.13.25
 - pkg:cargo/tubetui@0.13.26
+- pkg:cargo/tubetui@0.13.27
 - pkg:cargo/tubetui@0.13.3
 - pkg:cargo/tubetui@0.13.4
 - pkg:cargo/tubetui@0.13.5
@@ -32,6 +33,18 @@
 - pkg:cargo/tubetui@0.13.7
 - pkg:cargo/tubetui@0.13.8
 - pkg:cargo/tubetui@0.13.9
+- pkg:cargo/tubetui@0.14.0
+- pkg:cargo/tubetui@0.14.1
+- pkg:cargo/tubetui@0.14.2
+- pkg:cargo/tubetui@0.14.3
+- pkg:cargo/tubetui@0.14.4
+- pkg:cargo/tubetui@0.14.5
+- pkg:cargo/tubetui@0.14.6
+- pkg:cargo/tubetui@0.14.7
+- pkg:cargo/tubetui@0.14.8
+- pkg:cargo/tubetui@0.14.9
+- pkg:cargo/tubetui@0.15.0
+- pkg:cargo/tubetui@0.16.0
 - pkg:cargo/tubetui@0.2.0
 - pkg:cargo/tubetui@0.2.1
 - pkg:cargo/tubetui@0.2.2
