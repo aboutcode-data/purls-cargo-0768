@@ -8,6 +8,7 @@
 - pkg:cargo/ritk-io@0.23.0
 - pkg:cargo/ritk-io@0.24.0
 - pkg:cargo/ritk-io@0.24.1
+- pkg:cargo/ritk-io@0.25.0
 - pkg:cargo/ritk-io@0.3.0
 - pkg:cargo/ritk-io@0.6.0
 - pkg:cargo/ritk-io@0.7.0
