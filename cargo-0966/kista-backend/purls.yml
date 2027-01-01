@@ -1,1 +1,2 @@
 - pkg:cargo/kista-backend@3.3.0
+- pkg:cargo/kista-backend@5.5.1
