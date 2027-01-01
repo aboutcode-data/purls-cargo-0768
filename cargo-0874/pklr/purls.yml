@@ -57,3 +57,5 @@
 - pkg:cargo/pklr@7.0.2
 - pkg:cargo/pklr@7.1.0
 - pkg:cargo/pklr@8.0.0
+- pkg:cargo/pklr@9.0.0
+- pkg:cargo/pklr@9.0.1
