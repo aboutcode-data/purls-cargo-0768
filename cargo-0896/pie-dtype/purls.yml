@@ -1,3 +1,4 @@
 - pkg:cargo/pie-dtype@0.5.1
 - pkg:cargo/pie-dtype@0.5.2
 - pkg:cargo/pie-dtype@0.6.0
+- pkg:cargo/pie-dtype@0.7.0
