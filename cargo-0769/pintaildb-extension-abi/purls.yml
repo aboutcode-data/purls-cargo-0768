@@ -6,6 +6,7 @@
 - pkg:cargo/pintaildb-extension-abi@0.1.5
 - pkg:cargo/pintaildb-extension-abi@0.2.0
 - pkg:cargo/pintaildb-extension-abi@0.2.1
+- pkg:cargo/pintaildb-extension-abi@0.2.10
 - pkg:cargo/pintaildb-extension-abi@0.2.2
 - pkg:cargo/pintaildb-extension-abi@0.2.3
 - pkg:cargo/pintaildb-extension-abi@0.2.4
@@ -19,5 +20,7 @@
 - pkg:cargo/pintaildb-extension-abi@0.3.2
 - pkg:cargo/pintaildb-extension-abi@0.3.3
 - pkg:cargo/pintaildb-extension-abi@0.3.4
+- pkg:cargo/pintaildb-extension-abi@0.3.5
 - pkg:cargo/pintaildb-extension-abi@0.4.0
 - pkg:cargo/pintaildb-extension-abi@0.4.1
+- pkg:cargo/pintaildb-extension-abi@0.4.2
