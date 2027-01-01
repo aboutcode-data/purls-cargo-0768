@@ -13,3 +13,4 @@
 - pkg:cargo/reqsign-http-send-reqwest@4.0.8
 - pkg:cargo/reqsign-http-send-reqwest@4.0.9
 - pkg:cargo/reqsign-http-send-reqwest@5.0.0
+- pkg:cargo/reqsign-http-send-reqwest@5.1.0
