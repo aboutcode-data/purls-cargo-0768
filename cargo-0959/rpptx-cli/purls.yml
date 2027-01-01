@@ -11,6 +11,8 @@
 - pkg:cargo/rpptx-cli@0.14.4
 - pkg:cargo/rpptx-cli@0.15.0
 - pkg:cargo/rpptx-cli@0.16.0
+- pkg:cargo/rpptx-cli@0.17.0
+- pkg:cargo/rpptx-cli@0.17.1
 - pkg:cargo/rpptx-cli@0.2.0
 - pkg:cargo/rpptx-cli@0.3.0
 - pkg:cargo/rpptx-cli@0.4.0
