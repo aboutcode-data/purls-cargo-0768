@@ -15,3 +15,4 @@
 - pkg:cargo/tsrs_checker@7.1.0-rc.4
 - pkg:cargo/tsrs_checker@7.1.0-rc.5
 - pkg:cargo/tsrs_checker@7.1.1
+- pkg:cargo/tsrs_checker@7.1.2
