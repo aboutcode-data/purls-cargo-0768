@@ -78,6 +78,12 @@
 - pkg:cargo/willbooster-tree-sitter-ruby@4.0.4
 - pkg:cargo/willbooster-tree-sitter-ruby@40.0.0
 - pkg:cargo/willbooster-tree-sitter-ruby@41.0.0
+- pkg:cargo/willbooster-tree-sitter-ruby@42.0.0
+- pkg:cargo/willbooster-tree-sitter-ruby@42.0.1
+- pkg:cargo/willbooster-tree-sitter-ruby@43.0.0
+- pkg:cargo/willbooster-tree-sitter-ruby@44.0.0
+- pkg:cargo/willbooster-tree-sitter-ruby@45.0.0
+- pkg:cargo/willbooster-tree-sitter-ruby@46.0.0
 - pkg:cargo/willbooster-tree-sitter-ruby@5.0.0
 - pkg:cargo/willbooster-tree-sitter-ruby@5.0.1
 - pkg:cargo/willbooster-tree-sitter-ruby@6.0.0

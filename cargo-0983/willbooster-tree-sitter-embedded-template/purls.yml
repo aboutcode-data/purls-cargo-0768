@@ -22,7 +22,16 @@
 - pkg:cargo/willbooster-tree-sitter-embedded-template@16.2.0
 - pkg:cargo/willbooster-tree-sitter-embedded-template@17.0.0
 - pkg:cargo/willbooster-tree-sitter-embedded-template@17.0.1
+- pkg:cargo/willbooster-tree-sitter-embedded-template@17.0.2
+- pkg:cargo/willbooster-tree-sitter-embedded-template@18.0.0
+- pkg:cargo/willbooster-tree-sitter-embedded-template@18.0.1
+- pkg:cargo/willbooster-tree-sitter-embedded-template@18.0.2
+- pkg:cargo/willbooster-tree-sitter-embedded-template@19.0.0
 - pkg:cargo/willbooster-tree-sitter-embedded-template@2.0.0
+- pkg:cargo/willbooster-tree-sitter-embedded-template@20.0.0
+- pkg:cargo/willbooster-tree-sitter-embedded-template@21.0.0
+- pkg:cargo/willbooster-tree-sitter-embedded-template@22.0.0
+- pkg:cargo/willbooster-tree-sitter-embedded-template@23.0.0
 - pkg:cargo/willbooster-tree-sitter-embedded-template@3.0.0
 - pkg:cargo/willbooster-tree-sitter-embedded-template@3.1.0
 - pkg:cargo/willbooster-tree-sitter-embedded-template@4.0.0
