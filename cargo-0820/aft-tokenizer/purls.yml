@@ -118,3 +118,4 @@
 - pkg:cargo/aft-tokenizer@0.83.0
 - pkg:cargo/aft-tokenizer@0.84.0
 - pkg:cargo/aft-tokenizer@0.85.0
+- pkg:cargo/aft-tokenizer@0.86.0
