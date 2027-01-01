@@ -62,6 +62,7 @@
 - pkg:cargo/genson-cli@1.0.3
 - pkg:cargo/genson-cli@1.1.0
 - pkg:cargo/genson-cli@1.1.1
+- pkg:cargo/genson-cli@1.1.10
 - pkg:cargo/genson-cli@1.1.2
 - pkg:cargo/genson-cli@1.1.3
 - pkg:cargo/genson-cli@1.1.4
