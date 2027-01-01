@@ -4,3 +4,7 @@
 - pkg:cargo/reddb-io-toon-rpc-tcp@0.29.6
 - pkg:cargo/reddb-io-toon-rpc-tcp@0.29.7
 - pkg:cargo/reddb-io-toon-rpc-tcp@0.31.0
+- pkg:cargo/reddb-io-toon-rpc-tcp@0.32.0
+- pkg:cargo/reddb-io-toon-rpc-tcp@0.32.1
+- pkg:cargo/reddb-io-toon-rpc-tcp@0.32.2
+- pkg:cargo/reddb-io-toon-rpc-tcp@0.32.3
