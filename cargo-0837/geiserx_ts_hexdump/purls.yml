@@ -155,6 +155,7 @@
 - pkg:cargo/geiserx_ts_hexdump@0.74.0
 - pkg:cargo/geiserx_ts_hexdump@0.75.0
 - pkg:cargo/geiserx_ts_hexdump@0.75.1
+- pkg:cargo/geiserx_ts_hexdump@0.76.0
 - pkg:cargo/geiserx_ts_hexdump@0.8.0
 - pkg:cargo/geiserx_ts_hexdump@0.8.1
 - pkg:cargo/geiserx_ts_hexdump@0.9.0
