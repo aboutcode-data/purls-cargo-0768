@@ -3,3 +3,4 @@
 - pkg:cargo/ironside-protocol@0.6.0
 - pkg:cargo/ironside-protocol@0.7.0
 - pkg:cargo/ironside-protocol@0.7.1
+- pkg:cargo/ironside-protocol@0.8.0
