@@ -39,3 +39,4 @@
 - pkg:cargo/aft-secret-rules@0.86.0
 - pkg:cargo/aft-secret-rules@0.87.0
 - pkg:cargo/aft-secret-rules@0.88.0
+- pkg:cargo/aft-secret-rules@0.89.0
